@@ -161,6 +161,7 @@ Record at 1920×1080, 60 fps, browser zoom 110 %, hide bookmarks bar, use a clea
 - Orbit Search tutorial + download: https://webbuilderwordpress.com/wbw-orbit-search-plugin/
 - All free plugins: https://webbuilderwordpress.com/free-plugins/
 - Free key: https://webbuilderwordpress.com/get-license-key/
+- YouTube tutorial: https://www.youtube.com/watch?v=K_EZBLEFh3w
 
 ## 10. YouTube upload text
 
