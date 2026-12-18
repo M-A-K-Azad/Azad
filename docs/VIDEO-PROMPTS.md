@@ -155,6 +155,125 @@ WBW logo bottom-right. Dark navy background with purple glow.
 
 Record at 1920×1080, 60 fps, browser zoom 110 %, hide bookmarks bar, use a clean demo store.
 
+## 9. Live links to use in every video and post
+
+- Smart Cart tutorial + download: https://webbuilderwordpress.com/wbw-smart-cart-plugin/
+- Orbit Search tutorial + download: https://webbuilderwordpress.com/wbw-orbit-search-plugin/
+- All free plugins: https://webbuilderwordpress.com/free-plugins/
+- Free key: https://webbuilderwordpress.com/get-license-key/
+
+## 10. YouTube upload text
+
+### Long tutorial (section 1)
+
+**Title options**
+- 2 FREE WooCommerce Plugins That Make Your Store Look Premium (Step by Step)
+- Free Quantity Buttons + Buy Now + Animated Search Bar for WooCommerce
+- WooCommerce Buy Now Button & Live Product Search – Free Plugins Tutorial
+
+**Description**
+```
+Make your WooCommerce store look premium in minutes with two FREE plugins from WebBuilderWordPress (WBW):
+
+🛒 WBW Smart Cart – quantity counter (− / +), Add to Cart and Buy Now buttons on every product. Choose your own colours or one of 6 presets. Buy Now goes straight to checkout.
+👉 https://webbuilderwordpress.com/wbw-smart-cart-plugin/
+
+🔍 WBW Orbit Search – animated search bar with icons orbiting around it and live product suggestions with photos and prices. 45+ icons, upload your own logo, add up to 40 icons.
+👉 https://webbuilderwordpress.com/wbw-orbit-search-plugin/
+
+🔑 Free key: https://webbuilderwordpress.com/get-license-key/
+📦 All free plugins: https://webbuilderwordpress.com/free-plugins/
+
+⏱ Chapters
+0:00 What you'll get
+0:25 WBW Smart Cart – install & free key
+1:10 Change the − / + and button colours
+1:50 Button text & Buy Now
+2:30 WBW Orbit Search – install
+2:50 Change icons, add icons, upload your logo
+3:50 Live product search on the shop
+4:30 Download links
+
+#WooCommerce #WordPress #WordPressPlugin #Ecommerce #FreePlugin
+```
+
+**Tags:** woocommerce, wordpress plugin, free woocommerce plugin, buy now button woocommerce, woocommerce quantity buttons, add to cart button, woocommerce live search, ajax product search, wordpress search bar, ecommerce website, webbuilderwordpress, wbw
+
+### Shorts (sections 2 and 3)
+
+- **Smart Cart title:** Your WooCommerce buttons are boring 😴 Fix it free #shorts
+- **Orbit Search title:** This search bar has flying icons 🤯 (free WordPress plugin) #shorts
+- **Description:** one line about the plugin + its tutorial link + `#shorts #WooCommerce #WordPress`
+- **Pinned comment:** "Free download + free key 👉 webbuilderwordpress.com/free-plugins"
+
+## 11. Social media captions
+
+### Facebook (page post or group)
+```
+🎁 2 FREE plugins for WooCommerce stores!
+
+🛒 WBW Smart Cart – quantity − / + buttons, Add to Cart and Buy Now on every product, in YOUR colours.
+🔍 WBW Orbit Search – a search bar with icons flying around it + instant product suggestions with photos and prices.
+
+✅ 100% free  ✅ Works with any theme  ✅ Step-by-step tutorial
+
+Download + free key 👉 https://webbuilderwordpress.com/free-plugins/
+```
+
+### Instagram Reels / TikTok
+```
+Your shop buttons, but make them pretty 💅🛒
+Free WooCommerce plugin – link in bio 🔗
+#woocommerce #wordpress #ecommerce #onlinestore #webdesign #smallbusiness #wordpressplugin
+```
+```
+POV: your search bar has flying icons 🤯🔍
+Pick icons for YOUR business or upload your logo. Free plugin – link in bio 🔗
+#wordpress #woocommerce #webdesign #ecommerce #uidesign #wordpressplugin #onlinestore
+```
+
+### X (Twitter) / Threads
+```
+Made 2 free WooCommerce plugins:
+🛒 Smart Cart: −/+ counter, Add to Cart & Buy Now in your colours
+🔍 Orbit Search: animated search bar + live product results
+Free download + key 👉 webbuilderwordpress.com/free-plugins
+#WordPress #WooCommerce
+```
+
+### LinkedIn
+```
+Small online stores lose sales to tiny frictions: no quantity selector on the shop page, no quick Buy Now, a search box nobody notices.
+
+We built two free WooCommerce plugins to fix that:
+• WBW Smart Cart: quantity counter, Add to Cart and Buy Now on every product, matched to your brand colours
+• WBW Orbit Search: an eye-catching search bar with live product suggestions (photos + prices)
+
+Free to download, with a free key: https://webbuilderwordpress.com/free-plugins/
+#WooCommerce #WordPress #Ecommerce
+```
+
+### Bangla (Facebook / Reels)
+```
+🎁 WooCommerce দোকানের জন্য ২টি ফ্রি প্লাগইন!
+🛒 WBW Smart Cart – প্রতিটি পণ্যে − / + কাউন্টার, Add to Cart আর Buy Now, আপনার পছন্দের রঙে।
+🔍 WBW Orbit Search – ঘূর্ণায়মান আইকনসহ সুন্দর সার্চ বার, টাইপ করতেই ছবি আর দামসহ পণ্য।
+✅ সম্পূর্ণ ফ্রি ✅ যেকোনো থিমে চলে
+ডাউনলোড + ফ্রি কী 👉 https://webbuilderwordpress.com/free-plugins/
+#WooCommerce #WordPress #অনলাইনশপ #ইকমার্স
+```
+
+## 12. Posting plan (first 2 weeks)
+
+| Day | YouTube | Reels / TikTok / Shorts | Facebook / LinkedIn / X |
+|-----|---------|-------------------------|-------------------------|
+| 1 | Long tutorial (section 1) | Smart Cart short (2) | Facebook post + LinkedIn |
+| 3 | – | Orbit Search short (3) | X / Threads |
+| 5 | – | Feed ad (4) as a Reel | Facebook groups (WooCommerce, WordPress, Bangladesh e-commerce) |
+| 8 | Short: "Buy Now goes straight to checkout" | Same clip | – |
+| 10 | – | Bangla voice-over version (7) | Bangla Facebook post |
+| 14 | Short: "Upload your logo into the orbit" | Same clip | Repost best performer |
+
 ## Assets in this repository
 
 - `docs/screenshots/` – 22 real screenshots (admin + front end + mobile)
