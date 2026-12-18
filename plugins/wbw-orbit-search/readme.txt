@@ -1,0 +1,44 @@
+=== WBW Orbit Search – Animated Live Product Search ===
+Contributors: webbuilderwordpress
+Tags: search, woocommerce search, live search, ajax search, product search
+Requires at least: 5.8
+Tested up to: 6.8
+Requires PHP: 7.2
+Stable tag: 2.1.0
+License: GPLv2 or later
+
+A premium search bar with your own icons orbiting around it and live product suggestions with images and prices.
+
+== Description ==
+* Your own icons orbit around the search bar – 45+ colourful built-in icons (stationery, shopping, fashion, electronics, food, services…)
+* Change any icon, upload your own logo or product images, add up to 40 icons, drag to reorder
+* Icon size and orbit speed controls
+* Live product suggestions with image, category and price (WooCommerce Store API)
+* Works without WooCommerce too – suggests posts and pages
+* Typing placeholder, popular-search chips, keyboard navigation
+* Animated rainbow border and search button in your brand colours
+* Placed below your header automatically, or anywhere with [wbw_orbit_search]
+
+Free forever. Activate a free key on https://webbuilderwordpress.com/get-license-key/?product=wbw-orbit-search and renew it free once a month.
+If the key expires nothing breaks – the search bar simply hides until you renew.
+
+Full tutorial: https://webbuilderwordpress.com/wbw-orbit-search-plugin/
+
+== Installation ==
+1. Plugins → Add New → Upload Plugin → choose wbw-orbit-search.zip → Install Now → Activate.
+2. Get your free key and paste it in Settings → WBW Licenses → Save & check.
+3. Settings → WBW Orbit Search: pick your orbit icons, text and colours.
+
+== External service ==
+To validate the free key, the plugin sends the license key, product slug (wbw-orbit-search) and your site URL to
+https://webbuilderwordpress.com/wp-json/wbw/v1/check twice a day. Privacy policy: https://webbuilderwordpress.com/privacy-policy/
+If you choose the Hind Siliguri or Poppins font, it is loaded from Google Fonts.
+
+== Changelog ==
+= 2.1.0 =
+* Rebranded as WBW Orbit Search.
+* Custom orbit icons: change, upload your own, add more, reorder, size and speed.
+* 45+ built-in icons for every kind of business.
+* All text, colours, width and font are now settings.
+* Works without WooCommerce (posts & pages).
+* Free WBW license key.
