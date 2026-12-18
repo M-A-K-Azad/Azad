@@ -178,21 +178,24 @@ Make your WooCommerce store look premium in minutes with two FREE plugins from W
 🛒 WBW Smart Cart – quantity counter (− / +), Add to Cart and Buy Now buttons on every product. Choose your own colours or one of 6 presets. Buy Now goes straight to checkout.
 👉 https://webbuilderwordpress.com/wbw-smart-cart-plugin/
 
-🔍 WBW Orbit Search – animated search bar with icons orbiting around it and live product suggestions with photos and prices. 45+ icons, upload your own logo, add up to 40 icons.
+🔍 WBW Orbit Search – animated search bar with icons orbiting around it and live product suggestions with photos and prices. Pick from built-in icons, upload your own logo, add up to 40 icons.
 👉 https://webbuilderwordpress.com/wbw-orbit-search-plugin/
 
 🔑 Free key: https://webbuilderwordpress.com/get-license-key/
 📦 All free plugins: https://webbuilderwordpress.com/free-plugins/
 
 ⏱ Chapters
-0:00 What you'll get
-0:25 WBW Smart Cart – install & free key
-1:10 Change the − / + and button colours
-1:50 Button text & Buy Now
-2:30 WBW Orbit Search – install
-2:50 Change icons, add icons, upload your logo
-3:50 Live product search on the shop
-4:30 Download links
+0:00 Intro
+0:16 WBW Smart Cart
+0:30 Install the plugin
+0:44 Get your free key
+1:01 Settings
+1:13 Choose your colours
+1:45 The result in your shop
+2:00 WBW Orbit Search
+2:12 Change and add orbit icons
+2:47 Live product search
+2:59 Download
 
 #WooCommerce #WordPress #WordPressPlugin #Ecommerce #FreePlugin
 ```
