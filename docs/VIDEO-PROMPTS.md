@@ -475,7 +475,7 @@ https://webbuilderwordpress.com/wbw-footer-builder-plugin/
 
 ---
 
-## 20. WBW Footer Builder – YouTube tutorial (≈3:25)
+## 20. WBW Footer Builder – YouTube tutorial (3:46)
 
 File: `docs/videos/wbw-footer-builder-tutorial.mp4` · Thumbnail: `docs/videos/wbw-footer-builder-tutorial-thumbnail.jpg`
 
@@ -488,16 +488,16 @@ Replace your theme's footer with a beautiful 3-row footer – drag & drop, on/of
 
 0:00 What WBW Footer Builder does
 0:20 The 3 footer rows
-0:48 Install the plugin
-1:05 Get your free key (and renewal reminders)
-1:29 Footer Builder: switch items on/off, edit them
-1:44 Drag & drop, columns, add items
-1:57 Content: logo, contact, social, newsletter, payments
-2:16 Colours & style presets
-2:31 Phone preview
-2:40 Switch it on (your old footer is hidden, never deleted)
-3:01 The result
-3:10 Download
+0:49 Install the plugin
+1:07 Get your free key (and renewal reminders)
+1:34 Footer Builder: switch items on/off, edit them
+1:54 Drag & drop, columns, add items
+2:08 Content: logo, contact, social, newsletter, payments
+2:28 Colours & style presets
+2:43 Phone preview
+2:54 Switch it on (your old footer is hidden, never deleted)
+3:15 The result
+3:25 Download
 
 ⬇️ Download free + tutorial with screenshots: https://webbuilderwordpress.com/wbw-footer-builder-plugin/
 🔑 Free key: https://webbuilderwordpress.com/get-license-key/?product=wbw-footer-builder
@@ -515,8 +515,6 @@ Works with block themes, Astra, GeneratePress, Kadence, OceanWP, Storefront, Nev
 **Tags:** wordpress footer, custom footer wordpress, footer builder, wordpress footer plugin, drag and drop footer, change footer wordpress, remove theme footer, free wordpress plugin, wbw footer builder
 
 **Category:** Science & Technology · Not made for kids · Add to playlist "Free WordPress Plugins"
-
-(Chapter times are approximate. Check them against the final render before uploading.)
 
 **Voiceover script (ElevenLabs, voice "Justin Time – Warm eLearning Narrator", eleven_multilingual_v2):**
 
