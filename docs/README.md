@@ -50,8 +50,9 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
    exists. The media library refuses ZIP files, so the tutorial page (747) and the Free Plugins page (153) link to the ZIP
    on GitHub, pinned to commit 5772a78. To use `/downloads/wbw-footer-builder.zip` instead, copy
    `dist/wbw-footer-builder.zip` into `wp-content/plugins/wbw-downloads/files/` and update both links.
-5. **YouTube tutorial**: the voice-over (12 clips) is generated in ElevenLabs. Once it is downloaded, render
-   `docs/videos/wbw-footer-builder-tutorial.mp4`, upload it with the text in VIDEO-PROMPTS.md section 20, and embed it on page 747.
+5. The YouTube tutorial is published at https://www.youtube.com/watch?v=6AnIBlg5ixY (public, custom thumbnail) and embedded
+   on page 747. The Short (`docs/videos/wbw-footer-builder-short.mp4`, no sound) and the social posts in VIDEO-PROMPTS.md
+   sections 18–19 are not posted yet.
 
 ## Media
 
