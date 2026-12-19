@@ -43,9 +43,15 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
 2. **WBW Downloads**: copy `dist/wbw-smart-cart.zip` and `dist/wbw-orbit-search.zip` into
    `wp-content/plugins/wbw-downloads/files/` so `/downloads/wbw-smart-cart.zip` and `/downloads/wbw-orbit-search.zip` work.
 3. Publish draft pages 688 and 689, and add both to the Free WordPress Plugins page.
-4. **WBW Header Builder**: add the product `wbw-header-builder` (WBW Header Builder Plugin) to the license server,
-   and put `dist/wbw-header-builder.zip` where `/downloads/wbw-header-builder.zip` is served from (it returns 404 until then).
-   The tutorial page (`/wbw-header-builder-plugin/`, page 734) and the Free Plugins entry are already published.
+4. ~~**WBW Header Builder** licence product and download~~: done. The key form lists `wbw-header-builder`,
+   and `/downloads/wbw-header-builder.zip` is served from the default branch's `dist/`.
+5. **WBW Header Builder on social media** (posted 19 Dec 2026):
+   - Posted: Facebook (tutorial video, plus the Short as a Reel with a Bangla caption), Instagram (the Short as a Reel, English and Bangla),
+     LinkedIn (tutorial video), Threads (thumbnail and link).
+   - YouTube: the tutorial is scheduled for 20 Dec, because Windsor's free plan allows 1 upload a day.
+     The header Short and the Footer Builder Short follow on later days.
+   - TikTok: post `videos/wbw-header-builder-short.mp4` by hand in the TikTok app.
+     The API refuses video links that are not on a verified domain.
 
 ## Media
 
