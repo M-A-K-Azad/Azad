@@ -51,8 +51,9 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
    on GitHub, pinned to commit 5772a78. To use `/downloads/wbw-footer-builder.zip` instead, copy
    `dist/wbw-footer-builder.zip` into `wp-content/plugins/wbw-downloads/files/` and update both links.
 5. The YouTube tutorial is published at https://www.youtube.com/watch?v=6AnIBlg5ixY (public, custom thumbnail) and embedded
-   on page 747. The Short (`docs/videos/wbw-footer-builder-short.mp4`, no sound) and the social posts in VIDEO-PROMPTS.md
-   sections 18–19 are not posted yet.
+   on page 747. The tutorial is also posted as a native video on the "Web Builder WordPress" LinkedIn page.
+   Not yet posted: the Short (`docs/videos/wbw-footer-builder-short.mp4`, no sound), because Windsor's free plan allows
+   one YouTube upload a day. Also not posted: the Facebook, Instagram, Threads, X and Pinterest captions in VIDEO-PROMPTS.md section 19.
 
 ## Media
 
