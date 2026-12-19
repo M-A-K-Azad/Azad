@@ -1,13 +1,14 @@
-# WBW free plugins: Smart Cart, Orbit Search, Code Snippet
+# WBW free plugins: Smart Cart, Orbit Search, Code Snippet, Footer Builder
 
 Free plugins by WBW (webbuilderwordpress.com). Smart Cart and Orbit Search are rebuilt from the earlier Borno
-plugins. Code Snippet is rebuilt from Premium Code Snippet.
+plugins. Code Snippet is rebuilt from Premium Code Snippet. Footer Builder is new.
 
 | Plugin | Source | Install ZIP | Tutorial page (draft) |
 |--------|--------|-------------|-----------------------|
 | WBW Smart Cart 1.1.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | webbuilderwordpress.com/?page_id=688 |
 | WBW Orbit Search 2.1.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | webbuilderwordpress.com/?page_id=689 |
 | WBW Code Snippet 1.0.0 | `plugins/wbw-code-snippet/` | `dist/wbw-code-snippet.zip` | webbuilderwordpress.com/wbw-code-snippet-plugin/ |
+| WBW Footer Builder 1.0.0 | `plugins/wbw-footer-builder/` | `dist/wbw-footer-builder.zip` | webbuilderwordpress.com/wbw-footer-builder-plugin/ |
 
 ## What's new
 
@@ -25,7 +26,17 @@ and How to Use tab, and converts core Code / Preformatted blocks. Without an act
 It imports `pcs_settings`, deactivates Premium Code Snippet, and keeps old `pcs/code-snippet` blocks and
 `pcs_code_snippet` Elementor widgets rendering.
 
-All three need a free WBW key (Settings → WBW Licenses). Activating them deactivates the old versions.
+**WBW Footer Builder**: replaces the footer of any theme with three rows: an above footer (brand introduction,
+social icons, highlights, newsletter, promotion), a primary footer (main navigation, services, resources, contact
+information, useful links) and a below footer (copyright, legal links, payment methods, social media). Every item has an
+on/off switch and options, and can be dragged to another column or row (up to 6 columns per row). It has brand colours per
+row, 8 presets, a live desktop / phone preview, and a phone accordion and back-to-top button. The newsletter saves
+sign-ups on the site (CSV export) or posts them to Mailchimp or another service. A master on/off switch lists the theme and
+plugin footers it will hide (block themes, Astra, GeneratePress, Kadence, OceanWP, Storefront, Neve, Blocksy, Elementor
+Pro, HFE and others) and asks before switching. Nothing is deleted, so switching off brings the old footer back. Without
+an active key the above footer row is paused, and the primary and below footer keep working.
+
+All four need a free WBW key (Settings → WBW Licenses). Activating them deactivates the old versions.
 
 ## Steps left on webbuilderwordpress.com
 
@@ -34,9 +45,16 @@ All three need a free WBW key (Settings → WBW Licenses). Activating them deact
 2. **WBW Downloads**: copy `dist/wbw-smart-cart.zip` and `dist/wbw-orbit-search.zip` into
    `wp-content/plugins/wbw-downloads/files/` so `/downloads/wbw-smart-cart.zip` and `/downloads/wbw-orbit-search.zip` work.
 3. Publish draft pages 688 and 689, and add both to the Free WordPress Plugins page.
+4. **WBW Footer Builder**: add the product `wbw-footer-builder` (WBW Footer Builder Plugin) to the WBW License Server.
+   The tutorial page links to `/get-license-key/?product=wbw-footer-builder`, and a key can't be issued until the product
+   exists. The download is served from the media library for now. To use `/downloads/wbw-footer-builder.zip` instead, copy
+   `dist/wbw-footer-builder.zip` into `wp-content/plugins/wbw-downloads/files/` and update the page link.
 
 ## Media
 
 - `screenshots/`: 22 screenshots of the admin pages, front end and mobile
+- `screenshots/footer-builder-*.png`: 15 screenshots of WBW Footer Builder (builder, item options, content, colours,
+  phone preview, switch-on dialog, licence, front end, mobile)
 - `videos/demo-orbit-search-and-smart-cart.mp4`: 18-second screen recording
+- `videos/wbw-footer-builder-*`: YouTube tutorial, Short, thumbnail and Short cover
 - `VIDEO-PROMPTS.md`: prompts for the promo videos (YouTube tutorial, Shorts/Reels/TikTok, feed ad, thumbnails, English and Bangla voice-over)

@@ -395,3 +395,129 @@ Features: 25 languages (HTML, CSS, JS, PHP, Python, SQL, Bash…), 9 themes incl
 **Voiceover script (ElevenLabs, voice "Justin Time – Warm eLearning Narrator", eleven_multilingual_v2):**
 
 > Does the code on your WordPress site look plain and boring? In this video, I'll show you WBW Code Snippet, a free plugin that turns it into beautiful, colourful code, with a one-click copy button. To install it, download the free zip from webbuilderwordpress.com. In your dashboard, go to Plugins, Add New, Upload Plugin. Choose the zip, click Install Now, then Activate. Next, your free key. On the Get License Key page, choose WBW Code Snippet, enter your website and email, and copy the key. Paste it in Settings, WBW Licenses, and click Save. When it says active, you're ready. Now open Settings, Code Snippet. Pick a default theme, and change the Copy button text, in any language. The live preview shows every change instantly. Not sure which theme to choose? The Theme Gallery shows all nine themes, from light and dark to Ocean and Purple. Click Use as default, and you're done. To add code to a post, open the block editor and insert the WBW Code Snippet block. Paste your code, then choose the language, add a file name, turn on line numbers, and highlight the lines that matter. Using Elementor? Drag in the WBW Code Snippet widget. Anywhere else, use the wbw code shortcode. On your site, visitors see clean, highlighted code. One click on Copy code, and it's on their clipboard. WBW Code Snippet is one hundred percent free. Download it, and get your free key, at webbuilderwordpress.com slash free plugins. If this helped, like the video, and subscribe for more free WordPress tools.
+
+---
+
+# WBW Footer Builder (added later)
+
+Sections 16–17 are used by WBW Header Builder on another branch, so the Footer Builder starts at 18.
+
+## 18. Short / Reel / TikTok – WBW Footer Builder (25 s, 9:16)
+
+Rendered from this prompt: `docs/videos/wbw-footer-builder-short.mp4` (cover: `docs/videos/wbw-footer-builder-short-cover.jpg`).
+
+```
+Vertical 9:16 short video, 25 seconds, for the free WordPress plugin "WBW Footer Builder" by WBW.
+Dark navy-to-purple gradient background, slowly turning rings, bold white captions with an orange-pink highlight word.
+
+Shots:
+1 (0–3.5 s) A plain, grey default theme footer that wobbles. Caption: "Your footer looks boring 😴"
+2 (3.5–8 s) The same site with a WBW footer: brand, social icons, highlights, newsletter, 5 link columns,
+  copyright, legal links and payment badges. Tags pop in: "Above footer", "Primary footer", "Below footer".
+  Caption: "Make it beautiful"
+3 (8–12.5 s) Real screen capture: an item is dragged from column 4 to column 1 in the builder.
+  Caption: "Switch. Drag. Done." Tag: "On/off switch for every item"
+4 (12.5–17 s) The live preview flips through presets (WBW, Ocean, Sunset, Forest, Candy, Light, Dark) with a counter.
+  Caption: "8 presets or your brand colours"
+5 (17–21 s) A phone scrolls through the footer: one column, accordion link lists, back-to-top button.
+  Caption: "Perfect on phones" Tag: "Replaces any theme footer"
+6 (21–25 s) End card: WBW logo, "100% FREE", "webbuilderwordpress.com", "Link in bio".
+```
+
+## 19. Upload text – WBW Footer Builder Short
+
+- **YouTube Shorts title:** Your WordPress footer looks boring 😴 Fix it free #shorts
+- **Description:** Free WordPress footer builder: 3 footer rows, drag & drop, on/off switches and your brand colours – on any theme. Tutorial: https://webbuilderwordpress.com/wbw-footer-builder-plugin/ #shorts #WordPress #WebDesign
+- **Pinned comment:** "Free download + free key 👉 webbuilderwordpress.com/wbw-footer-builder-plugin"
+- **Tags:** wordpress footer, footer builder, custom footer wordpress, wordpress footer plugin, drag and drop footer, footer widgets, astra footer, elementor footer alternative, webbuilderwordpress, wbw
+
+### Instagram Reels / TikTok
+```
+Your WordPress footer, but make it pro 😎
+3 rows, drag & drop, your colours. Works with any theme. Free plugin – link in bio 🔗
+#wordpress #webdesign #webdevelopment #wordpressplugin #footer #smallbusiness #freelancer
+```
+
+### Facebook / LinkedIn
+```
+🎁 New FREE plugin: WBW Footer Builder
+
+Give any WordPress theme a professional footer, without code:
+✅ Above footer: brand intro, social icons, highlights, newsletter, promotion
+✅ Primary footer: main navigation, services, resources, contact info, useful links
+✅ Below footer: copyright, legal links, payment methods, social media
+✅ On/off switch and drag & drop for every item
+✅ Your brand colours + 8 presets, live desktop / phone preview
+✅ Replaces your theme's footer – and brings it back when you switch off
+
+Download + free key 👉 https://webbuilderwordpress.com/wbw-footer-builder-plugin/
+#WordPress #WebDesign #FreePlugin
+```
+
+### Threads / X
+```
+Made a free WordPress plugin that replaces any theme's footer with this 👇
+3 rows, drag & drop, on/off switches, brand colours, newsletter + payment badges.
+https://webbuilderwordpress.com/wbw-footer-builder-plugin/
+```
+
+### Bangla (Facebook / Reels)
+```
+যেকোনো WordPress থিমে এখন প্রফেশনাল ফুটার – কোনো কোড ছাড়াই! 🚀
+৩টি ফুটার সারি, ড্র্যাগ অ্যান্ড ড্রপ, অন/অফ সুইচ আর আপনার ব্র্যান্ডের রং – সম্পূর্ণ ফ্রি প্লাগইন।
+ডাউনলোড 👉 https://webbuilderwordpress.com/wbw-footer-builder-plugin/
+```
+
+### Pinterest
+- **Title:** Free WordPress Footer Builder – Drag & Drop Footer for Any Theme
+- **Board:** Free WordPress Plugins
+- **Link:** https://webbuilderwordpress.com/wbw-footer-builder-plugin/
+
+---
+
+## 20. WBW Footer Builder – YouTube tutorial (≈3:25)
+
+File: `docs/videos/wbw-footer-builder-tutorial.mp4` · Thumbnail: `docs/videos/wbw-footer-builder-tutorial-thumbnail.jpg`
+
+**Title:** Custom Footer for ANY WordPress Theme – Free Drag & Drop Footer Builder (Tutorial)
+
+**Description:**
+
+```
+Replace your theme's footer with a beautiful 3-row footer – drag & drop, on/off switches and your brand colours – for free.
+
+0:00 What WBW Footer Builder does
+0:20 The 3 footer rows
+0:48 Install the plugin
+1:05 Get your free key (and renewal reminders)
+1:29 Footer Builder: switch items on/off, edit them
+1:44 Drag & drop, columns, add items
+1:57 Content: logo, contact, social, newsletter, payments
+2:16 Colours & style presets
+2:31 Phone preview
+2:40 Switch it on (your old footer is hidden, never deleted)
+3:01 The result
+3:10 Download
+
+⬇️ Download free + tutorial with screenshots: https://webbuilderwordpress.com/wbw-footer-builder-plugin/
+🔑 Free key: https://webbuilderwordpress.com/get-license-key/?product=wbw-footer-builder
+🧩 All free plugins: https://webbuilderwordpress.com/free-plugins/
+
+Features: above footer (brand intro, social icons, highlights, newsletter, promotion), primary footer (main navigation, services,
+resources, contact information, useful links), below footer (copyright, legal links, payment methods, social media). On/off
+switch and drag & drop for every item, up to 6 columns per row, 8 colour presets plus your own brand colours, live desktop /
+phone preview, phone accordion, back-to-top button, newsletter that saves sign-ups (CSV) or sends them to Mailchimp.
+Works with block themes, Astra, GeneratePress, Kadence, OceanWP, Storefront, Neve, Blocksy, Elementor and more.
+
+#wordpress #wordpressplugin #webdesign #footer #wordpresstutorial
+```
+
+**Tags:** wordpress footer, custom footer wordpress, footer builder, wordpress footer plugin, drag and drop footer, change footer wordpress, remove theme footer, free wordpress plugin, wbw footer builder
+
+**Category:** Science & Technology · Not made for kids · Add to playlist "Free WordPress Plugins"
+
+(Chapter times are approximate. Check them against the final render before uploading.)
+
+**Voiceover script (ElevenLabs, voice "Justin Time – Warm eLearning Narrator", eleven_multilingual_v2):**
+
+> Want a beautiful, professional footer on any WordPress theme, without writing a single line of code? In this video, I'll show you WBW Footer Builder: a free plugin that gives your site three footer rows, which you can switch on, off, and drag into place. The above footer is for your brand introduction, social icons, highlights, a newsletter, and a promotion. The primary footer holds your main navigation, services, resources, contact information, and useful links. And the below footer shows your copyright, legal links, payment methods, and social media. To install it, download the free zip from webbuilderwordpress.com. In your dashboard, go to Plugins, Add New, Upload Plugin. Choose the zip, click Install Now, then Activate. Next, get your free key. On the Get License Key page, choose WBW Footer Builder, enter your website and email, and copy the key. Paste it in Settings, WBW Licenses, and click Save. The key is free, and renews every month. Before it ends, the plugin reminds you, with a one-click Renew link. Now open WBW Footer in your dashboard menu. The Footer Builder tab shows all three rows. Every item has its own switch: turn it on or off with one click. Click the gear to change its heading, text, links, or icon. To rearrange your footer, just drag an item to another column, or even another row. You can choose how many columns each row has, add new items, and hide any item on phones. In the Content tab, add your logo, about text, contact details, and social media links. Choose where newsletter sign-ups go: this website, or your email marketing service. Then tick the payment methods you accept. In Colours and Style, pick a ready-made preset, or set your own brand colours for every row, along with text size, spacing, and rounded corners. The live preview updates instantly. Switch the preview to Phone. On mobiles, the footer stacks into one column, and long link lists fold into a neat accordion. When you're happy, switch WBW Footer on. The plugin tells you which existing footer it will replace, from your theme or another plugin. Click Yes, switch and save. Nothing is deleted. Switch it off at any time, and your old footer comes back. And here's the result: a fast, lightweight footer on your live site, with a working newsletter form and a back-to-top button. WBW Footer Builder is one hundred percent free. Download it, and get your free key, at webbuilderwordpress.com slash free plugins. If this helped, like the video, and subscribe for more free WordPress tools.
