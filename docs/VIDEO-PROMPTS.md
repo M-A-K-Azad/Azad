@@ -395,3 +395,109 @@ Features: 25 languages (HTML, CSS, JS, PHP, Python, SQL, Bash…), 9 themes incl
 **Voiceover script (ElevenLabs, voice "Justin Time – Warm eLearning Narrator", eleven_multilingual_v2):**
 
 > Does the code on your WordPress site look plain and boring? In this video, I'll show you WBW Code Snippet, a free plugin that turns it into beautiful, colourful code, with a one-click copy button. To install it, download the free zip from webbuilderwordpress.com. In your dashboard, go to Plugins, Add New, Upload Plugin. Choose the zip, click Install Now, then Activate. Next, your free key. On the Get License Key page, choose WBW Code Snippet, enter your website and email, and copy the key. Paste it in Settings, WBW Licenses, and click Save. When it says active, you're ready. Now open Settings, Code Snippet. Pick a default theme, and change the Copy button text, in any language. The live preview shows every change instantly. Not sure which theme to choose? The Theme Gallery shows all nine themes, from light and dark to Ocean and Purple. Click Use as default, and you're done. To add code to a post, open the block editor and insert the WBW Code Snippet block. Paste your code, then choose the language, add a file name, turn on line numbers, and highlight the lines that matter. Using Elementor? Drag in the WBW Code Snippet widget. Anywhere else, use the wbw code shortcode. On your site, visitors see clean, highlighted code. One click on Copy code, and it's on their clipboard. WBW Code Snippet is one hundred percent free. Download it, and get your free key, at webbuilderwordpress.com slash free plugins. If this helped, like the video, and subscribe for more free WordPress tools.
+
+---
+
+## 16. WBW Header Builder – Short / Reel / TikTok (20 s, 9:16)
+
+File: `docs/videos/wbw-header-builder-short.mp4` · Cover: `docs/videos/wbw-header-builder-short-cover.jpg`
+
+Voiceover (ElevenLabs, "Justin Time – Warm eLearning Narrator", eleven_multilingual_v2):
+
+> Need a better header on your WordPress site? WBW Header Builder adds a top bar, a main header and a search row to any theme. Switch items on or off, drag them around, pick your brand colours, and you're live. It's free at webbuilderwordpress.com.
+
+Shots: 0–3 s title card "Need a better header?" · 3–9 s live header with sticky scroll · 9–13 s builder: toggle and drag ·
+13–16 s colour presets · 16–20.5 s phone with the mobile drawer, "100% FREE", webbuilderwordpress.com.
+
+- **YouTube Shorts title:** Your WordPress header, but better 😎 Free plugin #shorts
+- **Description:** Free WordPress header builder: top bar, main header and search row for any theme. Tutorial: https://webbuilderwordpress.com/wbw-header-builder-plugin/ #shorts #WordPress #WebDesign
+- **Pinned comment:** "Free download + free key 👉 webbuilderwordpress.com/wbw-header-builder-plugin"
+- **Tags:** wordpress header, header builder wordpress, top bar wordpress, announcement bar, sticky header, free wordpress plugin, webbuilderwordpress, wbw
+
+### Instagram Reels / TikTok
+```
+Your WordPress header in 2 minutes 🔥
+Top bar + menu + search row, drag & drop, your brand colours. Free plugin – link in bio 🔗
+#wordpress #webdesign #wordpressplugin #website #smallbusiness #webdeveloper
+```
+
+### Facebook / LinkedIn
+```
+🎁 New FREE plugin: WBW Header Builder
+
+A complete header for ANY WordPress theme:
+✅ Top bar: phone, email, social icons, scrolling announcement, account, wishlist, cart
+✅ Main header: logo, menu, search, icons and a Get a Quote button
+✅ Below-header row: search bar and product categories
+✅ Switch every item on/off and drag to rearrange
+✅ Your brand colours, sticky header, mobile menu
+✅ Replaces your theme's header safely – switch back any time
+
+Download + free key 👉 https://webbuilderwordpress.com/wbw-header-builder-plugin/
+#WordPress #WebDesign #FreePlugin
+```
+
+### Threads / X
+```
+Built a free WordPress plugin that gives ANY theme a proper header 👇
+Top bar, menu, search row. Toggle + drag every item, brand colours, sticky, mobile drawer.
+https://webbuilderwordpress.com/wbw-header-builder-plugin/
+```
+
+### Bangla (Facebook / Reels)
+```
+যেকোনো WordPress থিমে এখন প্রফেশনাল হেডার! 🔥
+টপ বার, মেনু, সার্চ বার – প্রতিটি অপশন অন/অফ করুন, ড্র্যাগ করে সাজান, নিজের ব্র্যান্ডের রঙ দিন। সম্পূর্ণ ফ্রি প্লাগইন।
+ডাউনলোড 👉 https://webbuilderwordpress.com/wbw-header-builder-plugin/
+```
+
+### Pinterest
+- **Title:** Free WordPress Header Builder – Top Bar, Menu & Search for Any Theme
+- **Board:** Free WordPress Plugins
+- **Link:** https://webbuilderwordpress.com/wbw-header-builder-plugin/
+
+---
+
+## 17. WBW Header Builder – YouTube tutorial (2:40)
+
+File: `docs/videos/wbw-header-builder-tutorial.mp4` · Thumbnail: `docs/videos/wbw-header-builder-tutorial-thumbnail.jpg`
+(web copy on the site: media 733)
+
+**Title:** Custom Header for ANY WordPress Theme – Free Header Builder Plugin (Top Bar, Menu, Search)
+
+**Description:**
+
+```
+Give any WordPress theme a professional header – a top bar, your logo and menu, and a search row – without changing your theme. Free.
+
+0:00 What WBW Header Builder does
+0:16 Install the plugin
+0:30 Get your free key
+0:44 The Header Builder: 3 rows, 3 zones
+1:00 Switch items on/off and drag to rearrange
+1:13 Item options (Get a Quote → Book a Call)
+1:20 Content: phone, email, social links, announcement, logo
+1:34 Brand colours and presets
+1:45 Phone preview and settings (sticky, width, breakpoint)
+1:55 Switch it on – what gets hidden
+2:07 The result: sticky header, dropdowns, categories, search, mobile menu
+2:25 Download
+
+⬇️ Download free + tutorial with screenshots: https://webbuilderwordpress.com/wbw-header-builder-plugin/
+🔑 Free key: https://webbuilderwordpress.com/get-license-key/?product=wbw-header-builder
+🧩 All free plugins: https://webbuilderwordpress.com/free-plugins/
+
+Items: logo, site icon, menu, search icon, search bar, product categories, My Account, wishlist, cart with count and total, button, phone, email, WhatsApp, address, opening hours, social icons, scrolling announcement, text and custom HTML. Works with block and classic themes, Astra, GeneratePress, Kadence, OceanWP, Storefront, Neve, Blocksy, Divi and Elementor Pro headers. WooCommerce, YITH and TI wishlist ready.
+
+#wordpress #wordpressplugin #webdesign #headerbuilder #wordpresstutorial
+```
+
+**Tags:** wordpress header builder, custom header wordpress, wordpress top bar, announcement bar wordpress, sticky header wordpress, replace theme header, free wordpress plugin, woocommerce header, wbw header builder
+
+**Category:** Science & Technology · Not made for kids · Add to playlist "Free WordPress Plugins"
+
+**Voiceover script (ElevenLabs, voice "Justin Time – Warm eLearning Narrator", eleven_multilingual_v2, one clip per chapter):**
+
+> Want a professional header on your WordPress site, with a top bar, your logo and menu, and a search bar, without changing your theme? Meet WBW Header Builder, a free plugin that works with any theme. Download the plugin from webbuilderwordpress.com. Then in WordPress, go to Plugins, Add New, Upload Plugin, choose the zip file, and activate it. Next, get your free license key from the website, paste it under Settings, WBW Licenses, and click Activate. The plugin reminds you before the key needs renewing. Now open WBW Header in the dashboard menu. The Header Builder shows three rows: the top bar, the main header, and the below-header row. Each row has a left, center and right zone. Every item has an on and off switch. Turn off anything you don't need, and drag items to rearrange them, even from one row to another. The live preview updates as you go. Click the gear on any item to change its options. Here, I'm changing the Get Quote button to say Book a Call. In the Content tab, add your phone number, email, social links, and the announcement text that scrolls across the top bar. You can upload your logo here too. In Colours and Style, pick a ready-made colour preset, or set your own brand colours for each row, the buttons, and the accent. Switch the preview to Phone to check the mobile layout. In Settings, choose a sticky header, the container width, and the mobile breakpoint. When you're ready, turn on the master switch. The plugin tells you which existing header it will hide. Nothing is deleted, and you can switch back at any time. And here's the result on the live site: a sticky header, dropdown menus, product categories, a full-screen search, and a clean mobile menu. WBW Header Builder is free. Download it and get your free key at webbuilderwordpress.com. If this helped, like the video and subscribe for more free WordPress tools.
+
+(On screen the key button is labelled "Save & check"; the caption in the video makes that clear.)
