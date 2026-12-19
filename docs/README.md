@@ -47,9 +47,9 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
 3. Publish draft pages 688 and 689, and add both to the Free WordPress Plugins page.
 4. **WBW Footer Builder**: done: the product `wbw-footer-builder` (WBW Footer Builder Plugin) is in the WBW License Server
    (WBW Licenses → Settings → Products). The key form offers it and `/wp-json/wbw/v1/check` points to its tutorial.
-   The media library refuses ZIP files, so the tutorial page (747) and the Free Plugins page (153) link to the ZIP
-   on GitHub, pinned to commit 5772a78. To use `/downloads/wbw-footer-builder.zip` instead, copy
-   `dist/wbw-footer-builder.zip` into `wp-content/plugins/wbw-downloads/files/` and update both links.
+   The ZIP is served at `/downloads/wbw-footer-builder.zip` (copied into `wp-content/plugins/wbw-downloads/files/`),
+   and the tutorial page (747) and the Free Plugins page (153) link there. Files in that folder are lost if WBW Downloads
+   is ever reinstalled from a ZIP, so copy `dist/wbw-footer-builder.zip` back in that case.
 5. The YouTube tutorial is published at https://www.youtube.com/watch?v=6AnIBlg5ixY (public, custom thumbnail) and embedded
    on page 747. The tutorial is also posted as a native video on the "Web Builder WordPress" LinkedIn page.
    Not yet posted: the Short (`docs/videos/wbw-footer-builder-short.mp4`, no sound), because Windsor's free plan allows
