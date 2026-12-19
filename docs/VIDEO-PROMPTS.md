@@ -283,3 +283,75 @@ Free to download, with a free key: https://webbuilderwordpress.com/free-plugins/
 - `docs/screenshots/` – 22 real screenshots (admin + front end + mobile)
 - `docs/videos/demo-orbit-search-and-smart-cart.mp4` – 18-second real screen recording (orbit search,
   live suggestions, quantity counter, Add to Cart)
+
+---
+
+# WBW Code Snippet (added later)
+
+## 13. Short / Reel / TikTok – WBW Code Snippet (25 s, 9:16)
+
+Rendered from this prompt: `docs/videos/wbw-code-snippet-short.mp4` (cover: `docs/videos/wbw-code-snippet-short-cover.jpg`).
+
+```
+Vertical 9:16 short video, 25 seconds, for the free WordPress plugin "WBW Code Snippet" by WBW.
+Dark navy-to-purple gradient background, slowly turning rings, bold white captions with an orange-pink highlight word.
+
+Shots:
+1 (0–3.5 s) A plain, grey WordPress code block that wobbles slightly. Caption: "Your code looks boring"
+2 (3.5–7.5 s) Whoosh → the same code as a WBW Code Snippet: window dots, file name, language badge, line numbers,
+  a highlighted line. Tags pop in: "Syntax highlighting", "Line numbers", "Highlighted lines". Caption: "Make it beautiful"
+3 (7.5–12 s) The snippet flips through all 9 themes (Light, Dark, Purple, Monokai, Ocean, Solarized, Forest, Sunrise, Auto)
+  with a counter. Caption: "9 themes. Pick your favourite."
+4 (12–15.5 s) A cursor clicks "Copy" → it turns green "Copied!", zoom in on the button. Caption: "Copy in one click"
+5 (15.5–19.5 s) Gutenberg editor with the block and its settings sidebar; a pill shows [wbw_code lang="php"] … [/wbw_code].
+  Caption: "Gutenberg. Elementor. Shortcode."
+6 (19.5–25 s) End card: WBW logo, "100% FREE", "webbuilderwordpress.com", "Link in bio".
+```
+
+## 14. Upload text – WBW Code Snippet
+
+- **YouTube Shorts title:** Your WordPress code looks boring 😴 Fix it free #shorts
+- **Description:** Free WordPress code snippet plugin: 9 themes, syntax highlighting, line numbers and a copy button. Tutorial: https://webbuilderwordpress.com/wbw-code-snippet-plugin/ #shorts #WordPress #WebDevelopment
+- **Pinned comment:** "Free download + free key 👉 webbuilderwordpress.com/free-plugins"
+- **Tags:** wordpress code block, syntax highlighter wordpress, code snippet plugin, copy code button, gutenberg code block, elementor code widget, prism wordpress, webbuilderwordpress, wbw
+
+### Instagram Reels / TikTok
+```
+Your WordPress code, but make it pretty 💅💻
+9 themes + one-click copy. Free plugin – link in bio 🔗
+#wordpress #webdevelopment #coding #programming #webdesign #wordpressplugin #developer
+```
+
+### Facebook / LinkedIn
+```
+🎁 New FREE plugin: WBW Code Snippet
+
+Show code on your WordPress site the way developers expect:
+✅ Syntax highlighting in 25 languages
+✅ 9 themes (including auto light / dark)
+✅ Line numbers, highlighted lines, file-name title
+✅ One-click copy button
+✅ Gutenberg block, Elementor widget and shortcode
+
+Download + free key 👉 https://webbuilderwordpress.com/wbw-code-snippet-plugin/
+#WordPress #WebDevelopment #FreePlugin
+```
+
+### Threads / X
+```
+Made a free WordPress plugin that turns boring code blocks into this 👇
+9 themes, line highlighting, one-click copy. Gutenberg + Elementor + shortcode.
+https://webbuilderwordpress.com/wbw-code-snippet-plugin/
+```
+
+### Bangla (Facebook / Reels)
+```
+আপনার WordPress সাইটের কোড ব্লক এখন হবে সুন্দর! 💻
+৯টি থিম, লাইন নম্বর, হাইলাইট আর এক ক্লিকে কপি – সম্পূর্ণ ফ্রি প্লাগইন।
+ডাউনলোড 👉 https://webbuilderwordpress.com/wbw-code-snippet-plugin/
+```
+
+### Pinterest
+- **Title:** Free WordPress Code Snippet Plugin – 9 Themes & Copy Button
+- **Board:** Free WordPress Plugins
+- **Link:** https://webbuilderwordpress.com/wbw-code-snippet-plugin/
