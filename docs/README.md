@@ -52,6 +52,8 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
    is ever reinstalled from a ZIP, so copy `dist/wbw-footer-builder.zip` back in that case.
    **WBW Header Builder** (from branch `claude/magical-brahmagupta-ygulce`) is set up the same way: the product
    `wbw-header-builder` is in the licence server, and its ZIP is served at `/downloads/wbw-header-builder.zip`.
+   Its videos are posted on the Facebook Page (the tutorial with the English caption, the Short as a Reel with the
+   Bangla caption) and on Instagram (the Short as two Reels, English and Bangla).
 5. The YouTube tutorial is published at https://www.youtube.com/watch?v=6AnIBlg5ixY (public, custom thumbnail) and embedded
    on page 747. The tutorial is also posted as a native video on the "Web Builder WordPress" LinkedIn page.
    Not yet posted: the Short (`docs/videos/wbw-footer-builder-short.mp4`, no sound), because Windsor's free plan allows
