@@ -1,0 +1,34 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wbw/code-snippet",
+	"title": "WBW Code Snippet",
+	"category": "text",
+	"icon": "editor-code",
+	"description": "Syntax-highlighted code with themes, line numbers and a one-click copy button.",
+	"keywords": [ "code", "snippet", "syntax", "highlight", "html", "css", "javascript", "php" ],
+	"textdomain": "wbw-code-snippet",
+	"attributes": {
+		"code": { "type": "string", "default": "" },
+		"language": { "type": "string", "default": "javascript" },
+		"theme": { "type": "string", "default": "default" },
+		"title": { "type": "string", "default": "" },
+		"showLineNumbers": { "type": "boolean", "default": true },
+		"highlightLines": { "type": "string", "default": "" },
+		"wrapLines": { "type": "boolean", "default": false },
+		"showLanguage": { "type": "boolean", "default": true },
+		"showCopy": { "type": "boolean", "default": true },
+		"windowDots": { "type": "boolean", "default": false },
+		"fontSize": { "type": "number", "default": 14 },
+		"maxHeight": { "type": "number", "default": 0 }
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "wbwcs-block-editor",
+	"editorStyle": "wbwcs-editor",
+	"style": "wbwcs-frontend",
+	"viewScript": "wbwcs-frontend"
+}

@@ -1,12 +1,13 @@
-# WBW Smart Cart & WBW Orbit Search
+# WBW free plugins: Smart Cart, Orbit Search, Code Snippet
 
-Two free WooCommerce plugins by WBW (webbuilderwordpress.com), rebuilt from the earlier Borno Smart Cart
-and Borno Orbit Search plugins.
+Free plugins by WBW (webbuilderwordpress.com). Smart Cart and Orbit Search are rebuilt from the earlier Borno
+plugins. Code Snippet is rebuilt from Premium Code Snippet.
 
 | Plugin | Source | Install ZIP | Tutorial page (draft) |
 |--------|--------|-------------|-----------------------|
 | WBW Smart Cart 1.1.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | webbuilderwordpress.com/?page_id=688 |
 | WBW Orbit Search 2.1.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | webbuilderwordpress.com/?page_id=689 |
+| WBW Code Snippet 1.0.0 | `plugins/wbw-code-snippet/` | `dist/wbw-code-snippet.zip` | webbuilderwordpress.com/wbw-code-snippet-plugin/ |
 
 ## What's new
 
@@ -18,7 +19,13 @@ the box background and border; Add to Cart and Buy Now colours (gradient or soli
 upload your own icon or logo, drag to reorder, adjust icon size and orbit speed, brand colours and text,
 live preview, How to Use tab.
 
-Both need a free WBW key (Settings → WBW Licenses). Activating them deactivates the old Borno versions.
+**WBW Code Snippet**: Gutenberg block, Elementor widget and `[wbw_code]` shortcode with 9 themes, 25 languages,
+line numbers and highlighting, window dots and a copy button. It adds a WBW settings page with live preview, theme gallery
+and How to Use tab, and converts core Code / Preformatted blocks. Without an active key, snippets show as plain code.
+It imports `pcs_settings`, deactivates Premium Code Snippet, and keeps old `pcs/code-snippet` blocks and
+`pcs_code_snippet` Elementor widgets rendering.
+
+All three need a free WBW key (Settings → WBW Licenses). Activating them deactivates the old versions.
 
 ## Steps left on webbuilderwordpress.com
 

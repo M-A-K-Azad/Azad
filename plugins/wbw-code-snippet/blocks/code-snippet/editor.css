@@ -1,0 +1,44 @@
+/* Block editor only. Theme colours come from wbwcs-frontend.css. */
+:is(.wp-block-wbw-code-snippet, .wp-block-pcs-code-snippet) .wbwcs-editor-input {
+	display: block;
+	width: 100%;
+	box-sizing: border-box;
+	min-height: 110px;
+	margin: 0 0 8px;
+	padding: 12px 14px;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+	font-size: 13px;
+	line-height: 1.6;
+	tab-size: 4;
+	color: #1e1e1e;
+	background: #fff;
+	border: 1px dashed #8c8f94;
+	border-radius: 6px;
+	resize: vertical;
+}
+
+:is(.wp-block-wbw-code-snippet, .wp-block-pcs-code-snippet) .wbwcs-editor-input:focus {
+	border-style: solid;
+	border-color: var(--wp-admin-theme-color, #3858e9);
+	box-shadow: 0 0 0 1px var(--wp-admin-theme-color, #3858e9);
+	outline: none;
+}
+
+:is(.wp-block-wbw-code-snippet, .wp-block-pcs-code-snippet) .wbwcs-editor-preview {
+	margin: 0;
+}
+
+:is(.wp-block-wbw-code-snippet, .wp-block-pcs-code-snippet) .wbwcs-editor-preview .wbwcs-copy {
+	cursor: default;
+}
+
+.wbwcs-license-note {
+	margin: 0 0 8px;
+	padding: 10px 12px;
+	font-size: 12px;
+	line-height: 1.5;
+	color: #6b3d00;
+	background: #fff8e5;
+	border-left: 4px solid #dba617;
+	border-radius: 4px;
+}

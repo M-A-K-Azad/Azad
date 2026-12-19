@@ -1,0 +1,325 @@
+/* ==========================================================================
+   WBW Code Snippet - front-end styles
+   Every theme is just a set of CSS variables. To add your own theme, copy
+   one block below, rename it to .wbwcs-theme-yourname and change the colours.
+   ========================================================================== */
+
+/* ---------- Themes ---------- */
+.wbwcs-theme-light {
+	--wbwcs-bg: #fafbfc; --wbwcs-header-bg: #f1f3f5; --wbwcs-fg: #24292f; --wbwcs-muted: #6a737d;
+	--wbwcs-border: #e1e4e8; --wbwcs-accent: #0969da; --wbwcs-hl: rgba(9, 105, 218, .10); --wbwcs-gutter: #9aa4af;
+	--wbwcs-c-comment: #6a737d; --wbwcs-c-punct: #57606a; --wbwcs-c-tag: #116329; --wbwcs-c-number: #0550ae;
+	--wbwcs-c-attr: #953800; --wbwcs-c-string: #0a3069; --wbwcs-c-keyword: #cf222e; --wbwcs-c-function: #8250df;
+	--wbwcs-c-variable: #e36209; --wbwcs-c-operator: #cf222e;
+}
+.wbwcs-theme-dark {
+	--wbwcs-bg: #0d1117; --wbwcs-header-bg: #161b22; --wbwcs-fg: #e6edf3; --wbwcs-muted: #8b949e;
+	--wbwcs-border: #30363d; --wbwcs-accent: #58a6ff; --wbwcs-hl: rgba(88, 166, 255, .15); --wbwcs-gutter: #6e7681;
+	--wbwcs-c-comment: #8b949e; --wbwcs-c-punct: #c9d1d9; --wbwcs-c-tag: #7ee787; --wbwcs-c-number: #79c0ff;
+	--wbwcs-c-attr: #ffa657; --wbwcs-c-string: #a5d6ff; --wbwcs-c-keyword: #ff7b72; --wbwcs-c-function: #d2a8ff;
+	--wbwcs-c-variable: #ffa657; --wbwcs-c-operator: #ff7b72;
+}
+.wbwcs-theme-purple {
+	--wbwcs-bg: #1e1533; --wbwcs-header-bg: #2a1f47; --wbwcs-fg: #e9e3ff; --wbwcs-muted: #a79bd1;
+	--wbwcs-border: #3d2f66; --wbwcs-accent: #b388ff; --wbwcs-hl: rgba(179, 136, 255, .18); --wbwcs-gutter: #6f5fa3;
+	--wbwcs-c-comment: #7d6fb0; --wbwcs-c-punct: #c3b6f0; --wbwcs-c-tag: #ff79c6; --wbwcs-c-number: #ffb86c;
+	--wbwcs-c-attr: #50fa7b; --wbwcs-c-string: #f1fa8c; --wbwcs-c-keyword: #bd93f9; --wbwcs-c-function: #8be9fd;
+	--wbwcs-c-variable: #ffb86c; --wbwcs-c-operator: #ff79c6;
+}
+.wbwcs-theme-monokai {
+	--wbwcs-bg: #272822; --wbwcs-header-bg: #1e1f1c; --wbwcs-fg: #f8f8f2; --wbwcs-muted: #90908a;
+	--wbwcs-border: #3e3d32; --wbwcs-accent: #a6e22e; --wbwcs-hl: rgba(255, 255, 255, .09); --wbwcs-gutter: #75715e;
+	--wbwcs-c-comment: #75715e; --wbwcs-c-punct: #f8f8f2; --wbwcs-c-tag: #f92672; --wbwcs-c-number: #ae81ff;
+	--wbwcs-c-attr: #a6e22e; --wbwcs-c-string: #e6db74; --wbwcs-c-keyword: #f92672; --wbwcs-c-function: #a6e22e;
+	--wbwcs-c-variable: #fd971f; --wbwcs-c-operator: #f92672;
+}
+.wbwcs-theme-ocean {
+	--wbwcs-bg: #011627; --wbwcs-header-bg: #0b2942; --wbwcs-fg: #d6deeb; --wbwcs-muted: #5f7e97;
+	--wbwcs-border: #1d3b53; --wbwcs-accent: #7fdbca; --wbwcs-hl: rgba(127, 219, 202, .13); --wbwcs-gutter: #4b6479;
+	--wbwcs-c-comment: #637777; --wbwcs-c-punct: #c792ea; --wbwcs-c-tag: #7fdbca; --wbwcs-c-number: #f78c6c;
+	--wbwcs-c-attr: #addb67; --wbwcs-c-string: #ecc48d; --wbwcs-c-keyword: #c792ea; --wbwcs-c-function: #82aaff;
+	--wbwcs-c-variable: #ffcb8b; --wbwcs-c-operator: #7fdbca;
+}
+.wbwcs-theme-solarized {
+	--wbwcs-bg: #002b36; --wbwcs-header-bg: #073642; --wbwcs-fg: #93a1a1; --wbwcs-muted: #657b83;
+	--wbwcs-border: #0f4552; --wbwcs-accent: #2aa198; --wbwcs-hl: rgba(42, 161, 152, .16); --wbwcs-gutter: #586e75;
+	--wbwcs-c-comment: #586e75; --wbwcs-c-punct: #93a1a1; --wbwcs-c-tag: #268bd2; --wbwcs-c-number: #d33682;
+	--wbwcs-c-attr: #b58900; --wbwcs-c-string: #2aa198; --wbwcs-c-keyword: #859900; --wbwcs-c-function: #268bd2;
+	--wbwcs-c-variable: #cb4b16; --wbwcs-c-operator: #859900;
+}
+.wbwcs-theme-forest {
+	--wbwcs-bg: #0f1f17; --wbwcs-header-bg: #16301f; --wbwcs-fg: #dcefe0; --wbwcs-muted: #7ea68a;
+	--wbwcs-border: #24422f; --wbwcs-accent: #4ade80; --wbwcs-hl: rgba(74, 222, 128, .14); --wbwcs-gutter: #4e7a5d;
+	--wbwcs-c-comment: #6b9279; --wbwcs-c-punct: #a7c9b1; --wbwcs-c-tag: #4ade80; --wbwcs-c-number: #fbbf24;
+	--wbwcs-c-attr: #86efac; --wbwcs-c-string: #fde68a; --wbwcs-c-keyword: #34d399; --wbwcs-c-function: #67e8f9;
+	--wbwcs-c-variable: #fca5a5; --wbwcs-c-operator: #4ade80;
+}
+.wbwcs-theme-sunrise {
+	--wbwcs-bg: #fff8f0; --wbwcs-header-bg: #ffeedd; --wbwcs-fg: #3b2f2f; --wbwcs-muted: #8a7566;
+	--wbwcs-border: #f2d9c2; --wbwcs-accent: #ea580c; --wbwcs-hl: rgba(234, 88, 12, .11); --wbwcs-gutter: #c8a98f;
+	--wbwcs-c-comment: #a8907c; --wbwcs-c-punct: #7a6358; --wbwcs-c-tag: #c2410c; --wbwcs-c-number: #0e7490;
+	--wbwcs-c-attr: #b45309; --wbwcs-c-string: #15803d; --wbwcs-c-keyword: #be123c; --wbwcs-c-function: #7c3aed;
+	--wbwcs-c-variable: #0369a1; --wbwcs-c-operator: #be123c;
+}
+/* Auto = light by default, dark when the visitor's device is in dark mode. */
+.wbwcs-theme-auto {
+	--wbwcs-bg: #fafbfc; --wbwcs-header-bg: #f1f3f5; --wbwcs-fg: #24292f; --wbwcs-muted: #6a737d;
+	--wbwcs-border: #e1e4e8; --wbwcs-accent: #0969da; --wbwcs-hl: rgba(9, 105, 218, .10); --wbwcs-gutter: #9aa4af;
+	--wbwcs-c-comment: #6a737d; --wbwcs-c-punct: #57606a; --wbwcs-c-tag: #116329; --wbwcs-c-number: #0550ae;
+	--wbwcs-c-attr: #953800; --wbwcs-c-string: #0a3069; --wbwcs-c-keyword: #cf222e; --wbwcs-c-function: #8250df;
+	--wbwcs-c-variable: #e36209; --wbwcs-c-operator: #cf222e;
+}
+@media (prefers-color-scheme: dark) {
+	.wbwcs-theme-auto {
+		--wbwcs-bg: #0d1117; --wbwcs-header-bg: #161b22; --wbwcs-fg: #e6edf3; --wbwcs-muted: #8b949e;
+		--wbwcs-border: #30363d; --wbwcs-accent: #58a6ff; --wbwcs-hl: rgba(88, 166, 255, .15); --wbwcs-gutter: #6e7681;
+		--wbwcs-c-comment: #8b949e; --wbwcs-c-punct: #c9d1d9; --wbwcs-c-tag: #7ee787; --wbwcs-c-number: #79c0ff;
+		--wbwcs-c-attr: #ffa657; --wbwcs-c-string: #a5d6ff; --wbwcs-c-keyword: #ff7b72; --wbwcs-c-function: #d2a8ff;
+		--wbwcs-c-variable: #ffa657; --wbwcs-c-operator: #ff7b72;
+	}
+}
+
+/* ---------- Wrapper ---------- */
+.wbwcs-wrap {
+	position: relative;
+	box-sizing: border-box;
+	margin: 1.5em 0;
+	overflow: hidden;
+	direction: ltr;
+	text-align: left;
+	color: var(--wbwcs-fg);
+	background: var(--wbwcs-bg);
+	border: 1px solid var(--wbwcs-border);
+	border-radius: 10px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+	font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+.wbwcs-wrap *,
+.wbwcs-wrap *::before,
+.wbwcs-wrap *::after {
+	box-sizing: border-box;
+}
+
+/* ---------- Header ---------- */
+.wbwcs-wrap .wbwcs-header {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-height: 40px;
+	padding: 6px 12px;
+	background: var(--wbwcs-header-bg);
+	border-bottom: 1px solid var(--wbwcs-border);
+	font-size: 12px;
+	line-height: 1.4;
+}
+.wbwcs-wrap .wbwcs-dots {
+	display: inline-flex;
+	gap: 6px;
+	margin-right: 4px;
+}
+.wbwcs-wrap .wbwcs-dots i {
+	display: block;
+	width: 11px;
+	height: 11px;
+	border-radius: 50%;
+	background: #ff5f56;
+}
+.wbwcs-wrap .wbwcs-dots i:nth-child(2) { background: #ffbd2e; }
+.wbwcs-wrap .wbwcs-dots i:nth-child(3) { background: #27c93f; }
+.wbwcs-wrap .wbwcs-title {
+	flex: 1 1 auto;
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	color: var(--wbwcs-muted);
+}
+.wbwcs-wrap .wbwcs-lang {
+	flex: 0 0 auto;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: var(--wbwcs-hl);
+	color: var(--wbwcs-accent);
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+}
+
+/* ---------- Copy button ---------- */
+.wbwcs-wrap .wbwcs-copy {
+	flex: 0 0 auto;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0;
+	padding: 4px 10px;
+	font: inherit;
+	font-size: 12px;
+	line-height: 1.4;
+	color: var(--wbwcs-muted);
+	background: transparent;
+	border: 1px solid var(--wbwcs-border);
+	border-radius: 6px;
+	cursor: pointer;
+	box-shadow: none;
+	text-transform: none;
+	transition: color .15s, border-color .15s, background .15s;
+}
+.wbwcs-wrap .wbwcs-copy:hover,
+.wbwcs-wrap .wbwcs-copy:focus-visible {
+	color: var(--wbwcs-accent);
+	border-color: var(--wbwcs-accent);
+	background: var(--wbwcs-hl);
+	outline: none;
+}
+.wbwcs-wrap .wbwcs-copy .wbwcs-ico-check { display: none; }
+.wbwcs-wrap .wbwcs-copy.is-copied {
+	color: #16a34a;
+	border-color: #16a34a;
+	background: rgba(22, 163, 74, .12);
+}
+.wbwcs-wrap .wbwcs-copy.is-copied .wbwcs-ico-copy { display: none; }
+.wbwcs-wrap .wbwcs-copy.is-copied .wbwcs-ico-check { display: inline; }
+
+/* ---------- Code area ---------- */
+.wbwcs-wrap .wbwcs-pre {
+	position: relative;
+	display: block;
+	margin: 0;
+	padding: 1em;
+	overflow: auto;
+	max-height: var(--wbwcs-max-height, none);
+	font-family: inherit;
+	font-size: var(--wbwcs-font-size, 14px);
+	line-height: 1.65;
+	tab-size: 4;
+	-moz-tab-size: 4;
+	white-space: pre;
+	word-spacing: normal;
+	word-break: normal;
+	color: var(--wbwcs-fg);
+	background: transparent;
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+	text-shadow: none;
+}
+.wbwcs-wrap .wbwcs-pre code {
+	display: block;
+	padding: 0;
+	margin: 0;
+	font: inherit;
+	color: inherit;
+	background: none;
+	border: 0;
+	text-shadow: none;
+	white-space: inherit;
+	word-break: inherit;
+	overflow-wrap: inherit;
+}
+.wbwcs-wrap.wbwcs-wrap-lines .wbwcs-pre {
+	white-space: pre-wrap;
+	word-break: break-word;
+	overflow-wrap: anywhere;
+}
+
+/* ---------- Line numbers (Prism plugin markup) ---------- */
+.wbwcs-wrap .wbwcs-pre.line-numbers {
+	padding-left: 3.9em;
+	counter-reset: linenumber;
+}
+.wbwcs-wrap .wbwcs-pre.line-numbers > code {
+	position: relative;
+	white-space: inherit;
+}
+.wbwcs-wrap .line-numbers .line-numbers-rows {
+	position: absolute;
+	top: 0;
+	left: -3.2em;
+	width: 2.6em;
+	font-size: 100%;
+	letter-spacing: -1px;
+	pointer-events: none;
+	user-select: none;
+	-webkit-user-select: none;
+	border-right: 1px solid var(--wbwcs-border);
+}
+.wbwcs-wrap .line-numbers-rows > span {
+	display: block;
+	counter-increment: linenumber;
+}
+.wbwcs-wrap .line-numbers-rows > span::before {
+	content: counter(linenumber);
+	display: block;
+	padding-right: .8em;
+	text-align: right;
+	color: var(--wbwcs-gutter);
+}
+
+/* ---------- Highlighted lines (Prism plugin markup) ---------- */
+.wbwcs-wrap .wbwcs-pre[data-line] {
+	position: relative;
+}
+.wbwcs-wrap .line-highlight {
+	position: absolute;
+	left: 0;
+	right: 0;
+	margin-top: 1em; /* equals the .wbwcs-pre padding-top (1em) */
+	padding: inherit 0;
+	background: linear-gradient(to right, var(--wbwcs-hl) 70%, transparent);
+	border-left: 3px solid var(--wbwcs-accent);
+	pointer-events: none;
+	line-height: inherit;
+	white-space: pre;
+}
+.wbwcs-wrap .line-highlight::before,
+.wbwcs-wrap .line-highlight[data-end]::after {
+	display: none;
+}
+
+/* ---------- Syntax tokens ---------- */
+.wbwcs-wrap .token.comment,
+.wbwcs-wrap .token.prolog,
+.wbwcs-wrap .token.doctype,
+.wbwcs-wrap .token.cdata { color: var(--wbwcs-c-comment); font-style: italic; }
+.wbwcs-wrap .token.punctuation { color: var(--wbwcs-c-punct); }
+.wbwcs-wrap .token.tag,
+.wbwcs-wrap .token.selector,
+.wbwcs-wrap .token.property,
+.wbwcs-wrap .token.deleted { color: var(--wbwcs-c-tag); }
+.wbwcs-wrap .token.boolean,
+.wbwcs-wrap .token.number,
+.wbwcs-wrap .token.constant,
+.wbwcs-wrap .token.symbol { color: var(--wbwcs-c-number); }
+.wbwcs-wrap .token.attr-name,
+.wbwcs-wrap .token.builtin,
+.wbwcs-wrap .token.char { color: var(--wbwcs-c-attr); }
+.wbwcs-wrap .token.string,
+.wbwcs-wrap .token.attr-value,
+.wbwcs-wrap .token.url,
+.wbwcs-wrap .token.inserted { color: var(--wbwcs-c-string); }
+.wbwcs-wrap .token.keyword,
+.wbwcs-wrap .token.atrule { color: var(--wbwcs-c-keyword); }
+.wbwcs-wrap .token.function,
+.wbwcs-wrap .token.class-name { color: var(--wbwcs-c-function); }
+.wbwcs-wrap .token.variable,
+.wbwcs-wrap .token.regex,
+.wbwcs-wrap .token.important { color: var(--wbwcs-c-variable); }
+.wbwcs-wrap .token.operator,
+.wbwcs-wrap .token.entity { color: var(--wbwcs-c-operator); }
+.wbwcs-wrap .token.important,
+.wbwcs-wrap .token.bold { font-weight: 700; }
+.wbwcs-wrap .token.italic { font-style: italic; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+	.wbwcs-wrap { border-radius: 8px; }
+	.wbwcs-wrap .wbwcs-copy .wbwcs-copy-text { display: none; }
+}
+
+/* ---------- Print: always readable ---------- */
+@media print {
+	.wbwcs-wrap .wbwcs-copy { display: none; }
+	.wbwcs-wrap .wbwcs-pre { max-height: none; overflow: visible; white-space: pre-wrap; }
+}

@@ -1,0 +1,44 @@
+.wbwcs-wrap-admin{max-width:1180px}
+.wbwcs-hero{display:flex;align-items:center;gap:18px;margin:18px 0 14px;padding:22px 26px;border-radius:18px;color:#fff;background:linear-gradient(120deg,#1e2a4a 0%,#4361ee 55%,#a06cd5 100%);box-shadow:0 18px 40px -22px rgba(67,97,238,.8)}
+.wbwcs-logo{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:16px;background:#fff;color:#4361ee;font:800 20px/1 system-ui,sans-serif;letter-spacing:.5px;box-shadow:0 8px 18px -8px rgba(0,0,0,.4)}
+.wbwcs-hero-t{flex:1;min-width:0}
+.wbwcs-hero h1{color:#fff;margin:0 0 4px;padding:0;font-size:26px;font-weight:700}
+.wbwcs-hero p{margin:0;opacity:.9;font-size:14px}
+.wbwcs-ver{font-size:12px;font-weight:600;padding:3px 8px;border-radius:99px;background:rgba(255,255,255,.18);vertical-align:middle}
+.wbwcs-hero-l{flex:none;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.wbwcs-hero .button{border-radius:10px}
+.wbwcs-hero .button:not(.button-primary){background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.6);color:#fff}
+.wbwcs-hero .button:not(.button-primary):hover{background:#fff;color:#1d2147}
+.wbwcs-wrap-admin hr.wp-header-end,.wbwcs-wrap hr.wp-header-end{border:0;margin:0}
+.wbwcs-pill{display:inline-block;padding:6px 12px;border-radius:99px;font-weight:600;font-size:13px;background:rgba(255,255,255,.16)}
+
+.wbwcs-tabs{display:flex;gap:6px;margin:16px 0 0;border-bottom:1px solid #dcdfe8;flex-wrap:wrap}
+.wbwcs-tabs a{padding:11px 18px;border-radius:12px 12px 0 0;text-decoration:none;color:#50575e;font-weight:600;font-size:14px;border:1px solid transparent;border-bottom:0;margin-bottom:-1px}
+.wbwcs-tabs a:hover{color:#4361ee}
+.wbwcs-tabs a.is-active{background:#fff;color:#4361ee;border-color:#dcdfe8}
+.wbwcs-tabs a:focus{box-shadow:none}
+.wbwcs-form{background:#fff;border:1px solid #dcdfe8;border-top:0;border-radius:0 0 16px 16px;padding:8px 26px 22px}
+.wbwcs-panel{display:none}.wbwcs-panel.is-active{display:block}
+.wbwcs-save{padding-top:12px;border-top:1px solid #eef0f5;margin-top:16px}
+.wbwcs-save .button-primary{border-radius:10px}
+.wbwcs-lead-p{font-size:14px;color:#3c434a;max-width:820px}
+/* how to */
+.wbwcs-howto{padding-top:14px}
+.wbwcs-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:10px}
+.wbwcs-step{position:relative;border:1px solid #eef0f5;border-radius:16px;padding:18px 18px 8px 64px;background:#fbfcff}
+.wbwcs-step b{position:absolute;left:18px;top:18px;display:grid;place-items:center;width:32px;height:32px;border-radius:10px;color:#fff;background:linear-gradient(135deg,#4361ee,#a06cd5);font-size:15px}
+.wbwcs-step h4{margin:4px 0 6px;font-size:14px}
+.wbwcs-feat{columns:2;column-gap:28px;list-style:none;margin:0;padding:0}
+.wbwcs-feat li{position:relative;padding-left:24px;margin:0 0 8px;break-inside:avoid}
+.wbwcs-feat li::before{content:"✓";position:absolute;left:0;top:0;color:#12b76a;font-weight:800}
+@media (max-width:900px){.wbwcs-feat{columns:1}.wbwcs-hero{flex-wrap:wrap}}
+
+/* code snippet specifics */
+.wbwcs-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:20px;padding-top:16px}
+.wbwcs-gallery .wbwcs-wrap{margin:0}
+.wbwcs-pick-theme{display:block;margin-top:6px;text-align:right}
+.wbwcs-preview-box{padding-top:16px}
+.wbwcs-preview-box h3{margin:0 0 10px;font-size:14px}
+.wbwcs-cols{display:grid;grid-template-columns:minmax(320px,1fr) minmax(360px,1.2fr);gap:24px;align-items:start}
+.wbwcs-sc{background:#f6f7fb;border:1px solid #eef0f5;border-radius:12px;padding:12px 14px;font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word}
+@media (max-width:1100px){.wbwcs-cols{grid-template-columns:1fr}}
