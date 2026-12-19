@@ -47,8 +47,11 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
 3. Publish draft pages 688 and 689, and add both to the Free WordPress Plugins page.
 4. **WBW Footer Builder**: add the product `wbw-footer-builder` (WBW Footer Builder Plugin) to the WBW License Server.
    The tutorial page links to `/get-license-key/?product=wbw-footer-builder`, and a key can't be issued until the product
-   exists. The download is served from the media library for now. To use `/downloads/wbw-footer-builder.zip` instead, copy
-   `dist/wbw-footer-builder.zip` into `wp-content/plugins/wbw-downloads/files/` and update the page link.
+   exists. The media library refuses ZIP files, so the tutorial page (747) and the Free Plugins page (153) link to the ZIP
+   on GitHub, pinned to commit 5772a78. To use `/downloads/wbw-footer-builder.zip` instead, copy
+   `dist/wbw-footer-builder.zip` into `wp-content/plugins/wbw-downloads/files/` and update both links.
+5. **YouTube tutorial**: the voice-over (12 clips) is generated in ElevenLabs. Once it is downloaded, render
+   `docs/videos/wbw-footer-builder-tutorial.mp4`, upload it with the text in VIDEO-PROMPTS.md section 20, and embed it on page 747.
 
 ## Media
 
