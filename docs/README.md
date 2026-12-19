@@ -54,8 +54,9 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
    on page 747. The tutorial is also posted as a native video on the "Web Builder WordPress" LinkedIn page.
    Not yet posted: the Short (`docs/videos/wbw-footer-builder-short.mp4`, no sound), because Windsor's free plan allows
    one YouTube upload a day. On the "Web Builder WordPress" Facebook Page: the tutorial as a video post with the English caption,
-   and the Short as a Reel with the Bangla caption. Not yet posted: Instagram (the account is not connected in Windsor),
-   and the Threads, X and Pinterest captions in VIDEO-PROMPTS.md section 19.
+   and the Short as a Reel with the Bangla caption. On Instagram (@webbuilderwordpress): the Short as two Reels, one with
+   the English caption and one with the Bangla caption. Not yet posted: the Threads, X and Pinterest captions in
+   VIDEO-PROMPTS.md section 19.
 
 ## Media
 
