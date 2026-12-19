@@ -355,3 +355,43 @@ https://webbuilderwordpress.com/wbw-code-snippet-plugin/
 - **Title:** Free WordPress Code Snippet Plugin – 9 Themes & Copy Button
 - **Board:** Free WordPress Plugins
 - **Link:** https://webbuilderwordpress.com/wbw-code-snippet-plugin/
+
+---
+
+## 15. WBW Code Snippet – YouTube tutorial (1:51)
+
+File: `docs/videos/wbw-code-snippet-tutorial.mp4` · Thumbnail: `docs/videos/wbw-code-snippet-tutorial-thumbnail.jpg`
+
+**Title:** Make Your WordPress Code Look Beautiful – Free Code Snippet Plugin (Tutorial)
+
+**Description:**
+
+```
+Turn plain code on your WordPress site into beautiful, syntax-highlighted code with a one-click Copy button – for free.
+
+0:00 Plain code vs WBW Code Snippet
+0:12 Install the plugin
+0:26 Get your free key
+0:42 Default theme & Copy button text
+0:53 Theme Gallery – 9 themes
+1:03 Add code with the block (language, file name, line numbers, highlighted lines)
+1:17 Elementor widget & [wbw_code] shortcode
+1:26 How it looks on your site
+1:33 Download
+
+⬇️ Download free + tutorial with screenshots: https://webbuilderwordpress.com/wbw-code-snippet-plugin/
+🔑 Free key: https://webbuilderwordpress.com/get-license-key/?product=wbw-code-snippet
+🧩 All free plugins: https://webbuilderwordpress.com/free-plugins/
+
+Features: 25 languages (HTML, CSS, JS, PHP, Python, SQL, Bash…), 9 themes incl. Auto light/dark, line numbers, line highlighting, Mac-style window dots, file-name title, language badge, font size, max height, wrap long lines. Works with Gutenberg, Elementor and shortcodes. Lightweight – loads only on pages with code.
+
+#wordpress #wordpressplugin #webdevelopment #coding #syntaxhighlighting
+```
+
+**Tags:** wordpress code snippet, syntax highlighter wordpress, wordpress code block, copy code button, free wordpress plugin, gutenberg code block, elementor code widget, wbw code snippet
+
+**Category:** Science & Technology · Not made for kids · Add to playlist "Free WordPress Plugins"
+
+**Voiceover script (ElevenLabs, voice "Justin Time – Warm eLearning Narrator", eleven_multilingual_v2):**
+
+> Does the code on your WordPress site look plain and boring? In this video, I'll show you WBW Code Snippet, a free plugin that turns it into beautiful, colourful code, with a one-click copy button. To install it, download the free zip from webbuilderwordpress.com. In your dashboard, go to Plugins, Add New, Upload Plugin. Choose the zip, click Install Now, then Activate. Next, your free key. On the Get License Key page, choose WBW Code Snippet, enter your website and email, and copy the key. Paste it in Settings, WBW Licenses, and click Save. When it says active, you're ready. Now open Settings, Code Snippet. Pick a default theme, and change the Copy button text, in any language. The live preview shows every change instantly. Not sure which theme to choose? The Theme Gallery shows all nine themes, from light and dark to Ocean and Purple. Click Use as default, and you're done. To add code to a post, open the block editor and insert the WBW Code Snippet block. Paste your code, then choose the language, add a file name, turn on line numbers, and highlight the lines that matter. Using Elementor? Drag in the WBW Code Snippet widget. Anywhere else, use the wbw code shortcode. On your site, visitors see clean, highlighted code. One click on Copy code, and it's on their clipboard. WBW Code Snippet is one hundred percent free. Download it, and get your free key, at webbuilderwordpress.com slash free plugins. If this helped, like the video, and subscribe for more free WordPress tools.
