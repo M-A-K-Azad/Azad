@@ -45,8 +45,8 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
 3. Publish draft pages 688 and 689, and add both to the Free WordPress Plugins page.
 4. ~~**WBW Header Builder** licence product and download~~: done. The key form lists `wbw-header-builder`,
    `/downloads/wbw-header-builder.zip` is served from the copy in `wp-content/plugins/wbw-downloads/files/`, not from GitHub.
-   On 20 Dec 2026 it still served 1.0.0: copy `dist/wbw-header-builder.zip` (1.1.1) there by hand. The site has no
-   WordPress.com hosting plan, so WordPress.com can't give SFTP access; use the hosting company's file manager or FTP.
+   1.1.1 was uploaded there on 20 Dec 2026 and verified (same SHA-256 as `dist/`). For each new version, copy the zip there
+   by hand with the hosting company's file manager or FTP: the site has no WordPress.com hosting plan, so no SFTP from WordPress.com.
 5. **WBW Header Builder on social media** (posted 19 Dec 2026):
    - Posted: Facebook (tutorial video, plus the Short as a Reel with a Bangla caption), Instagram (the Short as a Reel, English and Bangla),
      LinkedIn (tutorial video), Threads (thumbnail and link).
