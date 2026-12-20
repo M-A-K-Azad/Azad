@@ -4,7 +4,7 @@ Tags: header builder, top bar, announcement bar, sticky header, header
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 
 Build a complete header for any theme: top bar, main header and below-header row. Switch items on or off, drag to rearrange, use your brand colours.
@@ -52,6 +52,8 @@ Settings tab → "Also hide (CSS selectors)": add the CSS class or ID of that he
 Yes. Settings tab → "Keep the theme header on these pages": add the page ID.
 
 == Changelog ==
+= 1.1.1 =
+* Fix: the hidden mega menu panel could open when the mouse passed below the menu. It now opens only from its menu item.
 = 1.1.0 =
 * New item: Language switcher (works with Polylang, WPML and TranslatePress, or your own list).
 * New item: Countdown timer for sales, which hides itself when the time is up.

@@ -199,7 +199,7 @@ a.wbwhb-cd:hover{opacity:.85}
 .wbwhb-menu--mega>li:has(>ul>li>ul)>ul::before,.wbwhb-menu>li.wbwhb-mega>ul::before{content:"";position:absolute;left:0;right:0;top:-34px;height:34px}
 .wbwhb-menu--mega>li:has(>ul>li>ul)>ul>li>a,.wbwhb-menu>li.wbwhb-mega>ul>li>a{font-weight:700;color:#0f172a}
 .wbwhb-menu--mega>li:has(>ul>li>ul)>ul>li>a::after,.wbwhb-menu>li.wbwhb-mega>ul>li>a::after{display:none}
-.wbwhb-menu--mega>li:has(>ul>li>ul) ul ul,.wbwhb-menu>li.wbwhb-mega ul ul{position:static;min-width:0;padding:0 0 6px;box-shadow:none;background:none;opacity:1;visibility:visible;transform:none;transition:none}
+.wbwhb-menu--mega>li:has(>ul>li>ul) ul ul,.wbwhb-menu>li.wbwhb-mega ul ul{position:static;min-width:0;padding:0 0 6px;box-shadow:none;background:none;opacity:1;visibility:inherit;transform:none;transition:none}
 .wbwhb-menu--mega>li:has(>ul>li>ul) ul ul a,.wbwhb-menu>li.wbwhb-mega ul ul a{padding:6px 12px;font-weight:500;color:#475569}
 
 /* see-through header on the home page (gets its colour back when you scroll) */

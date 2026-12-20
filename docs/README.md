@@ -8,7 +8,7 @@ plugins. Code Snippet is rebuilt from Premium Code Snippet.
 | WBW Smart Cart 1.1.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | webbuilderwordpress.com/?page_id=688 |
 | WBW Orbit Search 2.1.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | webbuilderwordpress.com/?page_id=689 |
 | WBW Code Snippet 1.0.0 | `plugins/wbw-code-snippet/` | `dist/wbw-code-snippet.zip` | webbuilderwordpress.com/wbw-code-snippet-plugin/ |
-| WBW Header Builder 1.1.0 | `plugins/wbw-header-builder/` | `dist/wbw-header-builder.zip` | webbuilderwordpress.com/wbw-header-builder-plugin/ (published) |
+| WBW Header Builder 1.1.1 | `plugins/wbw-header-builder/` | `dist/wbw-header-builder.zip` | webbuilderwordpress.com/wbw-header-builder-plugin/ (published) |
 
 ## What's new
 
@@ -59,6 +59,9 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
 - `videos/demo-orbit-search-and-smart-cart.mp4`: 18-second screen recording
 - `videos/wbw-header-builder-tutorial.mp4` (2:40, voiceover), `videos/wbw-header-builder-short.mp4` (20 s, 9:16),
   `videos/wbw-header-builder-tutorial-thumbnail.jpg`, `videos/wbw-header-builder-short-cover.jpg`
+- `videos/wbw-header-builder-whats-new-1-1.mp4` (1:18, 1920×1080) and `videos/wbw-header-builder-whats-new-1-1-thumbnail.jpg`:
+  the seven 1.1 features. The voiceover covers the intro and the first six features. The see-through header and the
+  update/outro cards have on-screen text only: the voice credits ran out before those lines were generated.
 - `screenshots/header-builder-01 … 15`: WBW Header Builder admin, front end and mobile
 - `screenshots/header-builder-16 … 19`: new in 1.1: mega menu, countdown and language switcher, login popup, see-through home header
 - `VIDEO-PROMPTS.md`: prompts for the promo videos (YouTube tutorial, Shorts/Reels/TikTok, feed ad, thumbnails, English and Bangla voice-over)
