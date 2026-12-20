@@ -395,3 +395,145 @@ Features: 25 languages (HTML, CSS, JS, PHP, Python, SQL, Bash…), 9 themes incl
 **Voiceover script (ElevenLabs, voice "Justin Time – Warm eLearning Narrator", eleven_multilingual_v2):**
 
 > Does the code on your WordPress site look plain and boring? In this video, I'll show you WBW Code Snippet, a free plugin that turns it into beautiful, colourful code, with a one-click copy button. To install it, download the free zip from webbuilderwordpress.com. In your dashboard, go to Plugins, Add New, Upload Plugin. Choose the zip, click Install Now, then Activate. Next, your free key. On the Get License Key page, choose WBW Code Snippet, enter your website and email, and copy the key. Paste it in Settings, WBW Licenses, and click Save. When it says active, you're ready. Now open Settings, Code Snippet. Pick a default theme, and change the Copy button text, in any language. The live preview shows every change instantly. Not sure which theme to choose? The Theme Gallery shows all nine themes, from light and dark to Ocean and Purple. Click Use as default, and you're done. To add code to a post, open the block editor and insert the WBW Code Snippet block. Paste your code, then choose the language, add a file name, turn on line numbers, and highlight the lines that matter. Using Elementor? Drag in the WBW Code Snippet widget. Anywhere else, use the wbw code shortcode. On your site, visitors see clean, highlighted code. One click on Copy code, and it's on their clipboard. WBW Code Snippet is one hundred percent free. Download it, and get your free key, at webbuilderwordpress.com slash free plugins. If this helped, like the video, and subscribe for more free WordPress tools.
+
+---
+
+## 16. Short / Reel / TikTok – WBW Real Estate Starter Collection (24 s, 9:16)
+
+File: `docs/videos/wbw-real-estate-short.mp4` · Cover: `docs/videos/wbw-real-estate-short-cover.jpg`
+Live copy: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-short.mp4
+
+```
+Vertical 9:16 short, 24 seconds. Teal gradient background, Poppins captions with an amber highlight word,
+real screenshots of the plugins inside a phone frame, gentle zoom on each scene, soft synth music.
+
+1 (0–4 s)   Hook: "Real estate website? 4 free plugins."
+2 (4–8 s)   Property Manager edit screen. Caption: "Add properties in minutes"
+3 (8–12 s)  Search form with instant results. Caption: "Instant property search"
+4 (12–16 s) Listings grid. Caption: "6 beautiful layouts"
+5 (16–20 s) Property Details Pro page. Caption: "A pro page for every home"
+6 (20–24 s) End card: "100% FREE", "webbuilderwordpress.com", "Link in bio"
+```
+
+**YouTube Shorts title:** Real estate website? 4 FREE WordPress plugins 🏡 #shorts
+**Description:** Add properties, instant search, 6 layouts and a pro page for every home. Free download + tutorials: https://webbuilderwordpress.com/free-plugins/ #shorts #WordPress #RealEstate
+
+### Posted 20 Dec 2026
+- Facebook Reel (Page "Web Builder WordPress"), Instagram Reel, LinkedIn company page video, Threads text post.
+- Not posted yet: YouTube (daily upload limit) and TikTok (the API refuses our domain, so post in the TikTok app).
+
+### Instagram Reels / TikTok
+```
+Building a real estate website? 🏡 4 FREE WordPress plugins that do it all:
+✅ Property Manager – add properties in minutes
+✅ Property Search and Filter – instant search
+✅ Property Listings – 6 beautiful layouts
+✅ Property Details Pro – a pro page for every home
+Download free + tutorials: link in bio 👉 webbuilderwordpress.com/free-plugins
+#WordPress #RealEstate #RealEstateWebsite #WordPressPlugin #WebDesign #RealEstateAgent
+```
+
+### LinkedIn / Facebook
+```
+New: the WBW Real Estate Starter Collection, 4 free WordPress plugins for agents, agencies and developers.
+• WBW Property Manager: add and manage listings, with CSV import / export
+• WBW Property Search and Filter: instant search with filters and a mobile drawer
+• WBW Property Listings: 6 card layouts, badges, quick view and WhatsApp / call buttons
+• WBW Property Details Pro: gallery, floor plans, map, virtual tour and an enquiry form on every property page
+Each plugin is free with a monthly key and has a step-by-step tutorial for beginners.
+Download: https://webbuilderwordpress.com/free-plugins/
+#WordPress #RealEstate #WebDevelopment #PropTech
+```
+
+### Bangla (Facebook / Reels)
+```
+রিয়েল এস্টেট ওয়েবসাইট বানাতে চান? 🏡 ৪টি সম্পূর্ণ ফ্রি WordPress প্লাগইন:
+প্রপার্টি যোগ করুন, ইনস্ট্যান্ট সার্চ, ৬টি সুন্দর লেআউট আর প্রতিটি বাড়ির জন্য প্রফেশনাল পেজ।
+ডাউনলোড ও টিউটোরিয়াল 👉 https://webbuilderwordpress.com/free-plugins/
+```
+
+---
+
+## 17. WBW Real Estate Starter Collection – YouTube tutorial (1:48)
+
+File: `docs/videos/wbw-real-estate-tutorial.mp4` · Thumbnail: `docs/videos/wbw-real-estate-tutorial-thumbnail.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-tutorial.mp4 and
+https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-tutorial-thumbnail.jpg
+
+**Title:** Build a Real Estate Website with 4 FREE WordPress Plugins (WBW Real Estate)
+
+**Description:**
+
+```
+Turn any WordPress site into a real estate website with the free WBW Real Estate Starter Collection: add properties, let visitors search and filter them, show them in beautiful listings, and give every home a professional details page.
+
+⬇ Download all 4 plugins free: https://webbuilderwordpress.com/free-plugins/
+🔑 Get your free monthly keys: https://webbuilderwordpress.com/get-license-key/
+
+Step-by-step tutorials:
+• WBW Property Manager – https://webbuilderwordpress.com/wbw-property-manager-plugin/
+• WBW Property Search and Filter – https://webbuilderwordpress.com/wbw-property-search-plugin/
+• WBW Property Listings – https://webbuilderwordpress.com/wbw-property-listings-plugin/
+• WBW Property Details Pro – https://webbuilderwordpress.com/wbw-property-details-plugin/
+
+Chapters
+0:00 The WBW Real Estate Starter Collection
+0:06 Get your free keys
+0:13 Settings → WBW Licenses
+0:20 Add a property
+0:27 Photos, floor plans and video
+0:34 Manage listings and CSV import / export
+0:40 Property search filters
+0:47 Instant search results
+0:54 Filter drawer on phones
+1:00 6 listing layouts
+1:07 Design your property cards
+1:13 Quick view popup
+1:20 Property Details Pro
+1:27 Gallery, floor plans and map
+1:34 Looks great on phones
+1:40 Download free
+
+Each plugin is free and activates with a free monthly key from webbuilderwordpress.com. You get a reminder in your dashboard 5 days before the key needs renewing, and renewing takes one click.
+
+#WordPress #RealEstate #WordPressPlugin #RealEstateWebsite #WebDesign
+```
+
+**Tags:** wordpress real estate plugin, real estate website, free wordpress plugin, property listings, property search, wordpress tutorial, real estate wordpress, WBW, webbuilderwordpress
+
+**Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
+
+**Voiceover script** (for when ElevenLabs credits are available; voice "Justin Time – Warm eLearning Narrator",
+eleven_multilingual_v2; about 1:45 at a relaxed pace, one paragraph per chapter):
+
+> Want a real estate website on WordPress? These four free plugins from WBW give you everything you need.
+>
+> First, get your free keys. On webbuilderwordpress.com, open Get License Key, choose each plugin, and enter your website and email.
+>
+> In your dashboard, go to Settings, WBW Licenses. Paste each key and click Save. Five days before a key needs renewing, you'll see a reminder, and renewing takes one click.
+>
+> Start with WBW Property Manager. Click Properties, Add New, and fill in the price, type, status, bedrooms, bathrooms and size.
+>
+> In Gallery and Media, add images, floor plans and a video tour. Add the agent's contact details too.
+>
+> All your properties are in one list. Filter them, check their Property IDs, and import or export them as a CSV file.
+>
+> Next, WBW Property Search and Filter. Visitors pick Buy or Rent, a location, type, price and bedrooms.
+>
+> Results appear instantly, without reloading the page, and every search has a link you can share.
+>
+> On phones, the filters slide in from a neat drawer.
+>
+> WBW Property Listings shows your homes in six layouts: grid, list, masonry, carousel, featured and compact.
+>
+> Choose your colours, badges and buttons, so every card matches your brand.
+>
+> Quick view opens a property in a popup, with WhatsApp and call buttons.
+>
+> Finally, WBW Property Details Pro gives every home a professional page.
+>
+> A photo gallery, key facts, amenities, floor plans, a map and an enquiry form, all on one page.
+>
+> And it looks great on phones.
+>
+> All four plugins are free. Download them, with step-by-step tutorials, at webbuilderwordpress.com slash free plugins.
