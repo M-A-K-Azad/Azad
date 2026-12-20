@@ -4,7 +4,7 @@ Tags: header builder, top bar, announcement bar, sticky header, header
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 
 Build a complete header for any theme: top bar, main header and below-header row. Switch items on or off, drag to rearrange, use your brand colours.
@@ -20,12 +20,14 @@ Every item has an on/off switch, and you drag items to rearrange them, even into
 
 * Brand colours for each row, accent and button colours, 7 one-click presets
 * Live preview in the dashboard, on desktop and phone
-* Sticky header (main header only, or the whole header) with a soft shadow on scroll
+* Sticky header (main header only, the whole header, or hide on scroll down / show on scroll up) with a soft shadow on scroll
+* Language switcher (Polylang, WPML, TranslatePress or your own list) and a sale countdown timer
+* Login popup, mega menu with columns, a close button for the top bar and a see-through header on the home page
 * Phone layout: hamburger menu with a side drawer (menu, search, contact, social), choose which items stay visible on phones
 * WooCommerce: live cart count (and total), My Account page, product search, product categories; YITH and TI Wishlist detected
 * Replaces the header of any theme: block themes (Twenty Twenty-Four/Five…), Astra, GeneratePress, Kadence, OceanWP, Storefront, Neve, Blocksy, Divi, Avada, Elementor Pro header, Elementor Header & Footer Builder and more. Nothing is deleted: switch off and the old header is back.
 * Asks before taking over: when you switch it on, it lists the headers that will be hidden
-* Lightweight: no jQuery on the front end, one small CSS file and a 3 KB script, inline SVG icons, no external requests
+* Lightweight: no jQuery on the front end, one small CSS file and a 5 KB script, inline SVG icons, no external requests
 
 Free forever. Activate a free key on https://webbuilderwordpress.com/get-license-key/?product=wbw-header-builder and renew it free once a month (you get a reminder before it expires).
 Without an active key the main header keeps working; the top bar and below-header row pause until you renew.
@@ -50,5 +52,14 @@ Settings tab → "Also hide (CSS selectors)": add the CSS class or ID of that he
 Yes. Settings tab → "Keep the theme header on these pages": add the page ID.
 
 == Changelog ==
+= 1.1.0 =
+* New item: Language switcher (works with Polylang, WPML and TranslatePress, or your own list).
+* New item: Countdown timer for sales, which hides itself when the time is up.
+* Login popup: logged-out visitors log in from a box on the same page.
+* Mega menu: show a menu's drop-downs as a wide panel with columns.
+* Close button for the top bar (comes back when you change its content).
+* New sticky mode: hide the header when scrolling down, show it when scrolling up.
+* See-through header on the home page, over your banner.
+
 = 1.0.0 =
 * First release.

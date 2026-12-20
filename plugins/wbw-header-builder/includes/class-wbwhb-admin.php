@@ -99,6 +99,9 @@ class WBWHB_Admin {
 					'url'      => __( 'Link (optional)', 'wbw-header-builder' ),
 					'html'     => __( 'HTML or shortcode', 'wbw-header-builder' ),
 					'menu'     => __( 'Menu', 'wbw-header-builder' ),
+					'mega'     => __( 'Mega menu: drop-downs with sub-items become a wide panel with columns', 'wbw-header-builder' ),
+					'cd_end'   => __( 'Ends on (your site’s time zone)', 'wbw-header-builder' ),
+					'cd_txt'   => __( 'Sale ends in', 'wbw-header-builder' ),
 					'none'     => __( 'No icon', 'wbw-header-builder' ),
 					'remove'   => __( 'Remove', 'wbw-header-builder' ),
 					'settings' => __( 'Options', 'wbw-header-builder' ),
@@ -151,7 +154,7 @@ body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Hel
 .pv-card i{display:block;height:10px;border-radius:5px;background:#e7eaf2;margin-bottom:7px}
 #wbwhb{position:relative!important;top:auto!important}
 </style></head>
-<body class="wbwhb-on">
+<body class="wbwhb-on wbwhb-pv">
 		<?php echo $header; // phpcs:ignore ?>
 <div class="pv-hero"><b></b><i style="width:80%"></i><i style="width:62%"></i></div>
 <div class="pv-grid"><?php echo $lines; // phpcs:ignore ?></div>
@@ -430,6 +433,7 @@ body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Hel
 								self::text_field( 'content', 'cart_label', $c['cart_label'], __( 'Cart text', 'wbw-header-builder' ) );
 								self::text_field( 'content', 'cart_url', $c['cart_url'], __( 'Cart link', 'wbw-header-builder' ), 'url', __( 'Empty = WooCommerce cart page.', 'wbw-header-builder' ) );
 								self::switch_field( 'content', 'cart_total', $c['cart_total'], __( 'Show cart total', 'wbw-header-builder' ) );
+								self::switch_field( 'content', 'login_popup', $c['login_popup'], __( 'Login popup', 'wbw-header-builder' ), __( 'Logged-out visitors who click My Account get a login box on the same page.', 'wbw-header-builder' ) );
 								?>
 							</div>
 							<div class="wbwhb-card">
@@ -441,6 +445,14 @@ body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Hel
 								self::text_field( 'content', 'cats_label', $c['cats_label'], __( 'Categories button text', 'wbw-header-builder' ) );
 								self::range_field( 'content', 'cats_max', $c['cats_max'], __( 'Categories to list', 'wbw-header-builder' ), 1, 40, '' );
 								?>
+							</div>
+							<div class="wbwhb-card">
+								<h3><span class="dashicons dashicons-translation"></span> <?php esc_html_e( 'Languages', 'wbw-header-builder' ); ?></h3>
+								<?php if ( function_exists( 'pll_the_languages' ) || has_filter( 'wpml_active_languages' ) || function_exists( 'trp_custom_language_switcher' ) ) : ?>
+									<p class="description"><strong><?php esc_html_e( 'Your translation plugin was found: the Language switcher item uses its languages automatically.', 'wbw-header-builder' ); ?></strong></p>
+								<?php else : ?>
+									<div class="wbwhb-field"><label class="wbwhb-field-l" for="wbwhb-languages"><?php esc_html_e( 'Language list', 'wbw-header-builder' ); ?></label><div class="wbwhb-field-c"><textarea id="wbwhb-languages" rows="4" class="large-text" placeholder="English | https://example.com/&#10;Español | https://example.com/es/" name="<?php echo self::name( 'content', 'languages' ); // phpcs:ignore ?>"><?php echo esc_textarea( $c['languages'] ); ?></textarea><p class="description"><?php esc_html_e( 'One language per line: name | link. Polylang, WPML and TranslatePress are detected automatically, so you only need this without them.', 'wbw-header-builder' ); ?></p></div></div>
+								<?php endif; ?>
 							</div>
 						</div>
 					</section>
@@ -490,6 +502,7 @@ body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Hel
 								self::color_field( 'btn_text', $st['btn_text'], __( 'Button text', 'wbw-header-builder' ) );
 								self::range_field( 'style', 'radius', $st['radius'], __( 'Corner roundness', 'wbw-header-builder' ), 0, 30 );
 								self::switch_field( 'style', 'border', $st['border'], __( 'Thin line under rows', 'wbw-header-builder' ) );
+								self::color_field( 'trans_color', $st['trans_color'], __( 'Text on the see-through home header', 'wbw-header-builder' ) );
 								?>
 							</div>
 						</div>
@@ -504,11 +517,14 @@ body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Hel
 									<select name="<?php echo self::name( 'general', 'sticky' ); // phpcs:ignore ?>">
 										<option value="main" <?php selected( $g['sticky'], 'main' ); ?>><?php esc_html_e( 'Main header stays on top (top bar scrolls away)', 'wbw-header-builder' ); ?></option>
 										<option value="all" <?php selected( $g['sticky'], 'all' ); ?>><?php esc_html_e( 'Whole header stays on top', 'wbw-header-builder' ); ?></option>
+										<option value="smart" <?php selected( $g['sticky'], 'smart' ); ?>><?php esc_html_e( 'Hide when scrolling down, show when scrolling up', 'wbw-header-builder' ); ?></option>
 										<option value="none" <?php selected( $g['sticky'], 'none' ); ?>><?php esc_html_e( 'Not sticky', 'wbw-header-builder' ); ?></option>
 									</select>
 								</div></div>
 								<?php
 								self::switch_field( 'general', 'shadow', $g['shadow'], __( 'Soft shadow when scrolling', 'wbw-header-builder' ) );
+								self::switch_field( 'general', 'top_close', $g['top_close'], __( 'Close button on the top bar', 'wbw-header-builder' ), __( 'Visitors can close the top bar. It comes back when you change its content.', 'wbw-header-builder' ) );
+								self::switch_field( 'general', 'transparent', $g['transparent'], __( 'See-through header on the home page', 'wbw-header-builder' ), __( 'The header sits over your home page banner and gets its colours back when visitors scroll. Pick the text colour on the Colours & Style tab.', 'wbw-header-builder' ) );
 								self::range_field( 'general', 'container', $g['container'], __( 'Content width', 'wbw-header-builder' ), 800, 1920 );
 								self::switch_field( 'general', 'full_width', $g['full_width'], __( 'Full width', 'wbw-header-builder' ), __( 'Use the whole screen width instead of the content width.', 'wbw-header-builder' ) );
 								self::range_field( 'general', 'breakpoint', $g['breakpoint'], __( 'Phone layout below', 'wbw-header-builder' ), 600, 1300 );

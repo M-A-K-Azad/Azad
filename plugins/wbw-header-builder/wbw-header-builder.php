@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Header Builder – Top Bar, Main Header & Below Header for Any Theme
  * Plugin URI:        https://webbuilderwordpress.com/wbw-header-builder-plugin/
  * Description:       Build a complete header for any theme: a top bar (social icons, phone, email, scrolling announcement, account, wishlist, cart), a main header (logo, menu, search, account, wishlist, cart, Get a Quote) and a below-header row (search bar, categories). Switch every item on or off, drag to rearrange, use your brand colours. Replaces the theme's header. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWHB_VERSION', '1.0.0' );
+define( 'WBWHB_VERSION', '1.1.0' );
 define( 'WBWHB_SLUG', 'wbw-header-builder' );
 define( 'WBWHB_FILE', __FILE__ );
 define( 'WBWHB_DIR', plugin_dir_path( __FILE__ ) );

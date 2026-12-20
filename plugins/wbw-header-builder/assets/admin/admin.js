@@ -7,7 +7,7 @@
 	var model = JSON.parse(JSON.stringify(D.layout || []));
 	var $form = $('#wbwhb-form');
 	var $layout = $('#wbwhb-layout');
-	var LABEL_TYPES = ['account', 'wishlist', 'cart', 'phone', 'email', 'whatsapp', 'address', 'hours', 'search'];
+	var LABEL_TYPES = ['account', 'wishlist', 'cart', 'phone', 'email', 'whatsapp', 'address', 'hours', 'search', 'language'];
 
 	function esc(s) {
 		return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -48,6 +48,10 @@
 			case 'btn_url':
 			case 'url':
 				return '<label>' + esc(T[key]) + '<input type="url" data-k="' + key + '" value="' + esc(v) + '" placeholder="https://"></label>';
+			case 'mega':
+				return '<label class="ck"><input type="checkbox" data-k="mega"' + (v ? ' checked' : '') + '> ' + esc(T.mega) + '</label>';
+			case 'cd_end':
+				return '<label>' + esc(T.cd_end) + '<input type="datetime-local" data-k="cd_end" value="' + esc(v) + '"></label>';
 			case 'btn_newtab':
 				return '<label class="ck"><input type="checkbox" data-k="btn_newtab"' + (v ? ' checked' : '') + '> ' + esc(T.newtab) + '</label>';
 			case 'btn_style':
@@ -152,7 +156,7 @@
 		if (!it) { return; }
 		var k = this.getAttribute('data-k');
 		it[k] = this.type === 'checkbox' ? (this.checked ? 1 : 0) : this.value;
-		var structural = k === 'mobile' || (e.type === 'change' && (k === 'btn_text' || k === 'txt'));
+		var structural = k === 'mobile' || (e.type === 'change' && (k === 'btn_text' || k === 'txt' || k === 'cd_end'));
 		sync(structural);
 	});
 	$(document).on('click', '.wbwhb-iconpick button', function () {
@@ -173,7 +177,11 @@
 		if (type === 'button') { $.extend(it, { btn_text: 'Contact us', btn_url: '', btn_icon: 'arrow', btn_newtab: 0, btn_style: 'filled' }); }
 		if (type === 'text') { $.extend(it, { txt: 'Your text', icon: 'star', url: '' }); }
 		if (type === 'html') { it.html = ''; }
-		if (type === 'menu') { it.menu = 0; }
+		if (type === 'menu') { it.menu = 0; it.mega = 0; }
+		if (type === 'countdown') {
+			var d = new Date(Date.now() + 7 * 864e5), p = function (n) { return (n < 10 ? '0' : '') + n; };
+			$.extend(it, { txt: T.cd_txt, cd_end: d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + 'T23:59', url: '', mobile: 1 });
+		}
 		model.push(it);
 		sync(true);
 		$('.wbwhb-ci[data-id="' + it.id + '"]').addClass('is-new').find('.wbwhb-ci-opts').prop('hidden', false);

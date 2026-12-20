@@ -44,7 +44,7 @@ class WBWHB_Settings {
 		return array(
 			'logo'         => array( __( 'Site logo', 'wbw-header-builder' ), 'image', __( 'Your logo, or the site title if there is no logo.', 'wbw-header-builder' ), array() ),
 			'site_icon'    => array( __( 'Site icon', 'wbw-header-builder' ), 'star', __( 'The small square site icon (favicon).', 'wbw-header-builder' ), array() ),
-			'menu'         => array( __( 'Site links (menu)', 'wbw-header-builder' ), 'menu', __( 'Your menu, with drop-downs. On phones it moves into the side drawer.', 'wbw-header-builder' ), array( 'menu' ) ),
+			'menu'         => array( __( 'Site links (menu)', 'wbw-header-builder' ), 'menu', __( 'Your menu, with drop-downs. On phones it moves into the side drawer.', 'wbw-header-builder' ), array( 'menu', 'mega' ) ),
 			'search'       => array( __( 'Search icon', 'wbw-header-builder' ), 'search', __( 'Opens a full-screen search box.', 'wbw-header-builder' ), array() ),
 			'searchbar'    => array( __( 'Search bar', 'wbw-header-builder' ), 'search', __( 'A wide search box with a button.', 'wbw-header-builder' ), array() ),
 			'categories'   => array( __( 'Categories menu', 'wbw-header-builder' ), 'grid', __( 'Drop-down list of product (or post) categories.', 'wbw-header-builder' ), array() ),
@@ -60,6 +60,8 @@ class WBWHB_Settings {
 			'social'       => array( __( 'Social icons', 'wbw-header-builder' ), 'facebook', __( 'Icons for every social link you fill in.', 'wbw-header-builder' ), array() ),
 			'announcement' => array( __( 'Announcement (scrolling)', 'wbw-header-builder' ), 'megaphone', __( 'Messages that run from right to left.', 'wbw-header-builder' ), array() ),
 			'text'         => array( __( 'Text with icon', 'wbw-header-builder' ), 'text', __( 'A short line such as “Free shipping over $50”.', 'wbw-header-builder' ), array( 'txt', 'icon', 'url' ) ),
+			'language'     => array( __( 'Language switcher', 'wbw-header-builder' ), 'globe', __( 'Drop-down of your languages. Polylang, WPML and TranslatePress are detected; otherwise use the list on the Content tab.', 'wbw-header-builder' ), array() ),
+			'countdown'    => array( __( 'Countdown timer', 'wbw-header-builder' ), 'clock', __( 'Counts down to the end of a sale, then hides itself.', 'wbw-header-builder' ), array( 'txt', 'cd_end', 'url' ) ),
 			'html'         => array( __( 'Custom HTML', 'wbw-header-builder' ), 'code', __( 'Anything else: a language switcher shortcode, a badge, a small image.', 'wbw-header-builder' ), array( 'html' ) ),
 		);
 	}
@@ -97,6 +99,11 @@ class WBWHB_Settings {
 		);
 	}
 
+	/** Local date and time a number of days from now, as the builder's date field wants it (Y-m-d\TH:i). */
+	public static function in_days( $days ) {
+		return wp_date( 'Y-m-d\TH:i', time() + (int) $days * DAY_IN_SECONDS );
+	}
+
 	public static function default_layout() {
 		$quote = array(
 			'btn_text'   => __( 'Get a Quote', 'wbw-header-builder' ),
@@ -113,17 +120,19 @@ class WBWHB_Settings {
 			self::item( 'top-hours', 'hours', 'top', 'left', 0, 0 ),
 			self::item( 'top-announcement', 'announcement', 'top', 'center', 1, 1 ),
 			self::item( 'top-text', 'text', 'top', 'center', 0, 0, 1, array( 'txt' => __( 'Free shipping on orders over $50', 'wbw-header-builder' ), 'icon' => 'truck', 'url' => '' ) ),
+			self::item( 'top-countdown', 'countdown', 'top', 'center', 0, 1, 1, array( 'txt' => __( 'Sale ends in', 'wbw-header-builder' ), 'cd_end' => self::in_days( 7 ), 'url' => '' ) ),
+			self::item( 'top-language', 'language', 'top', 'right', 0, 0 ),
 			self::item( 'top-social', 'social', 'top', 'right', 1, 0, 0 ),
 			self::item( 'top-whatsapp', 'whatsapp', 'top', 'right', 0, 0 ),
 			self::item( 'top-account', 'account', 'top', 'right', 1, 0 ),
 			self::item( 'top-wishlist', 'wishlist', 'top', 'right', 0, 0 ),
 			self::item( 'top-cart', 'cart', 'top', 'right', 0, 0 ),
-			self::item( 'top-menu', 'menu', 'top', 'right', 0, 0, 1, array( 'menu' => 0 ) ),
+			self::item( 'top-menu', 'menu', 'top', 'right', 0, 0, 1, array( 'menu' => 0, 'mega' => 0 ) ),
 			self::item( 'top-html', 'html', 'top', 'right', 0, 0, 1, array( 'html' => '' ) ),
 			// Main header.
 			self::item( 'main-logo', 'logo', 'main', 'left', 1, 1 ),
 			self::item( 'main-site_icon', 'site_icon', 'main', 'left', 0, 0 ),
-			self::item( 'main-menu', 'menu', 'main', 'center', 1, 1, 1, array( 'menu' => 0 ) ),
+			self::item( 'main-menu', 'menu', 'main', 'center', 1, 1, 1, array( 'menu' => 0, 'mega' => 0 ) ),
 			self::item( 'main-search', 'search', 'main', 'right', 1, 1, 0 ),
 			self::item( 'main-account', 'account', 'main', 'right', 1, 0, 0 ),
 			self::item( 'main-wishlist', 'wishlist', 'main', 'right', 1, 0, 0 ),
@@ -134,7 +143,7 @@ class WBWHB_Settings {
 			self::item( 'main-html', 'html', 'main', 'right', 0, 0, 1, array( 'html' => '' ) ),
 			// Below header.
 			self::item( 'bottom-categories', 'categories', 'bottom', 'left', 1, 0 ),
-			self::item( 'bottom-menu', 'menu', 'bottom', 'left', 0, 0, 1, array( 'menu' => 0 ) ),
+			self::item( 'bottom-menu', 'menu', 'bottom', 'left', 0, 0, 1, array( 'menu' => 0, 'mega' => 0 ) ),
 			self::item( 'bottom-searchbar', 'searchbar', 'bottom', 'center', 1, 1 ),
 			self::item( 'bottom-text', 'text', 'bottom', 'right', 1, 0, 1, array( 'txt' => __( 'Free delivery over $50', 'wbw-header-builder' ), 'icon' => 'truck', 'url' => '' ) ),
 			self::item( 'bottom-phone', 'phone', 'bottom', 'right', 0, 0 ),
@@ -166,7 +175,7 @@ class WBWHB_Settings {
 		return array(
 			'general' => array(
 				'enabled'      => 0,
-				'sticky'       => 'main',   // none | main | all.
+				'sticky'       => 'main',   // none | main | all | smart.
 				'shadow'       => 1,
 				'container'    => 1240,
 				'full_width'   => 0,
@@ -174,6 +183,8 @@ class WBWHB_Settings {
 				'hide_extra'   => '',
 				'exclude_ids'  => '',
 				'show_preview' => 1,
+				'transparent'  => 0,
+				'top_close'    => 0,
 			),
 			'content' => array(
 				'phone'              => '+1 (555) 010-2030',
@@ -216,6 +227,8 @@ class WBWHB_Settings {
 				'search_products'    => $wc ? 1 : 0,
 				'cats_label'         => __( 'All Categories', 'wbw-header-builder' ),
 				'cats_max'           => 12,
+				'languages'          => '',
+				'login_popup'        => 0,
 			),
 			'style'   => array(
 				'preset'        => 'wbw',
@@ -242,6 +255,7 @@ class WBWHB_Settings {
 				'btn_text'      => '#ffffff',
 				'border'        => 1,
 				'radius'        => 10,
+				'trans_color'   => '#ffffff',
 			),
 			'layout'  => self::default_layout(),
 		);
@@ -319,7 +333,12 @@ class WBWHB_Settings {
 					$out[ $f ] = esc_url_raw( trim( (string) $v ) );
 					break;
 				case 'btn_newtab':
+				case 'mega':
 					$out[ $f ] = self::bool( $it, $f );
+					break;
+				case 'cd_end':
+					$v         = trim( (string) $v );
+					$out[ $f ] = preg_match( '/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/', $v ) ? $v : '';
 					break;
 				case 'btn_style':
 					$out[ $f ] = 'outline' === $v ? 'outline' : 'filled';
@@ -347,7 +366,7 @@ class WBWHB_Settings {
 		$g              = isset( $in['general'] ) && is_array( $in['general'] ) ? $in['general'] : array();
 		$out['general'] = array(
 			'enabled'      => self::bool( $g, 'enabled' ),
-			'sticky'       => isset( $g['sticky'] ) && in_array( $g['sticky'], array( 'none', 'main', 'all' ), true ) ? $g['sticky'] : 'main',
+			'sticky'       => isset( $g['sticky'] ) && in_array( $g['sticky'], array( 'none', 'main', 'all', 'smart' ), true ) ? $g['sticky'] : 'main',
 			'shadow'       => self::bool( $g, 'shadow' ),
 			'container'    => self::num( $g, 'container', 1240, 800, 2400 ),
 			'full_width'   => self::bool( $g, 'full_width' ),
@@ -355,6 +374,8 @@ class WBWHB_Settings {
 			'hide_extra'   => isset( $g['hide_extra'] ) ? sanitize_text_field( $g['hide_extra'] ) : '',
 			'exclude_ids'  => isset( $g['exclude_ids'] ) ? implode( ',', array_filter( array_map( 'absint', explode( ',', (string) $g['exclude_ids'] ) ) ) ) : '',
 			'show_preview' => self::bool( $g, 'show_preview' ),
+			'transparent'  => self::bool( $g, 'transparent' ),
+			'top_close'    => self::bool( $g, 'top_close' ),
 		);
 
 		// Content.
@@ -369,6 +390,8 @@ class WBWHB_Settings {
 			$out['content'][ $k ] = isset( $c[ $k ] ) ? esc_url_raw( trim( $c[ $k ] ) ) : '';
 		}
 		$out['content']['announce']        = isset( $c['announce'] ) ? sanitize_textarea_field( $c['announce'] ) : '';
+		$out['content']['languages']       = isset( $c['languages'] ) ? sanitize_textarea_field( $c['languages'] ) : '';
+		$out['content']['login_popup']     = self::bool( $c, 'login_popup' );
 		$out['content']['announce_speed']  = self::num( $c, 'announce_speed', 30, 5, 120 );
 		$out['content']['announce_dir']    = isset( $c['announce_dir'] ) && in_array( $c['announce_dir'], array( 'rtl', 'ltr', 'static' ), true ) ? $c['announce_dir'] : 'rtl';
 		$out['content']['announce_pause']  = self::bool( $c, 'announce_pause' );
@@ -396,7 +419,7 @@ class WBWHB_Settings {
 			'border' => self::bool( $s, 'border' ),
 			'radius' => self::num( $s, 'radius', 10, 0, 40 ),
 		);
-		foreach ( array( 'top_bg', 'top_color', 'main_bg', 'main_color', 'bottom_bg', 'bottom_color', 'accent', 'accent_text', 'btn_bg', 'btn_text' ) as $k ) {
+		foreach ( array( 'top_bg', 'top_color', 'main_bg', 'main_color', 'bottom_bg', 'bottom_color', 'accent', 'accent_text', 'btn_bg', 'btn_text', 'trans_color' ) as $k ) {
 			$out['style'][ $k ] = self::color( $s, $k, $sd[ $k ] );
 		}
 		$limits = array(

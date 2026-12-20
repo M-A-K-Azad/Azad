@@ -83,12 +83,13 @@ class WBWHB_Render {
 			'--wbwhb-logo-w'     => $c['logo_width'] . 'px',
 			'--wbwhb-logo-w-m'   => $c['logo_width_m'] . 'px',
 			'--wbwhb-ann-speed'  => $c['announce_speed'] . 's',
+			'--wbwhb-trans-c'    => $st['trans_color'],
 		);
 		$out = '';
 		foreach ( $vars as $k => $v ) {
 			$out .= $k . ':' . $v . ';';
 		}
-		return '#wbwhb,.wbwhb-drawer,.wbwhb-search-ov{' . $out . '}';
+		return '#wbwhb,.wbwhb-drawer,.wbwhb-search-ov,.wbwhb-login{' . $out . '}';
 	}
 
 	public static function print_header() {
@@ -150,12 +151,20 @@ class WBWHB_Render {
 		if ( isset( $rows['top'] ) ) {
 			$classes[] = 'wbwhb--has-top';
 		}
+		if ( ! $preview && ! empty( $s['general']['transparent'] ) && is_front_page() ) {
+			$classes[] = 'wbwhb--transparent';
+		}
 
 		$out  = '<header id="wbwhb" class="' . esc_attr( implode( ' ', $classes ) ) . '" role="banner" data-sticky="' . esc_attr( $sticky ) . '">';
 		$out .= implode( '', $rows );
 		$out .= '</header>';
+		if ( isset( $rows['top'] ) && ! empty( $s['general']['top_close'] ) && ! $preview ) {
+			// Hide a top bar the visitor closed before the page paints (no flash).
+			$out .= '<script>try{if(localStorage.getItem("wbwhb-top-' . esc_js( self::top_key() ) . '")){document.getElementById("wbwhb").classList.add("wbwhb--top-closed")}}catch(e){}</script>';
+		}
 		$out .= self::drawer();
 		$out .= self::search_overlay();
+		$out .= self::login_popup();
 		return $out;
 	}
 
@@ -210,6 +219,9 @@ class WBWHB_Render {
 				continue;
 			}
 			$out .= '<div class="wbwhb-zone wbwhb-' . $zone . ( isset( $grow[ $zone ] ) ? ' has-grow' : '' ) . '">' . $html . '</div>';
+		}
+		if ( 'top' === $row && ! empty( self::$s['general']['top_close'] ) ) {
+			$out .= '<button type="button" class="wbwhb-top-close" data-key="' . esc_attr( self::top_key() ) . '" aria-label="' . esc_attr__( 'Close this bar', 'wbw-header-builder' ) . '">' . WBWHB_Icons::get( 'close' ) . '</button>';
 		}
 		if ( 'main' === $row && self::has_drawer() ) {
 			$out .= '<button type="button" class="wbwhb-burger" aria-controls="wbwhb-drawer" aria-expanded="false" aria-label="' . esc_attr__( 'Open menu', 'wbw-header-builder' ) . '">' . WBWHB_Icons::get( 'menu' ) . '</button>';
@@ -268,7 +280,11 @@ class WBWHB_Render {
 			case 'account':
 				$in    = is_user_logged_in();
 				$label = $in ? $c['account_label'] : $c['login_label'];
-				return self::wrap( $it, self::link( self::account_url(), 'user', self::label( $it, $label ), ' aria-label="' . esc_attr( $label ) . '"' ) );
+				$attrs = ' aria-label="' . esc_attr( $label ) . '"';
+				if ( ! $in && ! empty( $c['login_popup'] ) ) {
+					$attrs .= ' data-wbwhb-login aria-haspopup="dialog" aria-controls="wbwhb-login"';
+				}
+				return self::wrap( $it, self::link( self::account_url(), 'user', self::label( $it, $label ), $attrs ) );
 
 			case 'wishlist':
 				$count = self::wishlist_count();
@@ -339,6 +355,12 @@ class WBWHB_Render {
 				$inner = ( ! empty( $it['icon'] ) ? WBWHB_Icons::get( $it['icon'] ) : '' ) . '<span class="wbwhb-lbl">' . esc_html( $txt ) . '</span>';
 				return self::wrap( $it, ! empty( $it['url'] ) ? '<a class="wbwhb-link" href="' . esc_url( $it['url'] ) . '">' . $inner . '</a>' : '<span class="wbwhb-link">' . $inner . '</span>' );
 
+			case 'language':
+				return self::wrap( $it, self::language( $it ) );
+
+			case 'countdown':
+				return self::wrap( $it, self::countdown( $it ) );
+
 			case 'html':
 				$html = isset( $it['html'] ) ? trim( $it['html'] ) : '';
 				if ( '' === $html ) {
@@ -400,6 +422,9 @@ class WBWHB_Render {
 
 	private static function menu( $it, $class ) {
 		$id = self::menu_id( $it );
+		if ( 'wbwhb-menu' === $class && ! empty( $it['mega'] ) ) {
+			$class .= ' wbwhb-menu--mega';
+		}
 		if ( $id > 0 ) {
 			return wp_nav_menu(
 				array(
@@ -506,6 +531,166 @@ class WBWHB_Render {
 			return '<div class="wbwhb-ann wbwhb-ann--static"><div class="wbwhb-ann-track"><span class="wbwhb-ann-set">' . $set . '</span></div></div>';
 		}
 		return '<div class="wbwhb-ann wbwhb-ann--' . esc_attr( $dir ) . ( $c['announce_pause'] ? ' wbwhb-ann--pause' : '' ) . '" role="marquee" aria-label="' . esc_attr( implode( ' · ', $lines ) ) . '"><div class="wbwhb-ann-track"><span class="wbwhb-ann-set">' . $set . '</span><span class="wbwhb-ann-set" aria-hidden="true">' . $set . '</span></div></div>';
+	}
+
+	/**
+	 * Languages for the switcher: from Polylang, WPML or TranslatePress, else the list on the Content tab.
+	 *
+	 * @return array[] Each: name, code, url, current.
+	 */
+	private static function languages() {
+		$out = array();
+		if ( function_exists( 'pll_the_languages' ) ) {
+			$raw = pll_the_languages( array( 'raw' => 1, 'hide_if_empty' => 0 ) );
+			foreach ( (array) $raw as $l ) {
+				$out[] = array( 'name' => $l['name'], 'code' => $l['slug'], 'url' => $l['url'], 'current' => ! empty( $l['current_lang'] ) );
+			}
+		} elseif ( has_filter( 'wpml_active_languages' ) ) {
+			$raw = apply_filters( 'wpml_active_languages', null, array( 'skip_missing' => 0 ) );
+			foreach ( (array) $raw as $l ) {
+				$out[] = array( 'name' => $l['native_name'], 'code' => $l['code'], 'url' => $l['url'], 'current' => ! empty( $l['active'] ) );
+			}
+		} elseif ( function_exists( 'trp_custom_language_switcher' ) ) {
+			$cur = get_locale();
+			foreach ( (array) trp_custom_language_switcher() as $l ) {
+				$out[] = array( 'name' => $l['language_name'], 'code' => $l['short_language_name'], 'url' => $l['current_page_url'], 'current' => $l['language_code'] === $cur );
+			}
+		} else {
+			// Manual list: one "Name | link" per line. The current one is the longest link the page address starts with.
+			$here  = self::current_url();
+			$lines = array_filter( array_map( 'trim', explode( "\n", (string) self::$s['content']['languages'] ) ) );
+			$best  = -1;
+			foreach ( $lines as $line ) {
+				$parts = array_map( 'trim', explode( '|', $line, 2 ) );
+				if ( '' === $parts[0] ) {
+					continue;
+				}
+				$url   = isset( $parts[1] ) && '' !== $parts[1] ? $parts[1] : home_url( '/' );
+				$code  = strtoupper( substr( preg_replace( '/[^\p{L}]/u', '', $parts[0] ), 0, 2 ) );
+				$out[] = array( 'name' => $parts[0], 'code' => $code, 'url' => $url, 'current' => false );
+				$u     = set_url_scheme( $url );
+				if ( 0 === strpos( $here, untrailingslashit( $u ) ) && strlen( $u ) > $best ) {
+					$best = strlen( $u );
+					$cur  = count( $out ) - 1;
+				}
+			}
+			if ( $out ) {
+				$out[ isset( $cur ) ? $cur : 0 ]['current'] = true;
+			}
+		}
+		if ( ! $out && self::$preview ) {
+			$out = array(
+				array( 'name' => 'English', 'code' => 'en', 'url' => '#', 'current' => true ),
+				array( 'name' => 'Español', 'code' => 'es', 'url' => '#', 'current' => false ),
+				array( 'name' => 'Deutsch', 'code' => 'de', 'url' => '#', 'current' => false ),
+			);
+		}
+		return $out;
+	}
+
+	private static function language( $it ) {
+		$langs = self::languages();
+		if ( count( $langs ) < 2 && ! self::$preview ) {
+			return '';
+		}
+		$current = $langs ? $langs[0] : null;
+		$list    = '';
+		foreach ( $langs as $l ) {
+			if ( $l['current'] ) {
+				$current = $l;
+			}
+			$list .= '<li><a href="' . esc_url( $l['url'] ) . '" hreflang="' . esc_attr( strtolower( $l['code'] ) ) . '"' . ( $l['current'] ? ' aria-current="true" class="is-current"' : '' ) . '>' . esc_html( $l['name'] ) . '</a></li>';
+		}
+		if ( ! $current ) {
+			return '';
+		}
+		$shown = empty( $it['text'] ) ? strtoupper( $current['code'] ) : $current['name'];
+		return '<div class="wbwhb-dd wbwhb-lang"><button type="button" class="wbwhb-link wbwhb-dd-btn" aria-expanded="false" aria-label="' . esc_attr__( 'Language', 'wbw-header-builder' ) . ': ' . esc_attr( $current['name'] ) . '">' . WBWHB_Icons::get( 'globe' ) . '<span class="wbwhb-lang-cur">' . esc_html( $shown ) . '</span>' . WBWHB_Icons::get( 'chevron', 'wbwhb-i wbwhb-chev' ) . '</button><ul class="wbwhb-dd-list">' . $list . '</ul></div>';
+	}
+
+	private static function countdown( $it ) {
+		$end = isset( $it['cd_end'] ) ? $it['cd_end'] : '';
+		if ( '' === $end ) {
+			return '';
+		}
+		$dt = date_create_immutable( $end, wp_timezone() );
+		if ( ! $dt ) {
+			return '';
+		}
+		$ts   = $dt->getTimestamp();
+		$left = $ts - time();
+		if ( $left <= 0 ) {
+			if ( ! self::$preview ) {
+				return '';
+			}
+			$left = 0;
+		}
+		$units = array(
+			'd' => array( (int) floor( $left / DAY_IN_SECONDS ), _x( 'd', 'days, short', 'wbw-header-builder' ) ),
+			'h' => array( (int) floor( $left % DAY_IN_SECONDS / HOUR_IN_SECONDS ), _x( 'h', 'hours, short', 'wbw-header-builder' ) ),
+			'm' => array( (int) floor( $left % HOUR_IN_SECONDS / MINUTE_IN_SECONDS ), _x( 'm', 'minutes, short', 'wbw-header-builder' ) ),
+			's' => array( $left % MINUTE_IN_SECONDS, _x( 's', 'seconds, short', 'wbw-header-builder' ) ),
+		);
+		$time = '';
+		foreach ( $units as $u => $v ) {
+			$time .= '<span class="wbwhb-cd-u"><b data-u="' . $u . '">' . sprintf( '%02d', $v[0] ) . '</b>' . esc_html( $v[1] ) . '</span>';
+		}
+		$txt   = isset( $it['txt'] ) && '' !== $it['txt'] ? '<span class="wbwhb-lbl">' . esc_html( $it['txt'] ) . '</span>' : '';
+		$inner = WBWHB_Icons::get( 'clock' ) . $txt . '<span class="wbwhb-cd-t" role="timer">' . $time . '</span>';
+		$attrs = ' class="wbwhb-cd" data-end="' . esc_attr( $ts ) . '"';
+		return ! empty( $it['url'] ) ? '<a href="' . esc_url( $it['url'] ) . '"' . $attrs . '>' . $inner . '</a>' : '<span' . $attrs . '>' . $inner . '</span>';
+	}
+
+	/** Address of the page being shown. */
+	private static function current_url() {
+		$host = isset( $_SERVER['HTTP_HOST'] ) ? sanitize_text_field( wp_unslash( $_SERVER['HTTP_HOST'] ) ) : wp_parse_url( home_url(), PHP_URL_HOST );
+		$uri  = isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '/';
+		return set_url_scheme( 'http://' . $host . $uri );
+	}
+
+	/** Key that changes when the top bar's content changes, so a closed bar comes back with new news. */
+	private static function top_key() {
+		$bits = self::$s['content']['announce'];
+		foreach ( self::items_for( 'top' ) as $it ) {
+			$bits .= wp_json_encode( $it );
+		}
+		return substr( md5( $bits ), 0, 8 );
+	}
+
+	/** Login popup for logged-out visitors (the account link still works without JavaScript). */
+	private static function login_popup() {
+		if ( empty( self::$s['content']['login_popup'] ) || ( is_user_logged_in() && ! self::$preview ) ) {
+			return '';
+		}
+		$has = false;
+		foreach ( self::$s['layout'] as $it ) {
+			if ( 'account' === $it['type'] && ! empty( $it['on'] ) ) {
+				$has = true;
+			}
+		}
+		if ( ! $has ) {
+			return '';
+		}
+		$here = self::current_url();
+		$form = wp_login_form(
+			array(
+				'echo'           => false,
+				'redirect'       => $here,
+				'form_id'        => 'wbwhb-loginform',
+				'id_username'    => 'wbwhb-user',
+				'id_password'    => 'wbwhb-pass',
+				'id_remember'    => 'wbwhb-remember',
+				'id_submit'      => 'wbwhb-submit',
+				'label_username' => __( 'Username or email', 'wbw-header-builder' ),
+				'label_log_in'   => __( 'Log in', 'wbw-header-builder' ),
+				'remember'       => true,
+			)
+		);
+		$links = '<a href="' . esc_url( wp_lostpassword_url( $here ) ) . '">' . esc_html__( 'Lost your password?', 'wbw-header-builder' ) . '</a>';
+		if ( get_option( 'users_can_register' ) || ( function_exists( 'wc_get_page_permalink' ) && 'yes' === get_option( 'woocommerce_enable_myaccount_registration' ) ) ) {
+			$links .= '<a href="' . esc_url( self::account_url() !== wp_login_url() ? self::account_url() : wp_registration_url() ) . '">' . esc_html__( 'Create an account', 'wbw-header-builder' ) . '</a>';
+		}
+		return '<div class="wbwhb-login" id="wbwhb-login" hidden><div class="wbwhb-login-bg" data-wbwhb-close></div><div class="wbwhb-login-box" role="dialog" aria-modal="true" aria-labelledby="wbwhb-login-h"><button type="button" class="wbwhb-close" data-wbwhb-close aria-label="' . esc_attr__( 'Close', 'wbw-header-builder' ) . '">' . WBWHB_Icons::get( 'close' ) . '</button><div class="wbwhb-login-ic">' . WBWHB_Icons::get( 'user' ) . '</div><h2 id="wbwhb-login-h">' . esc_html__( 'Welcome back', 'wbw-header-builder' ) . '</h2>' . $form . '<p class="wbwhb-login-links">' . $links . '</p></div></div>';
 	}
 
 	/* ---------------------------------------------------------- drawer & search */
