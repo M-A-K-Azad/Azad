@@ -40,9 +40,10 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
 
 1. **WBW License Server**: add two products, `wbw-smart-cart` (WBW Smart Cart Plugin) and
    `wbw-orbit-search` (WBW Orbit Search Plugin), so the free-key form offers them and `/wp-json/wbw/v1/check` accepts them.
-2. **WBW Downloads**: copy `dist/wbw-smart-cart.zip` and `dist/wbw-orbit-search.zip` into
-   `wp-content/plugins/wbw-downloads/files/` so `/downloads/wbw-smart-cart.zip` and `/downloads/wbw-orbit-search.zip` work.
-3. Publish draft pages 688 and 689, and add both to the Free WordPress Plugins page.
+2. ~~**WBW Downloads**: copy `dist/wbw-smart-cart.zip` and `dist/wbw-orbit-search.zip` into
+   `wp-content/plugins/wbw-downloads/files/`~~: done. On 20 Dec 2026 both `/downloads/` links served files identical to `dist/`
+   (Smart Cart 1.1.0, Orbit Search 2.1.0).
+3. ~~Publish draft pages 688 and 689~~: both published (checked 20 Dec 2026). Adding them to the Free WordPress Plugins page was not checked.
 4. ~~**WBW Header Builder** licence product and download~~: done. The key form lists `wbw-header-builder`,
    `/downloads/wbw-header-builder.zip` is served from the copy in `wp-content/plugins/wbw-downloads/files/`, not from GitHub.
    1.1.1 was uploaded there on 20 Dec 2026 and verified (same SHA-256 as `dist/`). For each new version, copy the zip there
