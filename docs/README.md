@@ -59,7 +59,7 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
    Footer Builder https://tiktok.com/@webbuilderwp/video/7721300222424386837 and Header Builder
    https://tiktok.com/@webbuilderwp/video/7721300298538519829. Pinterest board "Free WordPress Plugins", through Metricool, with
    the tutorial thumbnails: Footer Builder pin https://www.pinterest.es/pin/682084306118107974; Header Builder pin
-   scheduled for 14:45 Dhaka time on Dec 20. Not posted: X (no connector has an
+   https://www.pinterest.es/pin/682084306118108005. Not posted: X (no connector has an
    X account) and the Footer Builder Short on YouTube (daily upload limit; retry scheduled for 00:15 PT on Dec 21).
 5. The YouTube tutorial is published at https://www.youtube.com/watch?v=6AnIBlg5ixY (public, custom thumbnail) and embedded
    on page 747. The tutorial is also posted as a native video on the "Web Builder WordPress" LinkedIn page.
