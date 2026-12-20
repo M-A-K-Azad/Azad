@@ -55,6 +55,10 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
      The header Short and the Footer Builder Short follow on later days.
    - TikTok: post `videos/wbw-header-builder-short.mp4` by hand in the TikTok app.
      The API refuses video links that are not on a verified domain.
+6. **"What's new in 1.1" video on social media** (posted 20 Dec 2026):
+   - Posted: Facebook (video post), LinkedIn (video), Instagram (Reel, English and Bangla caption), Threads (thumbnail and link).
+   - YouTube: queued after the header Short and the footer Short, one upload a day (the 08:15 UTC daily reminder carries the queue).
+   - TikTok: post `videos/wbw-header-builder-whats-new-1-1.mp4` by hand. It is 16:9, so TikTok shows it with bars.
 
 ## Media
 
