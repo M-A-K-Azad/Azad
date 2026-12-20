@@ -51,7 +51,7 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
 5. **WBW Header Builder on social media** (posted 19 Dec 2026):
    - Posted: Facebook (tutorial video, plus the Short as a Reel with a Bangla caption), Instagram (the Short as a Reel, English and Bangla),
      LinkedIn (tutorial video), Threads (thumbnail and link).
-   - YouTube: the tutorial is scheduled for 20 Dec, because Windsor's free plan allows 1 upload a day.
+   - YouTube: the tutorial is live at https://www.youtube.com/watch?v=amxwqeYRKG0 (uploaded 20 Dec, with its thumbnail).
      The header Short and the Footer Builder Short follow on later days.
    - TikTok: post `videos/wbw-header-builder-short.mp4` by hand in the TikTok app.
      The API refuses video links that are not on a verified domain.
