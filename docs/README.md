@@ -57,6 +57,7 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
      The API refuses video links that are not on a verified domain.
 6. **"What's new in 1.1" video on social media** (posted 20 Dec 2026):
    - Posted: Facebook (video post), LinkedIn (video), Instagram (Reel, English and Bangla caption), Threads (thumbnail and link).
+   - Vertical cut posted: Facebook Reel (Bangla caption) and Instagram Reel (English caption, numbered feature list).
    - YouTube: queued after the header Short and the footer Short, one upload a day (the 08:15 UTC daily reminder carries the queue).
    - TikTok: post `videos/wbw-header-builder-whats-new-1-1-vertical.mp4` (the 9:16 cut) by hand.
 
