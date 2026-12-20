@@ -1,0 +1,42 @@
+=== WBW Property Details Pro – Single Property Page ===
+Contributors: webbuilderwordpress
+Tags: real estate, property details, single property, property gallery, realtor
+Requires at least: 6.0
+Tested up to: 6.9
+Requires PHP: 7.4
+Stable tag: 1.0.0
+License: GPLv2 or later
+
+A complete, beautiful single property page for the free WBW Real Estate suite.
+
+== Description ==
+* 5 layouts: two columns with sticky agent card, photo slider first, luxury (full photo hero), full width and minimal
+* Photo mosaic or slider with thumbnails, and a full-screen lightbox with keyboard, swipe and zoom
+* Price, Property ID, Sale / Rent, status, Featured and Verified badges
+* Key facts (beds, baths, area, land, parking, type, year), details table and amenities
+* YouTube / Vimeo video, 360° virtual tour, floor plans with zoom
+* OpenStreetMap map (no API key) with a Google Maps directions link, and nearby places
+* Agent card with photo, call, WhatsApp and an enquiry form (spam protected, sent by email)
+* Share, print (clean property sheet) and brochure download buttons
+* Similar properties by type or location, shown with WBW Property Listings cards
+* Sticky price + Call + WhatsApp bar on phones
+* Drag sections into your order, switch any off, choose your colours
+* [wbw_property_details id="123"] shortcode
+* Developer: filters wbw_pd_html, wbw_pd_spec_rows; action wbw_pd_enquiry
+
+Needs the free WBW Property Manager plugin.
+
+Free forever. Activate a free key on https://webbuilderwordpress.com/get-license-key/?product=wbw-property-details and renew it free once a month (your dashboard reminds you 5 days before). Without the key property pages use the Minimal layout; the other layouts, lightbox, video, tour, floor plans, nearby places, enquiry form and similar properties pause.
+
+Full tutorial: https://webbuilderwordpress.com/wbw-property-details-plugin/
+
+== Installation ==
+1. Install and activate WBW Property Manager.
+2. Plugins → Add New → Upload Plugin → wbw-property-details.zip → Install Now → Activate.
+3. Paste your free key in Settings → WBW Licenses → Save & check.
+4. Properties → Details Page: choose the layout and sections.
+5. Open any property – the page is designed automatically.
+
+== Changelog ==
+= 1.0.0 =
+* First release.
