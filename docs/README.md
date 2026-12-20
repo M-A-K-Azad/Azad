@@ -58,7 +58,7 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
 6. **"What's new in 1.1" video on social media** (posted 20 Dec 2026):
    - Posted: Facebook (video post), LinkedIn (video), Instagram (Reel, English and Bangla caption), Threads (thumbnail and link).
    - YouTube: queued after the header Short and the footer Short, one upload a day (the 08:15 UTC daily reminder carries the queue).
-   - TikTok: post `videos/wbw-header-builder-whats-new-1-1.mp4` by hand. It is 16:9, so TikTok shows it with bars.
+   - TikTok: post `videos/wbw-header-builder-whats-new-1-1-vertical.mp4` (the 9:16 cut) by hand.
 
 ## Media
 
@@ -69,6 +69,8 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
 - `videos/wbw-header-builder-whats-new-1-1.mp4` (1:18, 1920×1080) and `videos/wbw-header-builder-whats-new-1-1-thumbnail.jpg`:
   the seven 1.1 features. The voiceover covers the intro and the first six features. The see-through header and the
   update/outro cards have on-screen text only: the voice credits ran out before those lines were generated.
+- `videos/wbw-header-builder-whats-new-1-1-vertical.mp4` (1:18, 1080×1920): the same video as a vertical cut for Reels and TikTok,
+  with a headline card per feature ("NEW 1 / 7" …) and the same voiceover.
 - `screenshots/header-builder-01 … 15`: WBW Header Builder admin, front end and mobile
 - `screenshots/header-builder-16 … 19`: new in 1.1: mega menu, countdown and language switcher, login popup, see-through home header
 - `VIDEO-PROMPTS.md`: prompts for the promo videos (YouTube tutorial, Shorts/Reels/TikTok, feed ad, thumbnails, English and Bangla voice-over)
