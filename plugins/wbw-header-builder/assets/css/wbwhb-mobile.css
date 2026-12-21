@@ -1,0 +1,25 @@
+/* WBW Header Builder – phones and small tablets. Loaded with media="(max-width: <breakpoint>px)". */
+#wbwhb .wbwhb-m-hide,#wbwhb .wbwhb-main .wbwhb-it-menu,#wbwhb .wbwhb-main .wbwhb-it-button{display:none!important}
+#wbwhb .wbwhb-burger{display:grid}
+#wbwhb{--wbwhb-gap:12px}
+.wbwhb-wrap{padding:0 14px}
+.wbwhb-main{min-height:min(var(--wbwhb-main-h),68px)}
+.wbwhb-main .wbwhb-wrap{gap:10px}
+.wbwhb-main .wbwhb-left{flex:1 1 auto;order:1}
+.wbwhb-main .wbwhb-center{order:2;flex:0 0 auto}
+.wbwhb-main .wbwhb-right{order:3;flex:0 0 auto;gap:14px}
+.wbwhb-main .wbwhb-burger{order:0}
+.wbwhb-main .wbwhb-center:empty,.wbwhb-main .wbwhb-center:not(:has(.wbwhb-item:not(.wbwhb-m-hide))){display:none}
+.wbwhb-logo-img{width:var(--wbwhb-logo-w-m);max-height:52px}
+.wbwhb-title{font-size:1.15em}
+.wbwhb-main .wbwhb-lbl,.wbwhb-main .wbwhb-cart-total{display:none}
+.wbwhb-top .wbwhb-wrap,.wbwhb-bottom .wbwhb-wrap{justify-content:center;flex-wrap:wrap;padding-top:6px;padding-bottom:6px;gap:8px 14px}
+.wbwhb-top .wbwhb-zone,.wbwhb-bottom .wbwhb-zone{flex:0 1 auto;justify-content:center}
+.wbwhb-top .wbwhb-zone.has-grow,.wbwhb-bottom .wbwhb-zone.has-grow{flex:1 1 100%}
+.wbwhb-top .wbwhb-zone:not(:has(.wbwhb-item:not(.wbwhb-m-hide))),.wbwhb-bottom .wbwhb-zone:not(:has(.wbwhb-item:not(.wbwhb-m-hide))){display:none}
+.wbwhb-top{min-height:0}
+.wbwhb-bottom{min-height:0}
+.wbwhb-it-searchbar{max-width:none}
+.wbwhb-sbar button{padding:0 14px}
+.wbwhb-ann-msg{padding:0 18px}
+.wbwhb-ann-msg::after{margin-left:36px}

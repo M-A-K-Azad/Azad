@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Property Details Pro – Single Property Page
  * Plugin URI:        https://webbuilderwordpress.com/wbw-property-details-plugin/
  * Description:       Beautiful single property pages: 5 layouts, photo gallery with lightbox, key facts, details table, amenities, video, 360° virtual tour, floor plans, OpenStreetMap map, nearby places, agent card with call / WhatsApp / enquiry form, share, print, brochure and similar properties. Needs WBW Property Manager. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWPD_VERSION', '1.0.0' );
+define( 'WBWPD_VERSION', '1.1.0' );
 define( 'WBWPD_SLUG', 'wbw-property-details' );
 define( 'WBWPD_FILE', __FILE__ );
 define( 'WBWPD_DIR', plugin_dir_path( __FILE__ ) );
@@ -36,15 +36,25 @@ WBW_License_Client::register(
 );
 
 /**
- * True while the free key is active (or in its grace period).
- * Without it property pages use the Minimal layout.
+ * True while this plugin's WBW license key is valid AND WBW Property Manager
+ * (which it needs) is licensed too. Otherwise the plugin is disabled.
  */
 function wbwpd_licensed() {
-	return WBW_License_Client::is_active( WBWPD_SLUG );
+	return WBW_License_Client::is_active( WBWPD_SLUG ) && WBW_License_Client::is_active( 'wbw-property-manager' );
 }
 
-WBWPD_Render::init();
-WBWPD_Settings::init();
+if ( wbwpd_licensed() ) {
+	WBWPD_Render::init();
+	WBWPD_Settings::init();
+} else {
+	WBW_License_Client::lock_down(
+		WBWPD_SLUG,
+		array(
+			'shortcodes' => array( 'wbw_property_details' ),
+			'reason'     => WBW_License_Client::is_active( WBWPD_SLUG ) ? 'WBW Property Details Pro is disabled because WBW Property Manager does not have a valid license key.' : '',
+		)
+	);
+}
 
 add_action(
 	'plugins_loaded',

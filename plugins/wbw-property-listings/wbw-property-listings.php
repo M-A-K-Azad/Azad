@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Property Listings – Real Estate Grid, List & Carousel
  * Plugin URI:        https://webbuilderwordpress.com/wbw-property-listings-plugin/
  * Description:       Show your properties in beautiful cards: grid, list, masonry, carousel, featured and compact layouts, Featured / Verified / New badges, WhatsApp and call buttons, quick view popup, AJAX load more and sorting, and your own colours. Needs WBW Property Manager. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWPL_VERSION', '1.0.0' );
+define( 'WBWPL_VERSION', '1.1.0' );
 define( 'WBWPL_SLUG', 'wbw-property-listings' );
 define( 'WBWPL_FILE', __FILE__ );
 define( 'WBWPL_DIR', plugin_dir_path( __FILE__ ) );
@@ -36,15 +36,25 @@ WBW_License_Client::register(
 );
 
 /**
- * True while the free key is active (or in its grace period).
- * Without it properties still show in the grid layout with page numbers.
+ * True while this plugin's WBW license key is valid AND WBW Property Manager
+ * (which it needs) is licensed too. Otherwise the plugin is disabled.
  */
 function wbwpl_licensed() {
-	return WBW_License_Client::is_active( WBWPL_SLUG );
+	return WBW_License_Client::is_active( WBWPL_SLUG ) && WBW_License_Client::is_active( 'wbw-property-manager' );
 }
 
-WBWPL_Render::init();
-WBWPL_Settings::init();
+if ( wbwpl_licensed() ) {
+	WBWPL_Render::init();
+	WBWPL_Settings::init();
+} else {
+	WBW_License_Client::lock_down(
+		WBWPL_SLUG,
+		array(
+			'shortcodes' => array( 'wbw_property_list', 'wbw_property_listings' ),
+			'reason'     => WBW_License_Client::is_active( WBWPL_SLUG ) ? 'WBW Property Listings is disabled because WBW Property Manager does not have a valid license key.' : '',
+		)
+	);
+}
 
 add_action(
 	'plugins_loaded',

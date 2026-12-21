@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Orbit Search – Animated Live Product Search
  * Plugin URI:        https://webbuilderwordpress.com/wbw-orbit-search-plugin/
  * Description:       A premium search bar with your own icons orbiting around it and live product suggestions with images and prices. Choose, upload and add as many orbit icons as you like. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           2.1.0
+ * Version:           2.2.0
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WBWOS_VER', '2.1.0' );
+define( 'WBWOS_VER', '2.2.0' );
 define( 'WBWOS_SLUG', 'wbw-orbit-search' );
 define( 'WBWOS_FILE', __FILE__ );
 define( 'WBWOS_PATH', plugin_dir_path( __FILE__ ) );

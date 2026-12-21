@@ -1,0 +1,13 @@
+.wbwtoc{margin:1.5em 0;padding:1em 1.25em;border:1px solid #e2e6ef;border-radius:10px;background:#f8f9fd;font-size:.95em}
+.wbwtoc summary{cursor:pointer;font-weight:700;font-size:1.05em}
+.wbwtoc ol{margin:.75em 0 0 1.2em;padding:0}
+.wbwtoc li{margin:.3em 0}
+.wbwtoc a{text-decoration:none}
+.wbwtoc a:hover{text-decoration:underline}
+.wbwtoc .wbwtoc-l3{margin-left:1.2em;list-style:circle}
+.wbwtoc .wbwtoc-l4,.wbwtoc .wbwtoc-l5,.wbwtoc .wbwtoc-l6{margin-left:2.4em;list-style:square}
+.wbwtoc-rt{display:inline-block;margin:0 0 1em;padding:.2em .7em;border-radius:99px;background:#eef2ff;color:#2a3b8f;font-size:.85em}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:80px}
+.wbwtoc-top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border:0;border-radius:50%;background:#2753d7;color:#fff;font-size:20px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2);opacity:0;visibility:hidden;transition:opacity .2s;z-index:999}
+.wbwtoc-top.is-visible{opacity:1;visibility:visible}

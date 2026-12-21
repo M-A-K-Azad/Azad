@@ -1,75 +1,65 @@
-# WBW free plugins: Smart Cart, Orbit Search, Code Snippet, Real Estate Starter Collection
+# WBW themes and plugins (webbuilderwordpress.com)
 
-Free plugins by WBW (webbuilderwordpress.com). Smart Cart and Orbit Search are rebuilt from the earlier Borno
-plugins. Code Snippet is rebuilt from Premium Code Snippet.
+All products are free and work with a license key from webbuilderwordpress.com/get-license-key/.
 
-| Plugin | Source | Install ZIP | Tutorial page (draft) |
-|--------|--------|-------------|-----------------------|
-| WBW Smart Cart 1.1.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | webbuilderwordpress.com/?page_id=688 |
-| WBW Orbit Search 2.1.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | webbuilderwordpress.com/?page_id=689 |
-| WBW Code Snippet 1.0.0 | `plugins/wbw-code-snippet/` | `dist/wbw-code-snippet.zip` | webbuilderwordpress.com/wbw-code-snippet-plugin/ |
-| WBW Property Manager 1.0.0 | `plugins/wbw-property-manager/` | `dist/wbw-property-manager.zip` | webbuilderwordpress.com/wbw-property-manager-plugin/ (live) |
-| WBW Property Search and Filter 1.0.0 | `plugins/wbw-property-search/` | `dist/wbw-property-search.zip` | webbuilderwordpress.com/wbw-property-search-plugin/ (live) |
-| WBW Property Listings 1.0.0 | `plugins/wbw-property-listings/` | `dist/wbw-property-listings.zip` | webbuilderwordpress.com/wbw-property-listings-plugin/ (live) |
-| WBW Property Details Pro 1.0.0 | `plugins/wbw-property-details/` | `dist/wbw-property-details.zip` | webbuilderwordpress.com/wbw-property-details-plugin/ (live) |
+| Product | Version | Source | Install ZIP | Tutorial page |
+|---------|---------|--------|-------------|---------------|
+| WBW Starter Theme | 1.1.0 | `themes/wbw-starter/` | `dist/wbw-starter.zip` | /wbw-starter-theme/ |
+| WBW Smart TOC | 1.1.0 | `plugins/wbw-smart-toc/` | `dist/wbw-smart-toc.zip` | /wbw-smart-toc-plugin/ |
+| WBW Header Builder | 1.2.0 | `plugins/wbw-header-builder/` | `dist/wbw-header-builder.zip` | /wbw-header-builder-plugin/ |
+| WBW Footer Builder | 1.1.0 | `plugins/wbw-footer-builder/` | `dist/wbw-footer-builder.zip` | /wbw-footer-builder-plugin/ |
+| WBW Smart Cart | 1.2.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | /wbw-smart-cart-plugin/ |
+| WBW Orbit Search | 2.2.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | /wbw-orbit-search-plugin/ |
+| WBW Code Snippet | 1.1.0 | `plugins/wbw-code-snippet/` | `dist/wbw-code-snippet.zip` | /wbw-code-snippet-plugin/ |
+| WBW Property Manager | 1.1.0 | `plugins/wbw-property-manager/` | `dist/wbw-property-manager.zip` | /wbw-property-manager-plugin/ |
+| WBW Property Search and Filter | 1.1.0 | `plugins/wbw-property-search/` | `dist/wbw-property-search.zip` | /wbw-property-search-plugin/ |
+| WBW Property Listings | 1.1.0 | `plugins/wbw-property-listings/` | `dist/wbw-property-listings.zip` | /wbw-property-listings-plugin/ |
+| WBW Property Details Pro | 1.1.0 | `plugins/wbw-property-details/` | `dist/wbw-property-details.zip` | /wbw-property-details-plugin/ |
 
-## What's new
+Search, Listings and Details also need an active Property Manager key.
 
-**WBW Smart Cart**: separate colours for the − and + buttons (background and icon), the quantity number,
-the box background and border; Add to Cart and Buy Now colours (gradient or solid, text colour too);
-6 presets; live preview; your own button text; How to Use tab. Old `bsc_options` settings are imported on first run.
+## License rules (every product, now and in future)
 
-**WBW Orbit Search**: change any orbit icon (library of 45+ icons in 6 business groups), add up to 40 icons,
-upload your own icon or logo, drag to reorder, adjust icon size and orbit speed, brand colours and text,
-live preview, How to Use tab.
+1. A key is valid for **one month** (30 days) by default.
+2. **Five days before** it expires, the dashboard shows a notice with a **Get a new key** button, and the owner gets an
+   email if they allowed it.
+3. When the key expires and no new key was added, the product is **disabled automatically**. There is no grace period
+   unless the site owner sets one. Plugins stop loading their features, and their shortcodes print nothing for
+   visitors. Admins see a short "disabled" note instead. Content and settings are never deleted.
+   The theme keeps working but drops its extras (related posts, share buttons and the rest).
+4. The site owner sets the duration and grace period in **WBW Keys → Products & key duration** (per product) and
+   **Defaults & emails** (for all products). The check endpoint sends these to every site, so a change applies at the
+   next twice-daily check. This lets a product become paid later.
 
-**WBW Code Snippet**: Gutenberg block, Elementor widget and `[wbw_code]` shortcode with 9 themes, 25 languages,
-line numbers and highlighting, window dots and a copy button. It adds a WBW settings page with live preview, theme gallery
-and How to Use tab, and converts core Code / Preformatted blocks. Without an active key, snippets show as plain code.
-It imports `pcs_settings`, deactivates Premium Code Snippet, and keeps old `pcs/code-snippet` blocks and
-`pcs_code_snippet` Elementor widgets rendering.
+All products ship the same client, `inc/class-wbw-license-client.php` (v1.1.0). Copy it unchanged into every new product.
 
-All three need a free WBW key (Settings → WBW Licenses). Activating them deactivates the old versions.
+## Site tools (installed only on webbuilderwordpress.com)
 
-**WBW Real Estate Starter Collection** (first 4 of the 30 plugins in the real-estate plan):
+| Plugin | What it does |
+|--------|--------------|
+| `site-tools/wbw-license-manager/` | **WBW Keys** admin. Product list with key duration and grace per product, all keys (search, extend, expire, revoke, delete, issue by hand) and reminder emails. Serves `/wp-json/wbw/v1/check` and the `[wbw_license_form]` key generator. The generator has a search box above the theme / template / plugin list. Keys from the old WBW License Server are migrated the first time a site checks them. Keep the old server active for a few weeks for that. |
+| `site-tools/wbw-product-files/` | Serves `/downloads/{product}.zip` from its `files/` folder (copy `dist/*.zip` there before zipping). It answers before the older download plugins. |
+| `site-tools/wbw-site-design/` | Landing-page design. A branded 1200×630 featured image for every post without one: new posts on publish, older posts a few at a time in the background (Tools → WBW Thumbnails). Blog and Latest Posts grids use 4 columns on desktop, 3 on tablets and 2 on phones. `[wbw_product_grid type="plugin|theme|template|all"]` shows product cards from the WBW Keys product list, newest first: card image, summary (the tutorial page's excerpt), Download / Tutorial / Get key buttons. |
+| `site-tools/wbw-real-estate-files/` | Older download plugin for the real-estate ZIPs, now a fallback. |
 
-- **Property Manager**: the `wbw_property` post type with types, Sale / Rent / Lease, statuses, locations and amenities;
-  price, bedrooms, size, gallery, floor plans, video, agent contact, automatic Property IDs, CSV import / export and listing expiry.
-- **Property Search and Filter**: search form with Buy / Rent tabs, keyword and Property ID search, filters, instant AJAX
-  results, sorting, filter chips, shareable search links and a mobile filter drawer.
-- **Property Listings**: grid, list, masonry, carousel, featured and compact layouts, badges, WhatsApp / call buttons,
-  quick view, load more, sorting and colour settings.
-- **Property Details Pro**: 5 single-property layouts, gallery with lightbox, key facts, amenities, video, 360° tour,
-  floor plans, OpenStreetMap map, nearby places, agent card with enquiry form, share, print and similar properties.
+### Adding a new product
 
-Search, Listings and Details need Property Manager. Each needs its own free monthly key; the dashboard shows a reminder
-5 days before a key expires, then a 7-day grace period.
+1. Build it with the license client and `lock_down()` for its shortcodes. Zip it into `dist/`.
+2. Copy the ZIP into `site-tools/wbw-product-files/files/`, then rebuild and upload WBW Product Files.
+3. Publish its tutorial page with an excerpt (the card summary). Give it a featured image, or a card image is made for you.
+4. Add it under **WBW Keys → Products** with type, name and tutorial URL. It then appears in the key generator and on
+   the Free Plugins / Free Templates grids.
 
-## Steps left on webbuilderwordpress.com
+## Videos and social
 
-1. **WBW License Server**: add two products, `wbw-smart-cart` (WBW Smart Cart Plugin) and
-   `wbw-orbit-search` (WBW Orbit Search Plugin), so the free-key form offers them and `/wp-json/wbw/v1/check` accepts them.
-2. **WBW Downloads**: copy `dist/wbw-smart-cart.zip` and `dist/wbw-orbit-search.zip` into
-   `wp-content/plugins/wbw-downloads/files/` so `/downloads/wbw-smart-cart.zip` and `/downloads/wbw-orbit-search.zip` work.
-3. Publish draft pages 688 and 689, and add both to the Free WordPress Plugins page.
-
-### Real Estate Starter Collection
-
-1. **WBW License Server**: add four products: `wbw-property-manager` (WBW Property Manager),
-   `wbw-property-search` (WBW Property Search and Filter), `wbw-property-listings` (WBW Property Listings) and
-   `wbw-property-details` (WBW Property Details Pro). Until then the free-key form does not offer them and
-   `/wp-json/wbw/v1/check` rejects their keys. The Free Plugins page already links to `/get-license-key/?product=…` for each.
-2. Downloads are live: they are served by the WBW Real Estate Files plugin (`site-tools/wbw-real-estate-files/`),
-   which is installed and active on the site.
-3. YouTube: upload `docs/videos/wbw-real-estate-tutorial.mp4` (Windsor allows 1 upload a day) with the text in
-   `VIDEO-PROMPTS.md` section 17, set the thumbnail, add it to the "Free WordPress Plugins" playlist, then post the Short.
-4. TikTok: post `docs/videos/wbw-real-estate-short.mp4` in the TikTok app (the API refuses our domain's URLs).
-5. Narration: ElevenLabs ran out of credits, so both videos have captions and music only. The voiceover script is in section 17.
+- YouTube: `docs/videos/wbw-real-estate-tutorial.mp4` is scheduled for the next free daily upload slot. Use the text in
+  `VIDEO-PROMPTS.md` section 17.
+- TikTok: post `docs/videos/wbw-real-estate-short.mp4` in the TikTok app (the API refuses our domain's URLs).
 
 ## Media
 
-- `screenshots/`: 22 screenshots of the admin pages, front end and mobile
+- `screenshots/`: admin pages, front end and mobile
 - `videos/demo-orbit-search-and-smart-cart.mp4`: 18-second screen recording
 - `videos/wbw-real-estate-tutorial.mp4` (1:48, 1920×1080) + `wbw-real-estate-tutorial-thumbnail.jpg`
 - `videos/wbw-real-estate-short.mp4` (24 s, 1080×1920) + `wbw-real-estate-short-cover.jpg`
-- `VIDEO-PROMPTS.md`: prompts for the promo videos (YouTube tutorial, Shorts/Reels/TikTok, feed ad, thumbnails, English and Bangla voice-over)
+- `VIDEO-PROMPTS.md`: prompts for promo videos, thumbnails and voice-overs

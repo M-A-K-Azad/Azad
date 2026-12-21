@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Property Manager – Real Estate Listings for WordPress
  * Plugin URI:        https://webbuilderwordpress.com/wbw-property-manager-plugin/
  * Description:       Add and manage property listings: property types, Sale / Rent / Lease, statuses, locations, amenities, price, bedrooms, size, gallery, floor plans, video, agent contact, automatic Property IDs, CSV import / export and listing expiry. The foundation of the WBW Real Estate suite. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWPM_VERSION', '1.0.0' );
+define( 'WBWPM_VERSION', '1.1.0' );
 define( 'WBWPM_SLUG', 'wbw-property-manager' );
 define( 'WBWPM_FILE', __FILE__ );
 define( 'WBWPM_DIR', plugin_dir_path( __FILE__ ) );
@@ -38,18 +38,22 @@ WBW_License_Client::register(
 );
 
 /**
- * True while the free WBW key is active (or in its grace period).
- * Properties and listings always work; duplicate, CSV import / export
- * and automatic expiry need the key.
+ * True while the WBW license key is valid. When it is not, the plugin is
+ * disabled: properties are hidden (never deleted) until a new key is added.
  */
 function wbwpm_licensed() {
 	return WBW_License_Client::is_active( WBWPM_SLUG );
 }
 
-WBWPM_Data::init();
-WBWPM_Admin::init();
-WBWPM_Settings::init();
-WBWPM_Frontend::init();
+if ( wbwpm_licensed() ) {
+	define( 'WBWPM_RUNNING', true );
+	WBWPM_Data::init();
+	WBWPM_Admin::init();
+	WBWPM_Settings::init();
+	WBWPM_Frontend::init();
+} else {
+	WBW_License_Client::lock_down( WBWPM_SLUG, array( 'shortcodes' => array( 'wbw_property_list' ) ) );
+}
 
 add_action(
 	'plugins_loaded',
@@ -99,6 +103,10 @@ add_action(
 			return;
 		}
 		delete_transient( 'wbwpm_welcome' );
+		if ( ! wbwpm_licensed() ) {
+			echo '<div class="notice notice-info is-dismissible"><p><strong>' . esc_html__( 'WBW Property Manager is installed.', 'wbw-property-manager' ) . '</strong> ' . esc_html__( 'Add your license key from webbuilderwordpress.com to switch it on.', 'wbw-property-manager' ) . ' <a href="' . esc_url( admin_url( 'options-general.php?page=wbw-licenses' ) ) . '">' . esc_html__( 'Add key →', 'wbw-property-manager' ) . '</a></p></div>';
+			return;
+		}
 		echo '<div class="notice notice-success is-dismissible"><p><strong>' . esc_html__( 'WBW Property Manager is active.', 'wbw-property-manager' ) . '</strong> ' . esc_html__( 'Add your first property under Properties → Add Property, and see the How to Use tab for a quick start.', 'wbw-property-manager' ) . ' <a href="' . esc_url( WBWPM_Settings::url( 'how-to' ) ) . '">' . esc_html__( 'How to Use →', 'wbw-property-manager' ) . '</a></p></div>';
 	}
 );

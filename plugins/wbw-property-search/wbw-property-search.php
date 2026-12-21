@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Property Search and Filter – Real Estate Search
  * Plugin URI:        https://webbuilderwordpress.com/wbw-property-search-plugin/
  * Description:       Property search form with Buy / Rent tabs, keyword and Property ID search, type, location, price, bedrooms and advanced filters, instant AJAX results, sorting, filter chips, shareable search links and a mobile filter drawer. Needs WBW Property Manager. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWPS_VERSION', '1.0.0' );
+define( 'WBWPS_VERSION', '1.1.0' );
 define( 'WBWPS_SLUG', 'wbw-property-search' );
 define( 'WBWPS_FILE', __FILE__ );
 define( 'WBWPS_DIR', plugin_dir_path( __FILE__ ) );
@@ -36,15 +36,25 @@ WBW_License_Client::register(
 );
 
 /**
- * True while the free key is active (or in its grace period).
- * Without it the basic search works with page reloads.
+ * True while this plugin's WBW license key is valid AND WBW Property Manager
+ * (which it needs) is licensed too. Otherwise the plugin is disabled.
  */
 function wbwps_licensed() {
-	return WBW_License_Client::is_active( WBWPS_SLUG );
+	return WBW_License_Client::is_active( WBWPS_SLUG ) && WBW_License_Client::is_active( 'wbw-property-manager' );
 }
 
-WBWPS_Search::init();
-WBWPS_Settings::init();
+if ( wbwps_licensed() ) {
+	WBWPS_Search::init();
+	WBWPS_Settings::init();
+} else {
+	WBW_License_Client::lock_down(
+		WBWPS_SLUG,
+		array(
+			'shortcodes' => array( 'wbw_property_search', 'wbw_property_search_results' ),
+			'reason'     => WBW_License_Client::is_active( WBWPS_SLUG ) ? 'WBW Property Search and Filter is disabled because WBW Property Manager does not have a valid license key.' : '',
+		)
+	);
+}
 
 add_action(
 	'plugins_loaded',

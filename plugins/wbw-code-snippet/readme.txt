@@ -4,7 +4,7 @@ Tags: code, syntax highlighter, code block, elementor, copy button
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 
 Beautiful syntax-highlighted code for WordPress – Gutenberg block, Elementor widget and shortcode with 9 themes and a one-click copy button.
@@ -32,5 +32,9 @@ Full tutorial: https://webbuilderwordpress.com/wbw-code-snippet-plugin/
 4. Add the "WBW Code Snippet" block or Elementor widget, or use [wbw_code lang="php"]…[/wbw_code].
 
 == Changelog ==
+
+= 1.1.0 =
+* License: the plugin works while its license key from webbuilderwordpress.com is valid (one month by default, set by the site owner). You get a reminder 5 days before the key expires. If it is not renewed with a new key, the plugin is disabled automatically until a new key is added. Your content is never deleted.
+
 = 1.0.0 =
 * First WBW release (based on Premium Code Snippet): free key activation, WBW settings page with live preview, theme gallery and How to Use tab, [wbw_code] shortcode, block transforms, legacy block / widget support.

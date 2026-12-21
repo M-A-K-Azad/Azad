@@ -6,8 +6,14 @@
  * - Checks the key against webbuilderwordpress.com twice a day.
  * - Shows dashboard notices, an admin-bar counter and a dashboard widget with a
  *   clickable "Renew free" link before (and after) the monthly key expires.
- * - After expiry + grace period only the product's extra features pause; the
- *   website itself always keeps working.
+ * - Every product works for the key's validity period (set by the site owner on
+ *   webbuilderwordpress.com, one month by default). Users are reminded five days
+ *   before the key expires. When it expires and is not renewed with a new key,
+ *   the product is disabled automatically (after the grace period the server
+ *   sends, 0 days by default). Content is never deleted: adding a new key
+ *   switches the product straight back on.
+ * - lock_down() registers placeholder shortcodes for a disabled product so
+ *   visitors never see raw [shortcode] text.
  *
  * Privacy: sends the license key, product slug and site URL to
  * webbuilderwordpress.com. Nothing else.
@@ -26,7 +32,8 @@ if ( ! class_exists( 'WBW_License_Client' ) ) :
 
 	class WBW_License_Client {
 
-		const VERSION    = '1.0.0';
+		const VERSION    = '1.1.0';
+		const WARN_DAYS  = 5;
 		const SERVER     = 'https://webbuilderwordpress.com';
 		const RENEW_PAGE = 'https://webbuilderwordpress.com/get-license-key/';
 		const CRON_HOOK  = 'wbw_license_client_check';
@@ -92,7 +99,7 @@ if ( ! class_exists( 'WBW_License_Client' ) ) :
 					'status'     => 'missing',
 					'expires_at' => '',
 					'days_left'  => 0,
-					'grace_days' => 7,
+					'grace_days' => 0,
 					'renew_url'  => '',
 					'tutorial'   => '',
 					'message'    => '',
@@ -129,7 +136,8 @@ if ( ! class_exists( 'WBW_License_Client' ) ) :
 		}
 
 		/**
-		 * True while the key is valid, or expired but still inside the grace period.
+		 * True while the key is valid (or inside the grace period the server allows).
+		 * False = the product is disabled.
 		 */
 		public static function is_active( $slug ) {
 			$d = self::data( $slug );
@@ -174,7 +182,7 @@ if ( ! class_exists( 'WBW_License_Client' ) ) :
 				$d['status']     = sanitize_key( $body['status'] );
 				$d['expires_at'] = isset( $body['expires_at'] ) ? sanitize_text_field( (string) $body['expires_at'] ) : '';
 				$d['days_left']  = isset( $body['days_left'] ) ? (int) $body['days_left'] : 0;
-				$d['grace_days'] = isset( $body['grace_days'] ) ? (int) $body['grace_days'] : 7;
+				$d['grace_days'] = isset( $body['grace_days'] ) ? max( 0, (int) $body['grace_days'] ) : 0;
 				$d['renew_url']  = isset( $body['renew_url'] ) ? esc_url_raw( $body['renew_url'] ) : '';
 				$d['tutorial']   = isset( $body['tutorial'] ) ? esc_url_raw( $body['tutorial'] ) : '';
 				$d['message']    = isset( $body['message'] ) ? sanitize_text_field( $body['message'] ) : '';
@@ -223,7 +231,7 @@ if ( ! class_exists( 'WBW_License_Client' ) ) :
 			if ( $left < 0 ) {
 				return self::is_active( $slug ) ? 'grace' : 'paused';
 			}
-			if ( $left < 5 * DAY_IN_SECONDS ) {
+			if ( $left < self::WARN_DAYS * DAY_IN_SECONDS ) {
 				return 'expiring';
 			}
 			return 'active';
@@ -236,15 +244,16 @@ if ( ! class_exists( 'WBW_License_Client' ) ) :
 			$pause = $d['expires_at'] ? date_i18n( get_option( 'date_format' ), strtotime( $d['expires_at'] ) + DAY_IN_SECONDS * (int) $d['grace_days'] ) : '';
 			switch ( self::state( $slug ) ) {
 				case 'missing':
-					return sprintf( '%s needs a free license key to enable all its features. It takes 30 seconds.', $name );
+					return sprintf( '%s is disabled until you add a license key from webbuilderwordpress.com. It takes 30 seconds.', $name );
 				case 'invalid':
-					return sprintf( '%s: %s', $name, $d['message'] ? $d['message'] : 'license key not valid for this site.' );
+					return sprintf( '%s is disabled: %s', $name, $d['message'] ? $d['message'] : 'the license key is not valid for this site.' );
 				case 'expiring':
-					return sprintf( 'Your free %s key expires on %s. Renew it free for another month.', $name, $date );
+					$days = max( 0, (int) ceil( self::seconds_left( $slug ) / DAY_IN_SECONDS ) );
+					return sprintf( 'Your %1$s key expires on %2$s (%3$s left). Get a new key before then, or %1$s will be disabled automatically.', $name, $date, sprintf( _n( '%d day', '%d days', $days ), $days ) );
 				case 'grace':
-					return sprintf( 'Your free %s key expired on %s. Features will pause on %s — renew free now.', $name, $date, $pause );
+					return sprintf( 'Your %s key expired on %s. It will be disabled on %s unless you get a new key.', $name, $date, $pause );
 				case 'paused':
-					return sprintf( '%s features are paused because the free monthly key expired. Your site still works — renew free to switch them back on.', $name );
+					return sprintf( '%s is disabled because its license key expired%s. Get a new key from webbuilderwordpress.com to switch it back on. Your content is safe.', $name, $date ? ' on ' . $date : '' );
 				case 'unknown':
 					return sprintf( '%s: we could not verify your key yet.', $name );
 			}
@@ -264,8 +273,8 @@ if ( ! class_exists( 'WBW_License_Client' ) ) :
 				if ( isset( $dismissed[ $slug ] ) && $dismissed[ $slug ] > time() && in_array( $state, array( 'missing', 'expiring' ), true ) ) {
 					continue;
 				}
-				$class   = in_array( $state, array( 'paused', 'invalid', 'grace' ), true ) ? 'notice-error' : ( 'expiring' === $state ? 'notice-warning' : 'notice-info' );
-				$button  = 'missing' === $state || 'invalid' === $state ? 'Get free key' : 'Renew free now';
+				$class   = in_array( $state, array( 'paused', 'invalid', 'grace', 'missing' ), true ) ? 'notice-error' : ( 'expiring' === $state ? 'notice-warning' : 'notice-info' );
+				$button  = 'missing' === $state || 'invalid' === $state ? 'Get a key' : 'Get a new key';
 				$dismiss = wp_nonce_url( admin_url( 'admin-post.php?action=wbw_license_dismiss&slug=' . rawurlencode( $slug ) ), 'wbw_license_dismiss' );
 				printf(
 					'<div class="notice %1$s"><p><strong>%2$s</strong></p><p><a class="button button-primary" href="%3$s" target="_blank" rel="noopener">%4$s →</a> <a class="button" href="%5$s">Enter key</a> <a href="%6$s" style="margin-left:8px">Remind me tomorrow</a></p></div>',
@@ -309,7 +318,7 @@ if ( ! class_exists( 'WBW_License_Client' ) ) :
 			$bar->add_node(
 				array(
 					'id'    => 'wbw-license',
-					'title' => '<span style="color:#ffb900">● WBW key: renew free</span>',
+					'title' => '<span style="color:#ffb900">● WBW key: renew</span>',
 					'href'  => self::renew_url( $worst ),
 					'meta'  => array( 'target' => '_blank' ),
 				)
@@ -327,7 +336,7 @@ if ( ! class_exists( 'WBW_License_Client' ) ) :
 			foreach ( array_keys( self::$products ) as $slug ) {
 				$d = self::data( $slug );
 				echo '<li><strong>' . esc_html( self::label( $slug ) ) . '</strong><br>';
-				echo '<a href="' . esc_url( self::renew_url( $slug ) ) . '" target="_blank" rel="noopener">' . ( $d['key'] ? 'Renew free' : 'Get free key' ) . '</a>';
+				echo '<a href="' . esc_url( self::renew_url( $slug ) ) . '" target="_blank" rel="noopener">' . ( $d['key'] ? 'Get a new key' : 'Get a key' ) . '</a>';
 				$tutorial = $d['tutorial'] ? $d['tutorial'] : self::server() . '/';
 				echo ' · <a href="' . esc_url( $tutorial ) . '" target="_blank" rel="noopener">Tutorial &amp; tips</a></li>';
 			}
@@ -339,7 +348,7 @@ if ( ! class_exists( 'WBW_License_Client' ) ) :
 				return;
 			}
 			echo '<div class="wrap"><h1>WBW Licenses</h1>';
-			echo '<p>All WebBuilderWordPress themes and plugins are free. Each needs a free key that you renew once a month on <a href="' . esc_url( self::renew_page() ) . '" target="_blank" rel="noopener">webbuilderwordpress.com</a>. Your website keeps working even if a key expires — only the extra features pause.</p>';
+			echo '<p>Every WebBuilderWordPress theme and plugin works with a license key from <a href="' . esc_url( self::renew_page() ) . '" target="_blank" rel="noopener">webbuilderwordpress.com</a>. A key is valid for a set period (usually one month). You are reminded ' . (int) self::WARN_DAYS . ' days before it expires; if you do not get a new key in time, the product is disabled automatically until you add one. Your content is never deleted.</p>';
 			if ( isset( $_GET['wbw_saved'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 				echo '<div class="notice notice-success"><p>Saved and checked.</p></div>';
 			}
@@ -352,7 +361,10 @@ if ( ! class_exists( 'WBW_License_Client' ) ) :
 				echo '<input type="hidden" name="action" value="wbw_license_save"><input type="hidden" name="slug" value="' . esc_attr( $slug ) . '">';
 				echo '<input type="text" class="regular-text code" name="key" value="' . esc_attr( $d['key'] ) . '" placeholder="WBW-XXXX-XXXX-XXXX-XXXX-XXXX"> ';
 				submit_button( 'Save & check', 'primary', 'submit', false );
-				echo ' <a class="button" href="' . esc_url( self::renew_url( $slug ) ) . '" target="_blank" rel="noopener">' . ( $d['key'] ? 'Renew free' : 'Get free key' ) . '</a>';
+				echo ' <a class="button" href="' . esc_url( self::renew_url( $slug ) ) . '" target="_blank" rel="noopener">' . ( $d['key'] ? 'Get a new key' : 'Get a key' ) . '</a>';
+				if ( $d['expires_at'] && $d['key'] ) {
+					echo '<p class="description">Valid until: <strong>' . esc_html( date_i18n( get_option( 'date_format' ), strtotime( $d['expires_at'] ) ) ) . '</strong></p>';
+				}
 				echo '</form>';
 				if ( $d['checked_at'] ) {
 					echo '<p class="description">Last checked: ' . esc_html( human_time_diff( (int) $d['checked_at'] ) ) . ' ago.</p>';
@@ -362,6 +374,46 @@ if ( ! class_exists( 'WBW_License_Client' ) ) :
 			echo '</div>';
 		}
 
+		/**
+		 * Disabled-product placeholders. Call instead of loading the product's
+		 * features when is_active() is false.
+		 *
+		 * @param string $slug Product slug.
+		 * @param array  $args shortcodes => string[] tags to neutralise; reason => optional admin notice.
+		 */
+		public static function lock_down( $slug, $args = array() ) {
+			$args = wp_parse_args(
+				$args,
+				array(
+					'shortcodes' => array(),
+					'reason'     => '',
+				)
+			);
+			foreach ( (array) $args['shortcodes'] as $tag ) {
+				add_shortcode(
+					$tag,
+					static function () use ( $slug, $args ) {
+						if ( ! current_user_can( 'manage_options' ) ) {
+							return '';
+						}
+						$name = isset( self::$products[ $slug ] ) ? self::$products[ $slug ]['name'] : $slug;
+						$text = $args['reason'] ? $args['reason'] : sprintf( '%s is disabled until a valid license key is added.', $name );
+						return '<div style="border:1px dashed #d63638;padding:12px 16px;border-radius:8px;font:14px/1.5 sans-serif;color:#50575e;background:#fff">' . esc_html( $text ) . ' <a href="' . esc_url( admin_url( 'options-general.php?page=wbw-licenses' ) ) . '">Add a key</a> <small>(only administrators see this message)</small></div>';
+					}
+				);
+			}
+			if ( $args['reason'] ) {
+				add_action(
+					'admin_notices',
+					static function () use ( $args ) {
+						if ( current_user_can( 'manage_options' ) ) {
+							echo '<div class="notice notice-error"><p><strong>' . esc_html( $args['reason'] ) . '</strong></p></div>';
+						}
+					}
+				);
+			}
+		}
+		
 		public static function handle_save() {
 			if ( ! current_user_can( 'manage_options' ) || ! check_admin_referer( 'wbw_license_save' ) ) {
 				wp_die( 'Not allowed' );
