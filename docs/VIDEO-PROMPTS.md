@@ -537,3 +537,151 @@ eleven_multilingual_v2; about 1:45 at a relaxed pace, one paragraph per chapter)
 > And it looks great on phones.
 >
 > All four plugins are free. Download them, with step-by-step tutorials, at webbuilderwordpress.com slash free plugins.
+
+---
+
+## 18. Short / Reel / TikTok – WBW Real Estate batch 2 (24 s, 9:16)
+
+File: `docs/videos/wbw-real-estate-2-short.mp4` · Cover: `docs/videos/wbw-real-estate-2-short-cover.jpg`
+Live copy: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-2-short.mp4
+
+```
+Vertical 9:16 short, 24 seconds. Same look as section 16: teal gradient, Poppins captions with an amber
+highlight word, real screenshots in a phone frame, gentle zoom, soft synth music.
+
+1 (0–4 s)   Hook: "Your property site needs these 4"
+2 (4–8 s)   Map with price markers. Caption: "Every home on a map"
+3 (8–12 s)  Heart buttons and Saved page. Caption: "Save favourite homes"
+4 (12–16 s) Compare table. Caption: "Compare side by side"
+5 (16–20 s) EMI calculator. Caption: "Monthly EMI in seconds"
+6 (20–24 s) End card: "100% FREE", "Map · Favorites · Compare · Mortgage Calculator",
+            "webbuilderwordpress.com", "Link in bio"
+```
+
+**YouTube Shorts title:** 4 more FREE real estate plugins for WordPress 🏡 Map, Favorites, Compare, EMI #shorts
+**Description:** Property map with prices, save favourites, compare homes side by side and a mortgage / EMI calculator. Free download + tutorials: https://webbuilderwordpress.com/free-plugins/ #shorts #WordPress #RealEstate
+
+### Posted 21 Dec 2026
+- Facebook Reel (Page "Web Builder WordPress"), Instagram Reel, LinkedIn company page video, Threads text post.
+- YouTube tutorial: scheduled upload on 22 Dec 2026 (one upload a day; batch 1 uploads on 21 Dec).
+- TikTok: post the short in the TikTok app (the API refuses our domain).
+
+### Instagram Reels / TikTok
+```
+4 more FREE WordPress plugins for your real estate website 🏡
+🗺️ Property Map – every home on a map, with prices
+❤️ Property Favorites – visitors save the homes they like
+⚖️ Property Comparison – compare up to 4 homes side by side
+🧮 Mortgage and EMI Calculator – monthly payment in seconds
+Download free + tutorials: link in bio 👉 webbuilderwordpress.com/free-plugins
+#WordPress #RealEstate #RealEstateWebsite #WordPressPlugin #MortgageCalculator #WebDesign
+```
+
+### LinkedIn / Facebook
+```
+4 new free plugins join the WBW Real Estate collection for WordPress:
+• WBW Property Map: an interactive map with the price on every marker, clusters, "Near me" and a nearby map on each property page
+• WBW Property Favorites: heart buttons, a Saved Properties page, and guest lists that move to the account on login
+• WBW Property Comparison: compare up to 4 properties side by side, with "show only differences" and print
+• WBW Mortgage and EMI Calculator: sliders for price, down payment, rate and term, a payment chart and a full schedule
+Each plugin is free with a monthly key and has a step-by-step tutorial for beginners.
+Download: https://webbuilderwordpress.com/free-plugins/
+#WordPress #RealEstate #PropTech #WebDevelopment
+```
+
+### Threads
+```
+4 more free real estate plugins for WordPress 🏡 Property Map with prices, Favorites, side-by-side Comparison and a Mortgage / EMI Calculator. Tutorials for beginners included 👉 https://webbuilderwordpress.com/free-plugins/
+```
+
+### Bangla (Facebook / Reels)
+```
+আপনার রিয়েল এস্টেট ওয়েবসাইটের জন্য আরও ৪টি ফ্রি WordPress প্লাগইন 🏡
+ম্যাপে দাম সহ প্রপার্টি, পছন্দের বাড়ি সেভ, পাশাপাশি তুলনা আর মাসিক EMI ক্যালকুলেটর।
+ডাউনলোড ও টিউটোরিয়াল 👉 https://webbuilderwordpress.com/free-plugins/
+```
+
+---
+
+## 19. WBW Real Estate batch 2 – YouTube tutorial (1:48)
+
+File: `docs/videos/wbw-real-estate-2-tutorial.mp4` · Thumbnail: `docs/videos/wbw-real-estate-2-tutorial-thumbnail.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-2-tutorial.mp4 and
+https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-2-tutorial-thumbnail.jpg
+
+**Title:** Property Map, Favorites, Compare and EMI Calculator – 4 FREE Real Estate Plugins for WordPress
+
+**Description:**
+
+```
+Add four must-have features to your WordPress real estate website, free: a property map with prices, favourites, side-by-side comparison and a mortgage / EMI calculator.
+
+⬇ Download free: https://webbuilderwordpress.com/free-plugins/
+🔑 Get your free monthly keys: https://webbuilderwordpress.com/get-license-key/
+
+Step-by-step tutorials:
+• WBW Property Map – https://webbuilderwordpress.com/wbw-property-map-plugin/
+• WBW Property Favorites – https://webbuilderwordpress.com/wbw-property-favorites-plugin/
+• WBW Property Comparison – https://webbuilderwordpress.com/wbw-property-comparison-plugin/
+• WBW Mortgage and EMI Calculator – https://webbuilderwordpress.com/wbw-mortgage-calculator-plugin/
+
+Chapters
+0:00 4 more free real estate plugins
+0:06 Get your free keys
+0:13 Property map with prices
+0:20 Marker popups
+0:27 Map styles and settings
+0:34 "Near me" on phones
+0:40 Nearby map on property pages
+0:47 Save favourites with hearts
+0:54 The Saved Properties page
+1:01 Compare properties side by side
+1:08 Show only differences
+1:14 Compare on phones
+1:20 Mortgage and EMI calculator
+1:27 Payment schedule
+1:34 Calculator on property pages
+1:41 Download free
+
+Map, Favorites and Comparison work with the free WBW Property Manager; the calculator works on any WordPress site. Each plugin activates with a free monthly key, and you get a reminder 5 days before it needs renewing.
+
+#WordPress #RealEstate #WordPressPlugin #MortgageCalculator #RealEstateWebsite
+```
+
+**Tags:** wordpress property map, real estate map plugin, property favorites, compare properties, mortgage calculator wordpress, emi calculator, free wordpress plugin, real estate website, WBW, webbuilderwordpress
+
+**Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
+
+**Voiceover script** (optional, same voice as section 17; about 1:45):
+
+> Four more free plugins for your WordPress real estate website: a map, favourites, comparison and a mortgage calculator.
+>
+> First, get a free key for each plugin on webbuilderwordpress.com, then paste it under Settings, WBW Licenses.
+>
+> WBW Property Map shows every property on an interactive map, with the price on each marker.
+>
+> Click a marker to see the photo, price and details, with a link to the property.
+>
+> Under Properties, Map, choose the map style, starting point, height and layout. No Google API key needed.
+>
+> On phones, visitors switch between map and list, and Near me shows homes close to them.
+>
+> With Property Details Pro, every property page gets a map of nearby homes too.
+>
+> WBW Property Favorites adds a heart to every property. Tap it to save the home.
+>
+> Saved homes appear on the Saved Properties page, on any device once the visitor logs in.
+>
+> WBW Property Comparison lets buyers compare up to four homes side by side.
+>
+> Tick Show only differences to see what really sets them apart, or print the table.
+>
+> On phones, the table scrolls sideways, with the property names fixed on top.
+>
+> The WBW Mortgage and EMI Calculator shows the monthly payment as visitors move the sliders.
+>
+> They can open the full year-by-year schedule, with interest and principal.
+>
+> On property pages, the calculator fills in that home's price automatically.
+>
+> All four plugins are free. Download them, with tutorials, at webbuilderwordpress.com slash free plugins.
