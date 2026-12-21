@@ -619,5 +619,9 @@ function wbw_re_suite() {
 		'WBW Property Search and Filter' => defined( 'WBWPS_VERSION' ),
 		'WBW Property Listings'         => defined( 'WBWPL_VERSION' ),
 		'WBW Property Details Pro'      => defined( 'WBWPD_VERSION' ),
+		'WBW Property Map'              => defined( 'WBWMAP_VERSION' ),
+		'WBW Property Favorites'        => defined( 'WBWFAV_VERSION' ),
+		'WBW Property Comparison'       => defined( 'WBWCMP_VERSION' ),
+		'WBW Mortgage Calculator'       => defined( 'WBWMC_VERSION' ),
 	);
 }

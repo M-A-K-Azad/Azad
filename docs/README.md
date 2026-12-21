@@ -11,12 +11,20 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Smart Cart | 1.2.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | /wbw-smart-cart-plugin/ |
 | WBW Orbit Search | 2.2.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | /wbw-orbit-search-plugin/ |
 | WBW Code Snippet | 1.1.0 | `plugins/wbw-code-snippet/` | `dist/wbw-code-snippet.zip` | /wbw-code-snippet-plugin/ |
-| WBW Property Manager | 1.1.0 | `plugins/wbw-property-manager/` | `dist/wbw-property-manager.zip` | /wbw-property-manager-plugin/ |
+| WBW Property Manager | 1.1.1 | `plugins/wbw-property-manager/` | `dist/wbw-property-manager.zip` | /wbw-property-manager-plugin/ |
 | WBW Property Search and Filter | 1.1.0 | `plugins/wbw-property-search/` | `dist/wbw-property-search.zip` | /wbw-property-search-plugin/ |
 | WBW Property Listings | 1.1.0 | `plugins/wbw-property-listings/` | `dist/wbw-property-listings.zip` | /wbw-property-listings-plugin/ |
 | WBW Property Details Pro | 1.1.0 | `plugins/wbw-property-details/` | `dist/wbw-property-details.zip` | /wbw-property-details-plugin/ |
+| WBW Property Map | 1.0.0 | `plugins/wbw-property-map/` | `dist/wbw-property-map.zip` | /wbw-property-map-plugin/ |
+| WBW Property Favorites | 1.0.0 | `plugins/wbw-property-favorites/` | `dist/wbw-property-favorites.zip` | /wbw-property-favorites-plugin/ |
+| WBW Property Comparison | 1.0.0 | `plugins/wbw-property-comparison/` | `dist/wbw-property-comparison.zip` | /wbw-property-comparison-plugin/ |
+| WBW Mortgage and EMI Calculator | 1.0.0 | `plugins/wbw-mortgage-calculator/` | `dist/wbw-mortgage-calculator.zip` | /wbw-mortgage-calculator-plugin/ |
 
-Search, Listings and Details also need an active Property Manager key.
+Search, Listings, Details, Map, Favorites and Comparison also need an active Property Manager key. The Mortgage and EMI
+Calculator works on its own and joins in when Property Manager is active.
+
+Real-estate plan: 8 of the 30 plugins are done (01–05, 09, 10, 23). Property Map ships Leaflet 1.9.4 and
+Leaflet.markercluster 1.5.3 in `vendor/` (BSD-2 / MIT, licence files included) and uses OpenStreetMap tiles by default.
 
 ## License rules (every product, now and in future)
 
@@ -48,7 +56,8 @@ All products ship the same client, `inc/class-wbw-license-client.php` (v1.1.0). 
 2. Copy the ZIP into `site-tools/wbw-product-files/files/`, then rebuild and upload WBW Product Files.
 3. Publish its tutorial page with an excerpt (the card summary). Give it a featured image, or a card image is made for you.
 4. Add it under **WBW Keys → Products** with type, name and tutorial URL. It then appears in the key generator and on
-   the Free Plugins / Free Templates grids.
+   the Free Plugins / Free Templates grids. Also add it to `WBWLM_Store::seed_products()` and bump `DB_VERSION`: on
+   upgrade, missing seeded products are added without changing the ones edited in the admin.
 
 ## Videos and social
 

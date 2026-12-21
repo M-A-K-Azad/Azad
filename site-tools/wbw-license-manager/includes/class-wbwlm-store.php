@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '1';
+	const DB_VERSION = '2';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -49,8 +49,15 @@ class WBWLM_Store {
 		);
 		update_option( 'wbwlm_db_version', self::DB_VERSION, false );
 
-		if ( false === get_option( self::PRODUCTS, false ) ) {
+		$current = get_option( self::PRODUCTS, false );
+		if ( false === $current ) {
 			add_option( self::PRODUCTS, self::seed_products(), '', false );
+		} elseif ( is_array( $current ) ) {
+			// Add newly released products without touching ones the owner edited.
+			$missing = array_diff_key( self::seed_products(), $current );
+			if ( $missing ) {
+				update_option( self::PRODUCTS, $current + $missing, false );
+			}
 		}
 		if ( false === get_option( self::SETTINGS, false ) ) {
 			add_option( self::SETTINGS, self::default_settings(), '', false );
@@ -105,6 +112,10 @@ class WBWLM_Store {
 			'wbw-property-search'   => array( 'WBW Property Search and Filter Plugin', 'plugin', '/wbw-property-search-plugin/' ),
 			'wbw-property-listings' => array( 'WBW Property Listings Plugin', 'plugin', '/wbw-property-listings-plugin/' ),
 			'wbw-property-details'  => array( 'WBW Property Details Pro Plugin', 'plugin', '/wbw-property-details-plugin/' ),
+			'wbw-property-map'        => array( 'WBW Property Map Plugin', 'plugin', '/wbw-property-map-plugin/' ),
+			'wbw-property-favorites'  => array( 'WBW Property Favorites Plugin', 'plugin', '/wbw-property-favorites-plugin/' ),
+			'wbw-property-comparison' => array( 'WBW Property Comparison Plugin', 'plugin', '/wbw-property-comparison-plugin/' ),
+			'wbw-mortgage-calculator' => array( 'WBW Mortgage and EMI Calculator Plugin', 'plugin', '/wbw-mortgage-calculator-plugin/' ),
 		);
 		$out  = array();
 		foreach ( $list as $slug => $p ) {
