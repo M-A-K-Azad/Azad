@@ -32,7 +32,7 @@
 .wbw-pd-m3{grid-template-columns:2fr 1fr}
 .wbw-pd-m4 a:nth-child(2){grid-column:2/4}
 .wbw-pd-more{position:absolute;inset:0;display:grid;place-items:center;background:rgba(16,42,67,.55);color:#fff;font-weight:700;font-size:18px}
-.wbw-pd-allphotos{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:0;border-radius:10px;background:#fff;color:#102a43;font:600 14px/1 inherit;cursor:pointer;box-shadow:0 6px 20px -6px rgba(0,0,0,.35)}
+.wbw-pd-allphotos{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:0;border-radius:10px;background:#fff;color:#102a43;font-family:inherit;font-weight:600;font-size:14px;line-height:1;cursor:pointer;box-shadow:0 6px 20px -6px rgba(0,0,0,.35)}
 .wbw-pd-cover{margin:0 0 28px;border-radius:var(--wbw-pd-radius);overflow:hidden}
 .wbw-pd-cover img{width:100%;max-height:560px;object-fit:cover;display:block}
 /* gallery: slider */
@@ -75,7 +75,7 @@
 .wbw-pd-facts span{font-size:13px;color:#627d98}
 .wbw-pd-desc.is-collapsible.is-clamped{max-height:260px;overflow:hidden;position:relative}
 .wbw-pd-desc.is-collapsible.is-clamped::after{content:"";position:absolute;left:0;right:0;bottom:0;height:80px;background:linear-gradient(rgba(255,255,255,0),#fff)}
-.wbw-pd-readmore{margin-top:8px;padding:0;border:0;background:none;color:var(--wbw-pd-accent);font:700 15px/1.4 inherit;cursor:pointer}
+.wbw-pd-readmore{margin-top:8px;padding:0;border:0;background:none;color:var(--wbw-pd-accent);font-family:inherit;font-weight:700;font-size:15px;line-height:1.4;cursor:pointer}
 .wbw-pd-specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin:0}
 .wbw-pd-specs div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--wbw-pd-line)}
 .wbw-pd-specs dt{color:#627d98;margin:0}
@@ -106,7 +106,7 @@
 .wbw-pd-avatar{width:60px!important;height:60px!important;border-radius:50%;object-fit:cover;flex:none}
 .wbw-pd-avatar.is-letter{display:grid;place-items:center;background:var(--wbw-pd-accent);color:#fff;font-size:24px;font-weight:700}
 .wbw-pd-btns{display:grid;gap:8px}
-.wbw-pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border:1px solid var(--wbw-pd-line);border-radius:11px;background:#fff;color:#102a43!important;font:600 15px/1 inherit;text-decoration:none!important;cursor:pointer;transition:filter .2s,transform .2s}
+.wbw-pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border:1px solid var(--wbw-pd-line);border-radius:11px;background:#fff;color:#102a43!important;font-family:inherit;font-weight:600;font-size:15px;line-height:1;text-decoration:none!important;cursor:pointer;transition:filter .2s,transform .2s}
 .wbw-pd-btn:hover{transform:translateY(-1px)}
 .wbw-pd-btn.is-call{background:var(--wbw-pd-accent);border-color:transparent;color:#fff!important}
 .wbw-pd-btn.is-wa{background:#25d366;border-color:transparent;color:#fff!important}
@@ -122,7 +122,7 @@
 .wbw-pd-form.is-sending button{opacity:.6;pointer-events:none}
 .wbw-pd .screen-reader-text{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .wbw-pd-tools{display:flex;gap:8px;margin-top:14px}
-.wbw-pd-tool{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px;border:1px solid var(--wbw-pd-line);border-radius:10px;background:#fff;color:#334e68!important;font:600 14px/1 inherit;text-decoration:none!important;cursor:pointer}
+.wbw-pd-tool{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px;border:1px solid var(--wbw-pd-line);border-radius:10px;background:#fff;color:#334e68!important;font-family:inherit;font-weight:600;font-size:14px;line-height:1;text-decoration:none!important;cursor:pointer}
 .wbw-pd-tool .wbw-pd-i{width:18px;height:18px}
 .wbw-pd-meta{margin:12px 0 0;font-size:13px;color:#829ab1;text-align:center}
 .wbw-pd-bottom{display:grid;grid-template-columns:minmax(0,520px);gap:0}

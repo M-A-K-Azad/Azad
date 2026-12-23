@@ -4,7 +4,7 @@ Tags: real estate, property listings, property grid, property carousel, realtor
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 
 Beautiful, customizable property cards and listing layouts for the free WBW Real Estate suite.
@@ -35,6 +35,9 @@ Full tutorial: https://webbuilderwordpress.com/wbw-property-listings-plugin/
 5. Add the "WBW Property List" block or [wbw_property_list layout="grid" columns="3"] to a page.
 
 == Changelog ==
+
+= 1.1.1 =
+* Fix: buttons now use the size and weight they were designed with (an invalid CSS rule was ignored by browsers).
 
 = 1.1.0 =
 * License: the plugin works while its license key from webbuilderwordpress.com is valid (one month by default, set by the site owner). You get a reminder 5 days before the key expires. If it is not renewed with a new key, the plugin is disabled automatically until a new key is added. Your content is never deleted.

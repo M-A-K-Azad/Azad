@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Property Search and Filter – Real Estate Search
  * Plugin URI:        https://webbuilderwordpress.com/wbw-property-search-plugin/
  * Description:       Property search form with Buy / Rent tabs, keyword and Property ID search, type, location, price, bedrooms and advanced filters, instant AJAX results, sorting, filter chips, shareable search links and a mobile filter drawer. Needs WBW Property Manager. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWPS_VERSION', '1.1.0' );
+define( 'WBWPS_VERSION', '1.1.1' );
 define( 'WBWPS_SLUG', 'wbw-property-search' );
 define( 'WBWPS_FILE', __FILE__ );
 define( 'WBWPS_DIR', plugin_dir_path( __FILE__ ) );

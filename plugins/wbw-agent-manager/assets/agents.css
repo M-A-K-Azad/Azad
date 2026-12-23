@@ -18,7 +18,7 @@
 .wbwag-card-sub{margin:0;color:var(--wbwag-mute);font-size:14px;display:flex;align-items:center;gap:4px}
 .wbwag-card-count{margin:0;font-size:13px;font-weight:600;color:var(--wbwag-accent)}
 .wbwag-card-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
-.wbwag-btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 14px;border-radius:10px;border:1px solid transparent;font:600 14px/1.2 inherit;text-decoration:none!important;cursor:pointer;transition:filter .15s,background .15s}
+.wbwag-btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 14px;border-radius:10px;border:1px solid transparent;font-family:inherit;font-weight:600;font-size:14px;line-height:1.2;text-decoration:none!important;cursor:pointer;transition:filter .15s,background .15s}
 .wbwag-btn:hover{filter:brightness(.95)}
 .wbwag-btn:focus-visible{outline:3px solid color-mix(in srgb,var(--wbwag-accent) 40%,transparent);outline-offset:2px}
 .wbwag-btn.is-call,.wbwag-btn.is-primary{background:var(--wbwag-accent);color:#fff}

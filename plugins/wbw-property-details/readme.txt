@@ -42,6 +42,7 @@ Full tutorial: https://webbuilderwordpress.com/wbw-property-details-plugin/
 = 1.1.1 =
 * The agent's name links to their profile when WBW Agent and Agency Manager is active.
 * New filter wbw_pd_agent_buttons, used by WBW Property Appointment Booking for the "Book a viewing" button.
+* Fix: buttons now use the size and weight they were designed with (an invalid CSS rule was ignored by browsers).
 
 = 1.1.0 =
 * License: the plugin works while its license key from webbuilderwordpress.com is valid (one month by default, set by the site owner). You get a reminder 5 days before the key expires. If it is not renewed with a new key, the plugin is disabled automatically until a new key is added. Your content is never deleted.

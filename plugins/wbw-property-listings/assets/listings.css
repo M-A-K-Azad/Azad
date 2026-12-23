@@ -27,7 +27,7 @@
 .wbw-pl-photos .wbw-pl-i{width:14px;height:14px}
 .wbw-pl-closed{position:absolute;inset:0;display:grid;place-items:center;background:rgba(15,23,42,.5);color:#fff;font-weight:800;font-size:22px;letter-spacing:2px;text-transform:uppercase}
 .wbw-pl-card.is-closed .wbw-pl-img img{filter:grayscale(.6)}
-.wbw-pl-qv{position:absolute;right:12px;bottom:12px;display:inline-flex;gap:6px;align-items:center;padding:7px 12px;border:0;border-radius:99px;background:#fff;color:#1f2933;font:600 13px/1 inherit;cursor:pointer;opacity:0;transform:translateY(6px);transition:.2s;box-shadow:0 6px 18px -8px rgba(0,0,0,.4)}
+.wbw-pl-qv{position:absolute;right:12px;bottom:12px;display:inline-flex;gap:6px;align-items:center;padding:7px 12px;border:0;border-radius:99px;background:#fff;color:#1f2933;font-family:inherit;font-weight:600;font-size:13px;line-height:1;cursor:pointer;opacity:0;transform:translateY(6px);transition:.2s;box-shadow:0 6px 18px -8px rgba(0,0,0,.4)}
 .wbw-pl-card:hover .wbw-pl-qv,.wbw-pl-qv:focus-visible{opacity:1;transform:none}
 .wbw-pl-body{display:flex;flex-direction:column;gap:6px;padding:16px 18px 16px;flex:1}
 .wbw-pl-price{color:var(--wbw-pl-price);font-weight:800;font-size:1.2em;line-height:1.2}
@@ -64,7 +64,7 @@
 .wbw-pl-pages .page-numbers{min-width:38px;padding:8px 12px;border-radius:10px;border:1px solid rgba(15,42,61,.14);text-align:center;text-decoration:none;color:inherit}
 .wbw-pl-pages .current{background:var(--wbw-pl-accent);border-color:transparent;color:#fff}
 .wbw-pl-more-wrap{text-align:center;margin-top:24px}
-.wbw-pl-more{padding:12px 26px;border-radius:12px;border:2px solid var(--wbw-pl-accent);background:transparent;color:var(--wbw-pl-accent);font:700 15px/1 inherit;cursor:pointer;transition:.2s}
+.wbw-pl-more{padding:12px 26px;border-radius:12px;border:2px solid var(--wbw-pl-accent);background:transparent;color:var(--wbw-pl-accent);font-family:inherit;font-weight:700;font-size:15px;line-height:1;cursor:pointer;transition:.2s}
 .wbw-pl-more:hover{background:var(--wbw-pl-accent);color:#fff}
 .wbw-pl-empty{grid-column:1/-1;text-align:center;padding:40px 20px;border:2px dashed rgba(15,42,61,.14);border-radius:var(--wbw-pl-radius);color:#5f6b76}
 .wbw-pl-empty span{font-size:40px}

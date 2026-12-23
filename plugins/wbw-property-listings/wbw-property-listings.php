@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Property Listings – Real Estate Grid, List & Carousel
  * Plugin URI:        https://webbuilderwordpress.com/wbw-property-listings-plugin/
  * Description:       Show your properties in beautiful cards: grid, list, masonry, carousel, featured and compact layouts, Featured / Verified / New badges, WhatsApp and call buttons, quick view popup, AJAX load more and sorting, and your own colours. Needs WBW Property Manager. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWPL_VERSION', '1.1.0' );
+define( 'WBWPL_VERSION', '1.1.1' );
 define( 'WBWPL_SLUG', 'wbw-property-listings' );
 define( 'WBWPL_FILE', __FILE__ );
 define( 'WBWPL_DIR', plugin_dir_path( __FILE__ ) );
