@@ -686,3 +686,117 @@ Map, Favorites and Comparison work with the free WBW Property Manager; the calcu
 > On property pages, the calculator fills in that home's price automatically.
 >
 > All four plugins are free. Download them, with tutorials, at webbuilderwordpress.com slash free plugins.
+
+---
+
+## 20. Short / Reel / TikTok – WBW Real Estate batch 3 (24 s, 9:16)
+
+File: `docs/videos/wbw-real-estate-3-short.mp4` · Cover: `docs/videos/wbw-real-estate-3-short-cover.jpg`
+Live copy: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-3-short.mp4
+
+```
+Vertical 9:16 short, 24 seconds. Same look as sections 16 and 18: teal gradient, Poppins captions with an amber
+highlight word, real screenshots in a phone frame, gentle zoom, soft synth music.
+
+1 (0–4 s)   Hook: "Your agency site needs these 4"
+2 (4–8 s)   Agent directory on a phone. Caption: "Every agent, one tap away"
+3 (8–11 s)  Inquiries list. Caption: "Never lose a lead", tag "New → Contacted → Won"
+4 (11–15 s) Viewing picker on a phone. Caption: "Book a viewing in 3 taps"
+5 (15–19 s) Submission form on a phone. Caption: "Owners list their homes"
+6 (19–24 s) End card: "100% FREE", "Agents · Inquiries · Viewings · Listings",
+            "webbuilderwordpress.com", "Link in bio"
+```
+
+**YouTube Shorts title:** 4 FREE WordPress plugins for real estate agencies 🏡 Agents, Leads, Viewings, Listings #shorts
+**Description:** Agent profiles and directory, every enquiry in one list, viewing booking and front-end property submission for owners. Free download + tutorials: https://webbuilderwordpress.com/free-plugins/ #shorts #WordPress #RealEstate
+
+### Posted 23 Dec 2026
+- Facebook Reel (Page "Web Builder WordPress"), Instagram Reel, LinkedIn company page video, Threads text post.
+- YouTube tutorial: scheduled upload on 25 Dec 2026 (one upload a day; batch 2 uploads on 24 Dec).
+- TikTok: post the short in the TikTok app (the API refuses our domain).
+
+### Instagram Reels / TikTok
+```
+4 more FREE WordPress plugins for your real estate agency website 🏡
+👤 Agent & Agency Manager – agent profiles and an agent directory
+📥 Inquiry Manager – every lead in one list: New → Contacted → Won
+📅 Appointment Booking – visitors book a viewing in 3 taps
+🏠 Property Submission – owners list their own homes, you approve
+Download free + tutorials: link in bio 👉 webbuilderwordpress.com/free-plugins
+#WordPress #RealEstate #RealEstateWebsite #WordPressPlugin #RealEstateAgent #WebDesign
+```
+
+### LinkedIn / Facebook
+```
+4 new free plugins join the WBW Real Estate collection for WordPress:
+• WBW Agent and Agency Manager: agent and agency profiles, a searchable agent directory, and the right agent with Call and WhatsApp buttons on every property
+• WBW Property Inquiry Manager: buyer, renter and seller forms, every enquiry in one list (New → Contacted → Won), notes, agent assignment and CSV export
+• WBW Property Appointment Booking: visitors book a viewing in a few taps, only free times shown, with confirmations, reminders and self-service changes
+• WBW Property Submission: owners and agents list their own properties in 5 short steps with photos; you approve or ask for changes
+Each plugin is free with a monthly key and has a step-by-step tutorial for beginners.
+Download: https://webbuilderwordpress.com/free-plugins/
+#WordPress #RealEstate #PropTech #WebDevelopment
+```
+
+### Threads
+```
+4 more free real estate plugins for WordPress 🏡 Agent profiles and directory, an Inquiry Manager for every lead, viewing Appointment Booking and front-end Property Submission for owners. Tutorials for beginners included 👉 https://webbuilderwordpress.com/free-plugins/
+```
+
+### Bangla (Facebook / Reels)
+```
+আপনার রিয়েল এস্টেট এজেন্সি ওয়েবসাইটের জন্য আরও ৪টি ফ্রি WordPress প্লাগইন 🏡
+এজেন্ট প্রোফাইল ও ডিরেক্টরি, সব ইনকোয়ারি এক তালিকায়, অনলাইনে বাড়ি দেখার অ্যাপয়েন্টমেন্ট আর মালিকরা নিজেরাই প্রপার্টি লিস্ট করতে পারবেন।
+ডাউনলোড ও টিউটোরিয়াল 👉 https://webbuilderwordpress.com/free-plugins/
+```
+
+---
+
+## 21. WBW Real Estate batch 3 – YouTube tutorial (1:48)
+
+File: `docs/videos/wbw-real-estate-3-tutorial.mp4` · Thumbnail: `docs/videos/wbw-real-estate-3-tutorial-thumbnail.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-3-tutorial.mp4 and
+https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-3-tutorial-thumbnail.jpg
+
+**Title:** Agents, Leads, Viewings and Owner Listings – 4 FREE Real Estate Plugins for WordPress
+
+**Description:**
+
+```
+Run your real estate agency from WordPress, free: agent profiles and a directory, every enquiry in one list, viewing bookings and owners who list their own properties.
+
+⬇ Download free: https://webbuilderwordpress.com/free-plugins/
+🔑 Get your free monthly keys: https://webbuilderwordpress.com/get-license-key/
+
+Step-by-step tutorials:
+• WBW Agent and Agency Manager – https://webbuilderwordpress.com/wbw-agent-manager-plugin/
+• WBW Property Inquiry Manager – https://webbuilderwordpress.com/wbw-inquiry-manager-plugin/
+• WBW Property Appointment Booking – https://webbuilderwordpress.com/wbw-property-booking-plugin/
+• WBW Property Submission – https://webbuilderwordpress.com/wbw-property-submission-plugin/
+
+Chapters
+0:00 4 more free real estate plugins
+0:06 Get your free keys
+0:13 An agent directory
+0:20 A profile for every agent
+0:27 The right agent on each home
+0:34 Agents on phones
+0:40 Buy, rent or sell forms
+0:47 Every lead in one list
+0:54 Reply in one click
+1:01 Book a viewing in seconds
+1:07 Your opening hours
+1:14 Confirm and remind
+1:20 Owners list their homes
+1:27 You approve each one
+1:34 The My Properties page
+1:41 Download free
+
+All four work with the free WBW Property Manager. Each plugin activates with a free monthly key, and you get a reminder 5 days before it needs renewing.
+
+#WordPress #RealEstate #WordPressPlugin #RealEstateAgent #RealEstateWebsite
+```
+
+**Tags:** wordpress real estate agent plugin, agent directory, property inquiry manager, real estate leads, property viewing booking, appointment booking wordpress, front end property submission, free wordpress plugin, real estate website, WBW, webbuilderwordpress
+
+**Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
