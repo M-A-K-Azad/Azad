@@ -1,0 +1,69 @@
+/* WBW Property Alerts */
+.wbwal-save,.wbwal-dialog,.wbwal-manage{--wbwal-accent:#0e7c66}
+.wbwal-save{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 16px;border:1.5px solid var(--wbwal-accent);border-radius:999px;background:#fff;color:var(--wbwal-accent);font-family:inherit;font-weight:700;font-size:14px;line-height:1.2;cursor:pointer;transition:background .15s,color .15s}
+.wbwal-save:hover,.wbwal-save:focus-visible{background:var(--wbwal-accent);color:#fff}
+.wbwal-bar-r{display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px}
+.wbwal-dialog *,.wbwal-manage *{box-sizing:border-box}
+.wbwal-dialog{width:min(480px,calc(100vw - 24px));max-height:calc(100vh - 24px);padding:0;border:0;border-radius:22px;background:#fff;color:#0f172a;box-shadow:0 30px 80px -20px rgba(15,23,42,.45);font-size:16px}
+.wbwal-dialog::backdrop{background:rgba(15,23,42,.55);backdrop-filter:blur(2px)}
+.wbwal-d-form{margin:0}
+.wbwal-d-head{display:flex;align-items:flex-start;gap:12px;padding:20px 20px 14px}
+.wbwal-d-head>div{flex:1}
+.wbwal-d-head h2{margin:0;font-size:20px;line-height:1.25}
+.wbwal-d-head p{margin:3px 0 0;color:#64748b;font-size:14px}
+.wbwal-d-ic{display:inline-flex;align-items:center;justify-content:center;flex:none;width:42px;height:42px;border-radius:12px;background:color-mix(in srgb,var(--wbwal-accent) 12%,#fff);color:var(--wbwal-accent)}
+.wbwal-d-x{flex:none;width:36px;height:36px;padding:0;border:0;border-radius:10px;background:#f1f5f9;color:#334155;font-family:inherit;font-size:22px;line-height:1;cursor:pointer}
+.wbwal-d-body{padding:0 20px 6px}
+.wbwal-d-sum{margin:0 0 12px;padding:10px 12px;border-radius:12px;background:#f8fafc;color:#334155;font-weight:600;font-size:14px}
+.wbwal-d-body label{display:block;margin:10px 0 5px;font-weight:600;font-size:14px}
+.wbwal-d-body input[type=email],.wbwal-d-body input[name=name]{display:block;width:100%;min-height:46px;margin:0;padding:10px 12px;border:1px solid #cbd5e1;border-radius:12px;background:#fff;color:#0f172a;font-family:inherit;font-size:16px}
+.wbwal-d-body input:focus{outline:0;border-color:var(--wbwal-accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--wbwal-accent) 22%,transparent)}
+.wbwal-d-freq{margin:12px 0 0;padding:0;border:0}
+.wbwal-d-freq legend{margin:0 0 6px;padding:0;font-weight:600;font-size:14px}
+.wbwal-d-freq label{display:inline-block;margin:0 6px 6px 0;font-weight:500}
+.wbwal-d-freq input{position:absolute;opacity:0}
+.wbwal-d-freq span{display:inline-block;padding:9px 14px;border:1.5px solid #cbd5e1;border-radius:999px;cursor:pointer;font-size:14px}
+.wbwal-d-freq input:checked+span{border-color:var(--wbwal-accent);background:var(--wbwal-accent);color:#fff}
+.wbwal-d-freq input:focus-visible+span{outline:3px solid color-mix(in srgb,var(--wbwal-accent) 40%,#fff);outline-offset:2px}
+.wbwal-d-body .wbwal-d-consent{display:flex;align-items:flex-start;gap:8px;font-weight:400;color:#334155}
+.wbwal-d-consent input{flex:none;width:18px;height:18px;margin:2px 0 0}
+.wbwal-d-to{margin:12px 0 0;color:#475569;font-size:14px}
+.wbwal-hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0}
+.wbwal-d-status{margin:12px 0 0;font-weight:600;font-size:15px}
+.wbwal-d-status:empty{display:none}
+.wbwal-d-status.is-ok{padding:12px 14px;border-radius:12px;background:#ecfdf5;color:#047857}
+.wbwal-d-status.is-err{color:#b91c1c}
+.wbwal-d-status a{color:inherit;text-decoration:underline}
+.wbwal-d-foot{display:flex;justify-content:flex-end;gap:10px;padding:14px 20px 20px}
+.wbwal-d-foot button,.wbwal-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border:0;border-radius:12px;font-family:inherit;font-weight:700;font-size:15px;text-decoration:none!important;cursor:pointer}
+.wbwal-d-go,.wbwal-btn{background:var(--wbwal-accent);color:#fff!important}
+.wbwal-d-cancel,.wbwal-btn.is-ghost{background:#f1f5f9;color:#0f172a!important}
+.wbwal-d-go:disabled{opacity:.6;cursor:wait}
+.wbwal-dialog [hidden],.wbwal-manage [hidden]{display:none!important}
+
+/* My alerts */
+.wbwal-manage{max-width:900px;color:#0f172a}
+.wbwal-notice{margin:0 0 16px;padding:12px 16px;border-radius:12px;background:#ecfdf5;color:#047857;font-weight:600}
+.wbwal-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}
+.wbwal-top h3{margin:0;font-size:19px}
+.wbwal-top+.wbwal-top,.wbwal-item+.wbwal-top{margin-top:26px}
+.wbwal-empty{padding:28px 20px;border:1.5px dashed #cbd5e1;border-radius:16px;text-align:center;color:#475569}
+.wbwal-empty svg{width:34px;height:34px;color:var(--wbwal-accent)}
+.wbwal-empty h3{margin:8px 0 4px;color:#0f172a}
+.wbwal-item{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin:0 0 12px;padding:16px 18px;border:1px solid #e2e8f0;border-radius:16px;background:#fff}
+.wbwal-item-t{flex:1 1 260px;min-width:0}
+.wbwal-item-t strong{font-size:16px;margin-right:8px}
+.wbwal-item-t small{display:block;margin-top:3px;color:#64748b;font-size:13px}
+.wbwal-state{display:inline-block;padding:2px 9px;border-radius:999px;font-weight:700;font-size:12px;vertical-align:2px}
+.wbwal-state.is-on{background:#dcfce7;color:#166534}
+.wbwal-state.is-off{background:#f1f5f9;color:#475569}
+.wbwal-state.is-wait{background:#fef3c7;color:#92400e}
+.wbwal-item-a{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.wbwal-f{margin:0}
+.wbwal-f select{min-height:40px;padding:6px 10px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;font-family:inherit;font-size:14px}
+.wbwal-ic-btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 12px;border:1px solid #e2e8f0;border-radius:10px;background:#fff;color:#334155!important;font-family:inherit;font-weight:600;font-size:14px;text-decoration:none!important;cursor:pointer}
+.wbwal-ic-btn:hover{border-color:var(--wbwal-accent);color:var(--wbwal-accent)!important}
+.wbwal-ic-btn.is-del:hover{border-color:#dc2626;color:#dc2626!important}
+.wbwal-switch{display:flex;align-items:center;gap:10px;padding:14px 16px;border:1px solid #e2e8f0;border-radius:14px;background:#fff;cursor:pointer}
+.wbwal-switch input{width:20px;height:20px;margin:0;accent-color:var(--wbwal-accent)}
+@media (max-width:600px){.wbwal-item-a{width:100%}.wbwal-ic-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.wbwal-f.is-freq{flex:1}.wbwal-f.is-freq select{width:100%}.wbwal-d-foot button{flex:1}}
