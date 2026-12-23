@@ -420,7 +420,8 @@ real screenshots of the plugins inside a phone frame, gentle zoom on each scene,
 
 ### Posted 20 Dec 2026
 - Facebook Reel (Page "Web Builder WordPress"), Instagram Reel, LinkedIn company page video, Threads text post.
-- Not posted yet: YouTube (daily upload limit) and TikTok (the API refuses our domain, so post in the TikTok app).
+- YouTube tutorial (section 17) uploaded 23 Dec 2026: https://www.youtube.com/watch?v=yEAHT7d7Yxw
+- Not posted yet: the YouTube Short (1 upload a day) and TikTok (the API refuses our domain, so post in the TikTok app).
 
 ### Instagram Reels / TikTok
 ```

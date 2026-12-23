@@ -61,8 +61,9 @@ All products ship the same client, `inc/class-wbw-license-client.php` (v1.1.0). 
 
 ## Videos and social
 
-- YouTube: `docs/videos/wbw-real-estate-tutorial.mp4` is scheduled for the next free daily upload slot. Use the text in
-  `VIDEO-PROMPTS.md` section 17.
+- YouTube tutorial (batch 1): https://www.youtube.com/watch?v=yEAHT7d7Yxw (uploaded 23 Dec 2026, linked on the Free
+  Plugins page). The batch-2 tutorial goes up on the next free daily upload slot, with the text in `VIDEO-PROMPTS.md`
+  section 19.
 - TikTok: post `docs/videos/wbw-real-estate-short.mp4` in the TikTok app (the API refuses our domain's URLs).
 
 ## Media
