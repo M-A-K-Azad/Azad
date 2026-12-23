@@ -627,5 +627,9 @@ function wbw_re_suite() {
 		'WBW Property Inquiry Manager'  => defined( 'WBWIQ_VERSION' ),
 		'WBW Property Appointment Booking' => defined( 'WBWBK_VERSION' ),
 		'WBW Property Submission'       => defined( 'WBWSUB_VERSION' ),
+		'WBW User Accounts'             => defined( 'WBWUA_VERSION' ),
+		'WBW Real Estate Messaging'     => defined( 'WBWMSG_VERSION' ),
+		'WBW Contact Buttons'           => defined( 'WBWCB_VERSION' ),
+		'WBW Property Alerts'           => defined( 'WBWAL_VERSION' ),
 	);
 }
