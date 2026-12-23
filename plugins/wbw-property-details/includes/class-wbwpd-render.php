@@ -579,7 +579,11 @@ class WBWPD_Render {
 		if ( $d['agent_name'] ) {
 			$h .= '<div class="wbw-pd-agent-top">';
 			$h .= $d['agent_photo'] ? wp_get_attachment_image( (int) $d['agent_photo'], 'thumbnail', false, array( 'class' => 'wbw-pd-avatar', 'loading' => 'lazy' ) ) : '<span class="wbw-pd-avatar is-letter">' . esc_html( mb_substr( $d['agent_name'], 0, 1 ) ) . '</span>';
-			$h .= '<div><strong>' . esc_html( $d['agent_name'] ) . '</strong>' . ( $d['agent_title'] ? '<span>' . esc_html( $d['agent_title'] ) . '</span>' : '' ) . '</div></div>';
+			$name = esc_html( $d['agent_name'] );
+			if ( ! empty( $d['agent_url'] ) ) {
+				$name = '<a href="' . esc_url( $d['agent_url'] ) . '">' . $name . '</a>';
+			}
+			$h .= '<div><strong>' . $name . '</strong>' . ( $d['agent_title'] ? '<span>' . esc_html( $d['agent_title'] ) . '</span>' : '' ) . '</div></div>';
 		} else {
 			$h .= '<h3 class="wbw-pd-h">' . esc_html__( 'Interested in this property?', 'wbw-property-details' ) . '</h3>';
 		}
@@ -595,7 +599,9 @@ class WBWPD_Render {
 		if ( $d['agent_email'] && ! ( $o['form'] && $lic ) ) {
 			$btns .= '<a class="wbw-pd-btn is-mail" href="' . esc_attr( 'mailto:' . antispambot( $d['agent_email'] ) . '?subject=' . rawurlencode( $d['title'] . ' (' . $d['code'] . ')' ) ) . '">' . self::icon( 'mail' ) . esc_html__( 'Email', 'wbw-property-details' ) . '</a>';
 		}
-		$h .= $btns ? '<div class="wbw-pd-btns">' . $btns . '</div>' : '';
+		/** Lets other WBW plugins add buttons, e.g. "Book a viewing". */
+		$btns = (string) apply_filters( 'wbw_pd_agent_buttons', $btns, $d );
+		$h   .= $btns ? '<div class="wbw-pd-btns">' . $btns . '</div>' : '';
 		if ( $o['form'] && $lic ) {
 			$h .= self::form( $d );
 		}

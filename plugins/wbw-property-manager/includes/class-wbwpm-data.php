@@ -623,5 +623,9 @@ function wbw_re_suite() {
 		'WBW Property Favorites'        => defined( 'WBWFAV_VERSION' ),
 		'WBW Property Comparison'       => defined( 'WBWCMP_VERSION' ),
 		'WBW Mortgage Calculator'       => defined( 'WBWMC_VERSION' ),
+		'WBW Agent and Agency Manager'  => defined( 'WBWAG_VERSION' ),
+		'WBW Property Inquiry Manager'  => defined( 'WBWIQ_VERSION' ),
+		'WBW Property Appointment Booking' => defined( 'WBWBK_VERSION' ),
+		'WBW Property Submission'       => defined( 'WBWSUB_VERSION' ),
 	);
 }

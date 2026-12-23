@@ -100,7 +100,7 @@ class WBWPD_Settings {
 			echo '<h1>' . esc_html__( 'WBW Property Details Pro', 'wbw-property-details' ) . '</h1><div class="notice notice-error inline"><p>' . esc_html__( 'Please install and activate the free WBW Property Manager plugin. Details Pro designs the pages of the properties you add there.', 'wbw-property-details' ) . ' <a href="https://webbuilderwordpress.com/wbw-property-manager-plugin/" target="_blank" rel="noopener">' . esc_html__( 'Download it free →', 'wbw-property-details' ) . '</a></p></div>';
 		}
 		if ( ! $lic ) {
-			echo '<div class="notice notice-warning inline"><p>' . esc_html__( 'Without the free key your property pages use the Minimal layout with photo, key facts, description, details, amenities, map and call / WhatsApp buttons. Activate the key for all 5 layouts, the photo lightbox, video, 360° tour, floor plans, nearby places, the enquiry form and similar properties.', 'wbw-property-details' ) . '</p></div>';
+			echo '<div class="notice notice-warning inline"><p>' . esc_html__( 'Add your free key to switch WBW Property Details Pro on. Without it your property pages use the basic WBW Property Manager layout.', 'wbw-property-details' ) . '</p></div>';
 		}
 		$sample = self::sample_url();
 		?>

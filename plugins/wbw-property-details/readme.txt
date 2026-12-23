@@ -4,7 +4,7 @@ Tags: real estate, property details, single property, property gallery, realtor
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 
 A complete, beautiful single property page for the free WBW Real Estate suite.
@@ -26,7 +26,7 @@ A complete, beautiful single property page for the free WBW Real Estate suite.
 
 Needs the free WBW Property Manager plugin.
 
-Free forever. Activate a free key on https://webbuilderwordpress.com/get-license-key/?product=wbw-property-details and renew it free once a month (your dashboard reminds you 5 days before). Without the key property pages use the Minimal layout; the other layouts, lightbox, video, tour, floor plans, nearby places, enquiry form and similar properties pause.
+Free forever. Activate a free key on https://webbuilderwordpress.com/get-license-key/?product=wbw-property-details and renew it free once a month (your dashboard reminds you 5 days before). If the key is not renewed, the plugin is disabled automatically and property pages use the basic WBW Property Manager layout until a new key is added.
 
 Full tutorial: https://webbuilderwordpress.com/wbw-property-details-plugin/
 
@@ -38,6 +38,10 @@ Full tutorial: https://webbuilderwordpress.com/wbw-property-details-plugin/
 5. Open any property – the page is designed automatically.
 
 == Changelog ==
+
+= 1.1.1 =
+* The agent's name links to their profile when WBW Agent and Agency Manager is active.
+* New filter wbw_pd_agent_buttons, used by WBW Property Appointment Booking for the "Book a viewing" button.
 
 = 1.1.0 =
 * License: the plugin works while its license key from webbuilderwordpress.com is valid (one month by default, set by the site owner). You get a reminder 5 days before the key expires. If it is not renewed with a new key, the plugin is disabled automatically until a new key is added. Your content is never deleted.

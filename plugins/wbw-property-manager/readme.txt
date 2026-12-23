@@ -4,7 +4,7 @@ Tags: real estate, property, listings, realtor, property management
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 
 Add and manage property listings in WordPress. The foundation of the free WBW Real Estate suite.
@@ -43,6 +43,9 @@ In your own WordPress database, as a "wbw_property" post type. Deleting the plug
 Yes. Change the currency symbol and units under Properties → Settings.
 
 == Changelog ==
+
+= 1.1.2 =
+* The suite badges also list WBW Agent and Agency Manager, Property Inquiry Manager, Property Appointment Booking and Property Submission.
 
 = 1.1.1 =
 * The plugin page now also lists WBW Property Map, Favorites, Comparison and Mortgage Calculator in the suite badges.
