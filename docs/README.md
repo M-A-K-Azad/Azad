@@ -11,7 +11,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Smart Cart | 1.2.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | /wbw-smart-cart-plugin/ |
 | WBW Orbit Search | 2.2.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | /wbw-orbit-search-plugin/ |
 | WBW Code Snippet | 1.1.0 | `plugins/wbw-code-snippet/` | `dist/wbw-code-snippet.zip` | /wbw-code-snippet-plugin/ |
-| WBW Property Manager | 1.1.2 | `plugins/wbw-property-manager/` | `dist/wbw-property-manager.zip` | /wbw-property-manager-plugin/ |
+| WBW Property Manager | 1.1.3 | `plugins/wbw-property-manager/` | `dist/wbw-property-manager.zip` | /wbw-property-manager-plugin/ |
 | WBW Property Search and Filter | 1.1.1 | `plugins/wbw-property-search/` | `dist/wbw-property-search.zip` | /wbw-property-search-plugin/ |
 | WBW Property Listings | 1.1.1 | `plugins/wbw-property-listings/` | `dist/wbw-property-listings.zip` | /wbw-property-listings-plugin/ |
 | WBW Property Details Pro | 1.1.1 | `plugins/wbw-property-details/` | `dist/wbw-property-details.zip` | /wbw-property-details-plugin/ |
@@ -23,11 +23,15 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Property Inquiry Manager | 1.0.0 | `plugins/wbw-inquiry-manager/` | `dist/wbw-inquiry-manager.zip` | /wbw-inquiry-manager-plugin/ |
 | WBW Property Appointment Booking | 1.0.0 | `plugins/wbw-property-booking/` | `dist/wbw-property-booking.zip` | /wbw-property-booking-plugin/ |
 | WBW Property Submission | 1.0.0 | `plugins/wbw-property-submission/` | `dist/wbw-property-submission.zip` | /wbw-property-submission-plugin/ |
+| WBW User Accounts | 1.0.0 | `plugins/wbw-user-accounts/` | `dist/wbw-user-accounts.zip` | /wbw-user-accounts-plugin/ |
+| WBW Messaging | 1.0.0 | `plugins/wbw-messaging/` | `dist/wbw-messaging.zip` | /wbw-messaging-plugin/ |
+| WBW Contact Buttons | 1.0.0 | `plugins/wbw-contact-buttons/` | `dist/wbw-contact-buttons.zip` | /wbw-contact-buttons-plugin/ |
+| WBW Property Alerts | 1.0.0 | `plugins/wbw-property-alerts/` | `dist/wbw-property-alerts.zip` | /wbw-property-alerts-plugin/ |
 
-All real-estate plugins except the Mortgage and EMI Calculator need an active Property Manager key. The Mortgage and EMI
-Calculator works on its own and joins in when Property Manager is active.
+All real-estate plugins except the Mortgage and EMI Calculator and Contact Buttons need an active Property Manager key.
+Those two work on their own and join in when Property Manager is active.
 
-Real-estate plan: 12 of the 30 plugins are done (01–05, 07–12, 23). Property Map ships Leaflet 1.9.4 and
+Real-estate plan: 16 of the 30 plugins are done (01–15, 23). Property Map ships Leaflet 1.9.4 and
 Leaflet.markercluster 1.5.3 in `vendor/` (BSD-2 / MIT, licence files included) and uses OpenStreetMap tiles by default.
 
 ## License rules (every product, now and in future)

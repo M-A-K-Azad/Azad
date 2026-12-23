@@ -800,3 +800,119 @@ All four work with the free WBW Property Manager. Each plugin activates with a f
 **Tags:** wordpress real estate agent plugin, agent directory, property inquiry manager, real estate leads, property viewing booking, appointment booking wordpress, front end property submission, free wordpress plugin, real estate website, WBW, webbuilderwordpress
 
 **Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
+
+---
+
+## 22. Short / Reel / TikTok – WBW Real Estate batch 4 (24 s, 9:16)
+
+File: `docs/videos/wbw-real-estate-4-short.mp4` · Cover: `docs/videos/wbw-real-estate-4-short-cover.jpg`
+Live copy: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-4-short.mp4
+
+```
+Vertical 9:16 short, 24 seconds. Same look as sections 16, 18 and 20: teal gradient, Poppins captions with an amber
+highlight word, real screenshots in a phone frame, gentle zoom, soft synth music.
+
+1 (0–4 s)   Hook: "Turn visitors into buyers" over a property page with the contact panel open
+2 (4–8 s)   My Account dashboard on a phone. Caption: "Their own My Account"
+3 (8–11 s)  Chat with the agent on a phone. Caption: "Chat with the agent"
+4 (11–15 s) Contact bar on a phone. Caption: "WhatsApp in one tap"
+5 (15–19 s) "Get new homes by email" dialog on a phone. Caption: "New homes by email"
+6 (19–24 s) End card: "100% FREE", "Accounts · Messages · WhatsApp · Alerts",
+            "webbuilderwordpress.com", "Link in bio"
+```
+
+**YouTube Shorts title:** 4 FREE WordPress plugins for real estate 🏡 Accounts, Chat, WhatsApp, Alerts #shorts
+**Description:** Visitor accounts, private messages with the agent, WhatsApp and call-back buttons, and email alerts for new homes and price drops. Free download + tutorials: https://webbuilderwordpress.com/free-plugins/ #shorts #WordPress #RealEstate
+
+### Posted 23 Dec 2026
+- Facebook Reel (Page "Web Builder WordPress"), Instagram Reel, LinkedIn company page video, Threads text post.
+- YouTube tutorial: scheduled upload on 26 Dec 2026 (one upload a day; batches 2 and 3 use 24 and 25 Dec).
+- TikTok: post the short in the TikTok app (the API refuses our domain).
+
+### Instagram Reels / TikTok
+```
+4 more FREE WordPress plugins that turn visitors into buyers 🏡
+👤 User Accounts – sign-up, log in and a My Account dashboard
+💬 Messaging – visitors chat with the agent about a home
+📞 Contact Buttons – WhatsApp, call and "call me back" in one tap
+🔔 Property Alerts – emails for new homes and price drops
+Download free + tutorials: link in bio 👉 webbuilderwordpress.com/free-plugins
+#WordPress #RealEstate #RealEstateWebsite #WordPressPlugin #RealEstateAgent #WebDesign
+```
+
+### LinkedIn / Facebook
+```
+4 new free plugins join the WBW Real Estate collection for WordPress:
+• WBW User Accounts: sign-up for buyers, owners and agents, a My Account dashboard with saved homes, enquiries, viewings, messages and alerts
+• WBW Messaging: a "Message the agent" button on every property, a real inbox with photos and PDFs, email alerts and admin moderation
+• WBW Contact Buttons: WhatsApp, call, email and Messenger buttons that use each property's own agent, a contact bar on phones, call-back requests and click stats
+• WBW Property Alerts: "Save this search" emails for new homes (right away, daily or weekly), plus price-drop and sold alerts for saved homes
+Each plugin is free with a monthly key and has a step-by-step tutorial for beginners.
+Download: https://webbuilderwordpress.com/free-plugins/
+#WordPress #RealEstate #PropTech #WebDevelopment
+```
+
+### Threads
+```
+4 more free real estate plugins for WordPress 🏡 User Accounts with a My Account dashboard, Messaging between visitors and agents, WhatsApp and call-back Contact Buttons, and Property Alerts for new homes and price drops. Tutorials for beginners included 👉 https://webbuilderwordpress.com/free-plugins/
+```
+
+### Bangla (Facebook / Reels)
+```
+আপনার রিয়েল এস্টেট ওয়েবসাইটের জন্য আরও ৪টি ফ্রি WordPress প্লাগইন 🏡
+ভিজিটরদের নিজস্ব অ্যাকাউন্ট, এজেন্টের সাথে সরাসরি মেসেজ, এক ট্যাপে WhatsApp ও কল বাটন, আর নতুন বাড়ি ও দাম কমার ইমেইল অ্যালার্ট।
+ডাউনলোড ও টিউটোরিয়াল 👉 https://webbuilderwordpress.com/free-plugins/
+```
+
+---
+
+## 23. WBW Real Estate batch 4 – YouTube tutorial (2:01)
+
+File: `docs/videos/wbw-real-estate-4-tutorial.mp4` · Thumbnail: `docs/videos/wbw-real-estate-4-tutorial-thumbnail.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-4-tutorial.mp4 and
+https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-4-tutorial-thumbnail.jpg
+
+**Title:** Visitor Accounts, Chat, WhatsApp Buttons and Property Alerts – 4 FREE Real Estate Plugins for WordPress
+
+**Description:**
+
+```
+Turn visitors into buyers, free: their own account, private chat with the agent, WhatsApp and call-back buttons, and email alerts for new homes and price drops.
+
+⬇ Download free: https://webbuilderwordpress.com/free-plugins/
+🔑 Get your free monthly keys: https://webbuilderwordpress.com/get-license-key/
+
+Step-by-step tutorials:
+• WBW User Accounts – https://webbuilderwordpress.com/wbw-user-accounts-plugin/
+• WBW Messaging – https://webbuilderwordpress.com/wbw-messaging-plugin/
+• WBW Contact Buttons – https://webbuilderwordpress.com/wbw-contact-buttons-plugin/
+• WBW Property Alerts – https://webbuilderwordpress.com/wbw-property-alerts-plugin/
+
+Chapters
+0:00 4 more free real estate plugins
+0:06 Get your free keys
+0:13 Sign up as buyer, owner or agent
+0:20 The My Account dashboard
+0:27 Accounts on phones
+0:33 Message the agent
+0:39 A real inbox
+0:46 Chat on any phone
+0:52 Moderate conversations
+0:59 WhatsApp, call or email
+1:06 A contact bar on phones
+1:12 Call me back form
+1:19 See which buttons work
+1:26 Save this search
+1:33 New homes by email
+1:40 Price drop alerts
+1:46 Visitors manage alerts
+1:53 Download free
+
+All four work with the free WBW Property Manager. Each plugin activates with a free monthly key, and you get a reminder 5 days before it needs renewing.
+
+#WordPress #RealEstate #WordPressPlugin #RealEstateAgent #RealEstateWebsite
+```
+
+**Tags:** wordpress real estate plugin, user registration wordpress, my account page, real estate messaging, whatsapp button wordpress, click to call button, call back request, property alerts, saved search email, price drop alert, free wordpress plugin, real estate website, WBW, webbuilderwordpress
+
+**Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
