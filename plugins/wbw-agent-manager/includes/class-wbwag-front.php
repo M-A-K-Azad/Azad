@@ -128,6 +128,7 @@ class WBWAG_Front {
 		$h .= '<a class="wbwag-card-photo" href="' . esc_url( $a['url'] ) . '" tabindex="-1" aria-hidden="true">' . self::avatar( $a['photo'], $a['name'], 'wbwag-photo', 'medium_large' ) . '</a>';
 		$h .= '<div class="wbwag-card-body">';
 		$h .= '<h3 class="wbwag-card-name"><a href="' . esc_url( $a['url'] ) . '">' . esc_html( $a['name'] ) . '</a>' . ( $a['verified'] ? self::badge() : '' ) . '</h3>';
+		$h .= (string) apply_filters( 'wbwag_card_extra', '', $a, 'agent' );
 		$sub = array_filter( array( $a['title'], $a['agency_name'] ) );
 		if ( $sub ) {
 			$h .= '<p class="wbwag-card-sub">' . esc_html( implode( ' · ', $sub ) ) . '</p>';
@@ -150,6 +151,7 @@ class WBWAG_Front {
 		$h    .= '<a class="wbwag-card-logo" href="' . esc_url( $a['url'] ) . '" tabindex="-1" aria-hidden="true">' . self::avatar( $a['logo'], $a['name'], 'wbwag-logo', 'medium' ) . '</a>';
 		$h    .= '<div class="wbwag-card-body">';
 		$h    .= '<h3 class="wbwag-card-name"><a href="' . esc_url( $a['url'] ) . '">' . esc_html( $a['name'] ) . '</a>' . ( $a['verified'] ? self::badge() : '' ) . '</h3>';
+		$h    .= (string) apply_filters( 'wbwag_card_extra', '', $a, 'agency' );
 		if ( $a['address'] ) {
 			$h .= '<p class="wbwag-card-sub">' . esc_html( $a['address'] ) . '</p>';
 		}
@@ -231,6 +233,7 @@ class WBWAG_Front {
 		$h .= self::avatar( $a['photo'], $a['name'], 'wbwag-head-photo', 'medium_large' );
 		$h .= '<div class="wbwag-head-t">';
 		$h .= '<p class="wbwag-head-name">' . esc_html( $a['name'] ) . ( $a['verified'] ? self::badge() : '' ) . '</p>';
+		$h .= (string) apply_filters( 'wbwag_head_extra', '', $a, 'agent' );
 		if ( $a['title'] || $agency ) {
 			$h .= '<p class="wbwag-head-sub">' . esc_html( $a['title'] ) . ( $a['title'] && $agency ? ' · ' : '' ) . $agency . '</p>';
 		}
@@ -252,6 +255,8 @@ class WBWAG_Front {
 		}
 		/* translators: %s: agent name */
 		$h .= '<section class="wbwag-listings"><h2>' . esc_html( sprintf( __( 'Properties by %s', 'wbw-agent-manager' ), $a['name'] ) ) . '</h2>' . self::properties_grid( $ids ) . '</section>';
+		// Extra sections at the end of the profile, for example reviews from WBW Real Estate Reviews.
+		$h .= (string) apply_filters( 'wbwag_profile_sections', '', $a, 'agent' );
 		return $h . '</div>';
 	}
 
@@ -268,6 +273,7 @@ class WBWAG_Front {
 		$h  .= self::avatar( $a['logo'], $a['name'], 'wbwag-head-logo', 'medium' );
 		$h  .= '<div class="wbwag-head-t">';
 		$h  .= '<p class="wbwag-head-name">' . esc_html( $a['name'] ) . ( $a['verified'] ? self::badge() : '' ) . '</p>';
+		$h  .= (string) apply_filters( 'wbwag_head_extra', '', $a, 'agency' );
 		if ( $a['address'] ) {
 			$h .= '<p class="wbwag-head-sub">' . self::icon( 'pin' ) . esc_html( $a['address'] ) . '</p>';
 		}
@@ -294,6 +300,7 @@ class WBWAG_Front {
 			$h .= '</div></section>';
 		}
 		$h .= '<section class="wbwag-listings"><h2>' . esc_html__( 'Properties', 'wbw-agent-manager' ) . '</h2>' . self::properties_grid( $ids ) . '</section>';
+		$h .= (string) apply_filters( 'wbwag_profile_sections', '', $a, 'agency' );
 		return $h . '</div>';
 	}
 

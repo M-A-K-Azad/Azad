@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Property Manager – Real Estate Listings for WordPress
  * Plugin URI:        https://webbuilderwordpress.com/wbw-property-manager-plugin/
  * Description:       Add and manage property listings: property types, Sale / Rent / Lease, statuses, locations, amenities, price, bedrooms, size, gallery, floor plans, video, agent contact, automatic Property IDs, CSV import / export and listing expiry. The foundation of the WBW Real Estate suite. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.1.3
+ * Version:           1.1.4
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWPM_VERSION', '1.1.3' );
+define( 'WBWPM_VERSION', '1.1.4' );
 define( 'WBWPM_SLUG', 'wbw-property-manager' );
 define( 'WBWPM_FILE', __FILE__ );
 define( 'WBWPM_DIR', plugin_dir_path( __FILE__ ) );

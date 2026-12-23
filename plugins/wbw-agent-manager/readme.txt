@@ -4,7 +4,7 @@ Tags: real estate, agents, agency, realtor directory, property agent
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 Agent and agency profiles, an agent directory with search, and the right agent on every property.
@@ -37,6 +37,9 @@ Full tutorial: https://webbuilderwordpress.com/wbw-agent-manager-plugin/
 6. Properties → Agent Settings → General: click "Create it for me" to make the agent directory page.
 
 == Changelog ==
+
+= 1.0.1 =
+* New filters wbwag_card_extra, wbwag_head_extra and wbwag_profile_sections, used by WBW Real Estate Reviews to show star ratings and reviews on agent and agency profiles.
 
 = 1.0.0 =
 * First release.

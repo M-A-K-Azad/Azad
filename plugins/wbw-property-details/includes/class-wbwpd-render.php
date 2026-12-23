@@ -247,7 +247,11 @@ class WBWPD_Render {
 		foreach ( $o['order'] as $s ) {
 			if ( self::on( $s ) && 'similar' !== $s ) {
 				$method = 'section_' . $s;
-				$main  .= self::$method( $d, $content );
+				/**
+				 * Lets add-ons (Virtual Tour, Floor Plans, ...) replace a section.
+				 * Receives the section HTML ('' when the property has nothing for it), the section key and the property data.
+				 */
+				$main .= (string) apply_filters( 'wbw_pd_section_html', self::$method( $d, $content ), $s, $d );
 			}
 		}
 		$side    = self::agent_card( $d, $o, $lic ) . self::tools( $d, $o );
@@ -266,7 +270,8 @@ class WBWPD_Render {
 				echo self::hero_luxury( $d, $o ); // phpcs:ignore WordPress.Security.EscapeOutput
 			} else {
 				echo self::header( $d, $o ); // phpcs:ignore WordPress.Security.EscapeOutput
-				echo self::gallery( $d, $layout ); // phpcs:ignore WordPress.Security.EscapeOutput
+				// Lets WBW Property Gallery replace the photo area.
+				echo (string) apply_filters( 'wbw_pd_gallery_html', self::gallery( $d, $layout ), $d, $layout ); // phpcs:ignore WordPress.Security.EscapeOutput
 			}
 			?>
 			<?php if ( in_array( $layout, array( 'full', 'minimal' ), true ) ) : ?>

@@ -4,7 +4,7 @@ Tags: real estate, property details, single property, property gallery, realtor
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 
 A complete, beautiful single property page for the free WBW Real Estate suite.
@@ -38,6 +38,9 @@ Full tutorial: https://webbuilderwordpress.com/wbw-property-details-plugin/
 5. Open any property – the page is designed automatically.
 
 == Changelog ==
+
+= 1.1.2 =
+* New filters wbw_pd_gallery_html and wbw_pd_section_html, used by WBW Property Gallery, WBW Virtual Property Tour and WBW Property Floor Plans to show their richer versions of the photo area, the 360° tour and the floor plans.
 
 = 1.1.1 =
 * The agent's name links to their profile when WBW Agent and Agency Manager is active.

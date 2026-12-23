@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Agent and Agency Manager – Real Estate Agents
  * Plugin URI:        https://webbuilderwordpress.com/wbw-agent-manager-plugin/
  * Description:       Agent and agency profiles with photo, contact buttons, verified badge and their properties; an agent directory with search; assign an agent to each property so the property pages show the right contact. Needs WBW Property Manager. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWAG_VERSION', '1.0.0' );
+define( 'WBWAG_VERSION', '1.0.1' );
 define( 'WBWAG_SLUG', 'wbw-agent-manager' );
 define( 'WBWAG_FILE', __FILE__ );
 define( 'WBWAG_DIR', plugin_dir_path( __FILE__ ) );

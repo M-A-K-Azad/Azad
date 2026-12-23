@@ -631,5 +631,9 @@ function wbw_re_suite() {
 		'WBW Real Estate Messaging'     => defined( 'WBWMSG_VERSION' ),
 		'WBW Contact Buttons'           => defined( 'WBWCB_VERSION' ),
 		'WBW Property Alerts'           => defined( 'WBWAL_VERSION' ),
+		'WBW Property Gallery'          => defined( 'WBWPG_VERSION' ),
+		'WBW Virtual Property Tour'     => defined( 'WBWVT_VERSION' ),
+		'WBW Property Floor Plans'      => defined( 'WBWFP_VERSION' ),
+		'WBW Real Estate Reviews'       => defined( 'WBWRV_VERSION' ),
 	);
 }

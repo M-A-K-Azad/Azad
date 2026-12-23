@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Property Details Pro – Single Property Page
  * Plugin URI:        https://webbuilderwordpress.com/wbw-property-details-plugin/
  * Description:       Beautiful single property pages: 5 layouts, photo gallery with lightbox, key facts, details table, amenities, video, 360° virtual tour, floor plans, OpenStreetMap map, nearby places, agent card with call / WhatsApp / enquiry form, share, print, brochure and similar properties. Needs WBW Property Manager. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.1.1
+ * Version:           1.1.2
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWPD_VERSION', '1.1.1' );
+define( 'WBWPD_VERSION', '1.1.2' );
 define( 'WBWPD_SLUG', 'wbw-property-details' );
 define( 'WBWPD_FILE', __FILE__ );
 define( 'WBWPD_DIR', plugin_dir_path( __FILE__ ) );
