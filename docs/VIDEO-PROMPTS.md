@@ -916,3 +916,118 @@ All four work with the free WBW Property Manager. Each plugin activates with a f
 **Tags:** wordpress real estate plugin, user registration wordpress, my account page, real estate messaging, whatsapp button wordpress, click to call button, call back request, property alerts, saved search email, price drop alert, free wordpress plugin, real estate website, WBW, webbuilderwordpress
 
 **Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
+
+---
+
+## 24. Short / Reel / TikTok – WBW Real Estate batch 5 (24 s, 9:16)
+
+File: `docs/videos/wbw-real-estate-5-short.mp4` · Cover: `docs/videos/wbw-real-estate-5-short-cover.jpg`
+Live copy: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-5-short.mp4
+
+```
+Vertical 9:16 short, 24 seconds. Same look as sections 16 to 22: teal gradient, Poppins captions with an amber
+highlight word, real screenshots, gentle zoom, soft synth music.
+
+1 (0–4 s)   Hook: "Show homes like a pro" over the 360° viewer in a living room
+2 (4–7 s)   Full-screen gallery lightbox. Caption: "Photos that sell"
+3 (7–11 s)  360° tour cover on a phone. Caption: "Walk through in 360°"
+4 (11–15 s) Floor plan tabs and room table on a phone. Caption: "Every floor, every room"
+5 (15–19 s) Agent rating summary on a phone. Caption: "Trusted by real clients"
+6 (19–24 s) End card: "100% FREE", "Gallery · 360° Tours · Floor Plans · Reviews",
+            "webbuilderwordpress.com", "Link in bio"
+```
+
+**YouTube Shorts title:** 4 FREE WordPress plugins for real estate 🏡 Gallery, 360° Tours, Floor Plans, Reviews #shorts
+**Description:** Property photo galleries with a lightbox and before/after slider, 360° virtual tours, floor plans with room sizes and verified client reviews for agents. Free download + tutorials: https://webbuilderwordpress.com/free-plugins/ #shorts #WordPress #RealEstate
+
+### Posted 24 Dec 2026
+- Facebook Reel (Page "Web Builder WordPress"), Instagram Reel, LinkedIn company page video, Threads text post.
+- YouTube tutorial: scheduled upload on 27 Dec 2026 (one upload a day; batches 2–4 use 24–26 Dec).
+- TikTok: post the short in the TikTok app (the API refuses our domain).
+
+### Instagram Reels / TikTok
+```
+Show homes like a pro 🏡 4 more FREE WordPress real estate plugins:
+📸 Property Gallery – lightbox, masonry, before/after
+🔄 360° Virtual Tours – walk room to room
+📐 Floor Plans – every floor, room sizes, zoom
+⭐ Reviews – verified client reviews for agents
+Download + tutorials: link in bio (webbuilderwordpress.com)
+#WordPress #RealEstate #VirtualTour #FloorPlans #RealEstateWebsite #FreePlugins
+```
+
+### LinkedIn / Facebook
+```
+Four more free plugins for real estate websites on WordPress:
+• WBW Property Gallery: six layouts, a full-screen lightbox and before/after sliders
+• WBW Virtual Property Tour: 360° room-to-room walkthroughs built in minutes
+• WBW Property Floor Plans: every floor in tabs, room sizes, zoom and PDF download
+• WBW Real Estate Reviews: verified client reviews for agents and agencies, with testimonials
+Each comes with a step-by-step tutorial and a free monthly key: https://webbuilderwordpress.com/free-plugins/
+#WordPress #RealEstate #PropTech #WebDesign
+```
+
+### Threads
+```
+4 more FREE WordPress real estate plugins 🏡 Property Gallery (lightbox + before/after), 360° Virtual Tours, Floor Plans with room sizes and verified agent Reviews. Tutorials + video: https://webbuilderwordpress.com/free-plugins/
+```
+
+### Bangla (Facebook / Reels)
+```
+আপনার রিয়েল এস্টেট ওয়েবসাইটের জন্য আরও ৪টি ফ্রি WordPress প্লাগইন 🏡
+সুন্দর ছবির গ্যালারি, ৩৬০° ভার্চুয়াল ট্যুর, প্রতিটি তলার ফ্লোর প্ল্যান আর এজেন্টদের জন্য ক্লায়েন্ট রিভিউ।
+ডাউনলোড ও টিউটোরিয়াল 👉 https://webbuilderwordpress.com/free-plugins/
+```
+
+---
+
+## 25. WBW Real Estate batch 5 – YouTube tutorial (2:01)
+
+File: `docs/videos/wbw-real-estate-5-tutorial.mp4` · Thumbnail: `docs/videos/wbw-real-estate-5-tutorial-thumbnail.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-5-tutorial.mp4 and
+https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-5-tutorial-thumbnail.jpg
+
+**Title:** Photo Gallery, 360° Virtual Tours, Floor Plans and Reviews – 4 FREE Real Estate Plugins for WordPress
+
+**Description:**
+
+```
+Show every home like a pro, free: beautiful photo galleries, 360° virtual tours, floor plans with room sizes and verified client reviews for your agents.
+
+⬇ Download free: https://webbuilderwordpress.com/free-plugins/
+🔑 Get your free monthly keys: https://webbuilderwordpress.com/get-license-key/
+
+Step-by-step tutorials:
+• WBW Property Gallery – https://webbuilderwordpress.com/wbw-property-gallery-plugin/
+• WBW Virtual Property Tour – https://webbuilderwordpress.com/wbw-virtual-tour-plugin/
+• WBW Property Floor Plans – https://webbuilderwordpress.com/wbw-floor-plans-plugin/
+• WBW Real Estate Reviews – https://webbuilderwordpress.com/wbw-reviews-plugin/
+
+Chapters
+0:00 4 more free real estate plugins
+0:06 Get your free keys
+0:13 Photos that sell
+0:20 Full-screen lightbox
+0:27 Before and after slider
+0:33 Organise the gallery
+0:39 Walk through in 360°
+0:46 Room to room
+0:52 Tours on phones
+0:59 Build a tour in minutes
+1:06 Every floor in tabs
+1:12 Zoom into the plan
+1:19 Floor plans on mobile
+1:26 Ratings for agents
+1:33 An easy review form
+1:40 Testimonials anywhere
+1:46 Ask clients for a review
+1:53 Download free
+
+All four work with the free WBW Property Manager. Each plugin activates with a free monthly key, and you get a reminder 5 days before it needs renewing.
+
+#WordPress #RealEstate #WordPressPlugin #VirtualTour #RealEstateWebsite
+```
+
+**Tags:** wordpress real estate plugin, property gallery, wordpress lightbox, before after slider, 360 virtual tour wordpress, panorama viewer, floor plan plugin, room sizes, real estate reviews, agent reviews, testimonials, free wordpress plugin, real estate website, WBW, webbuilderwordpress
+
+**Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"

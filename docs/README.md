@@ -11,15 +11,15 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Smart Cart | 1.2.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | /wbw-smart-cart-plugin/ |
 | WBW Orbit Search | 2.2.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | /wbw-orbit-search-plugin/ |
 | WBW Code Snippet | 1.1.0 | `plugins/wbw-code-snippet/` | `dist/wbw-code-snippet.zip` | /wbw-code-snippet-plugin/ |
-| WBW Property Manager | 1.1.3 | `plugins/wbw-property-manager/` | `dist/wbw-property-manager.zip` | /wbw-property-manager-plugin/ |
+| WBW Property Manager | 1.1.4 | `plugins/wbw-property-manager/` | `dist/wbw-property-manager.zip` | /wbw-property-manager-plugin/ |
 | WBW Property Search and Filter | 1.1.1 | `plugins/wbw-property-search/` | `dist/wbw-property-search.zip` | /wbw-property-search-plugin/ |
 | WBW Property Listings | 1.1.1 | `plugins/wbw-property-listings/` | `dist/wbw-property-listings.zip` | /wbw-property-listings-plugin/ |
-| WBW Property Details Pro | 1.1.1 | `plugins/wbw-property-details/` | `dist/wbw-property-details.zip` | /wbw-property-details-plugin/ |
+| WBW Property Details Pro | 1.1.2 | `plugins/wbw-property-details/` | `dist/wbw-property-details.zip` | /wbw-property-details-plugin/ |
 | WBW Property Map | 1.0.0 | `plugins/wbw-property-map/` | `dist/wbw-property-map.zip` | /wbw-property-map-plugin/ |
 | WBW Property Favorites | 1.0.0 | `plugins/wbw-property-favorites/` | `dist/wbw-property-favorites.zip` | /wbw-property-favorites-plugin/ |
 | WBW Property Comparison | 1.0.0 | `plugins/wbw-property-comparison/` | `dist/wbw-property-comparison.zip` | /wbw-property-comparison-plugin/ |
 | WBW Mortgage and EMI Calculator | 1.0.0 | `plugins/wbw-mortgage-calculator/` | `dist/wbw-mortgage-calculator.zip` | /wbw-mortgage-calculator-plugin/ |
-| WBW Agent and Agency Manager | 1.0.0 | `plugins/wbw-agent-manager/` | `dist/wbw-agent-manager.zip` | /wbw-agent-manager-plugin/ |
+| WBW Agent and Agency Manager | 1.0.1 | `plugins/wbw-agent-manager/` | `dist/wbw-agent-manager.zip` | /wbw-agent-manager-plugin/ |
 | WBW Property Inquiry Manager | 1.0.0 | `plugins/wbw-inquiry-manager/` | `dist/wbw-inquiry-manager.zip` | /wbw-inquiry-manager-plugin/ |
 | WBW Property Appointment Booking | 1.0.0 | `plugins/wbw-property-booking/` | `dist/wbw-property-booking.zip` | /wbw-property-booking-plugin/ |
 | WBW Property Submission | 1.0.0 | `plugins/wbw-property-submission/` | `dist/wbw-property-submission.zip` | /wbw-property-submission-plugin/ |
@@ -27,11 +27,15 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Messaging | 1.0.0 | `plugins/wbw-messaging/` | `dist/wbw-messaging.zip` | /wbw-messaging-plugin/ |
 | WBW Contact Buttons | 1.0.0 | `plugins/wbw-contact-buttons/` | `dist/wbw-contact-buttons.zip` | /wbw-contact-buttons-plugin/ |
 | WBW Property Alerts | 1.0.0 | `plugins/wbw-property-alerts/` | `dist/wbw-property-alerts.zip` | /wbw-property-alerts-plugin/ |
+| WBW Property Gallery | 1.0.0 | `plugins/wbw-property-gallery/` | `dist/wbw-property-gallery.zip` | /wbw-property-gallery-plugin/ |
+| WBW Virtual Property Tour | 1.0.0 | `plugins/wbw-virtual-tour/` | `dist/wbw-virtual-tour.zip` | /wbw-virtual-tour-plugin/ |
+| WBW Property Floor Plans | 1.0.0 | `plugins/wbw-floor-plans/` | `dist/wbw-floor-plans.zip` | /wbw-floor-plans-plugin/ |
+| WBW Real Estate Reviews | 1.0.0 | `plugins/wbw-reviews/` | `dist/wbw-reviews.zip` | /wbw-reviews-plugin/ |
 
 All real-estate plugins except the Mortgage and EMI Calculator and Contact Buttons need an active Property Manager key.
 Those two work on their own and join in when Property Manager is active.
 
-Real-estate plan: 16 of the 30 plugins are done (01–15, 23). Property Map ships Leaflet 1.9.4 and
+Real-estate plan: 20 of the 30 plugins are done (01–19, 23). Property Map ships Leaflet 1.9.4 and
 Leaflet.markercluster 1.5.3 in `vendor/` (BSD-2 / MIT, licence files included) and uses OpenStreetMap tiles by default.
 
 ## License rules (every product, now and in future)
