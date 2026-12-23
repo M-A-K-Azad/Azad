@@ -1,0 +1,76 @@
+/* WBW Property Floor Plans */
+.wbwfp{--wbwfp-accent:#0e7c66;margin:0 0 1.5em;container-type:inline-size}
+.wbwfp *{box-sizing:border-box}
+.wbwfp-title{margin:0 0 .6em}
+.wbwfp-nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.wbwfp-nav button{padding:9px 16px;border:1px solid #cbd5e1;border-radius:999px;background:#fff;color:#0f172a;font:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:.2s}
+.wbwfp-nav button:hover{border-color:var(--wbwfp-accent)}
+.wbwfp-nav button[aria-selected="true"]{background:var(--wbwfp-accent);border-color:var(--wbwfp-accent);color:#fff}
+.wbwfp-nav button:focus-visible{outline:3px solid var(--wbwfp-accent);outline-offset:2px}
+.wbwfp-thumbs .wbwfp-nav{margin:14px 0 0;flex-wrap:nowrap;overflow-x:auto;gap:10px;padding-bottom:4px}
+.wbwfp-thumbs .wbwfp-nav button{flex:0 0 130px;display:flex;flex-direction:column;gap:6px;padding:5px;border-radius:12px;text-align:left;font-size:13px}
+.wbwfp-thumbs .wbwfp-nav button img{width:100%;height:80px;object-fit:contain;background:#fff;border-radius:8px;margin:0}
+.wbwfp-thumbs .wbwfp-nav button span{padding:0 4px 3px}
+.wbwfp-thumbs .wbwfp-nav button[aria-selected="true"]{background:#f0fdf9;color:#0f172a;box-shadow:inset 0 0 0 1px var(--wbwfp-accent)}
+.wbwfp-body{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:22px;align-items:start}
+.wbwfp-body.is-plain{grid-template-columns:1fr}
+.wbwfp-plan{margin:0;position:relative}
+.wbwfp-open,.wbwfp-pdf{position:relative;display:block;width:100%;padding:0;border:1px solid #e2e8f0;border-radius:14px;background:#fff;overflow:hidden;cursor:zoom-in;font:inherit;color:inherit;text-decoration:none}
+.wbwfp-pdf{cursor:pointer}
+.wbwfp-img{display:block;width:100%;height:auto;max-height:640px;object-fit:contain;margin:0;transition:transform .4s}
+.wbwfp-open:hover .wbwfp-img{transform:scale(1.02)}
+.wbwfp-open:focus-visible,.wbwfp-pdf:focus-visible{outline:3px solid var(--wbwfp-accent);outline-offset:3px}
+.wbwfp-badge{position:absolute;right:12px;bottom:12px;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:rgba(15,23,42,.78);color:#fff;font-size:13px;font-weight:600}
+.wbwfp-pdf-ph{display:flex;align-items:center;justify-content:center;height:260px;color:#94a3b8}
+.wbwfp-pdf-ph svg{width:72px;height:72px}
+.wbwfp-info{font-size:15px}
+.wbwfp-facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;padding:0;list-style:none}
+.wbwfp-facts li{display:inline-flex;align-items:center;gap:6px;margin:0;padding:6px 11px;border-radius:999px;background:#f1f5f9;font-size:14px;font-weight:600}
+.wbwfp-facts svg{color:var(--wbwfp-accent)}
+.wbwfp-desc p{margin:0 0 .8em}
+.wbwfp-rooms{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:14px}
+.wbwfp-rooms th,.wbwfp-rooms td{padding:8px 6px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:top}
+.wbwfp-rooms thead th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#64748b;border-bottom-width:2px}
+.wbwfp-rooms tbody th{font-weight:600}
+.wbwfp-360{display:inline-flex;align-items:center;gap:4px;margin-left:6px;padding:2px 8px;border-radius:999px;background:#ecfdf5;color:var(--wbwfp-accent);font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap}
+.wbwfp-360 svg{width:14px;height:14px}
+.wbwfp-360:hover{background:var(--wbwfp-accent);color:#fff}
+.wbwfp-dl{margin:0}
+.wbwfp-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;background:var(--wbwfp-accent);color:#fff!important;font-weight:600;text-decoration:none}
+.wbwfp-btn:hover{filter:brightness(1.08)}
+.wbwfp-acc{border:1px solid #e2e8f0;border-radius:12px;margin-bottom:10px;background:#fff;overflow:hidden}
+.wbwfp-acc summary{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 18px;cursor:pointer;font-weight:700;list-style:none}
+.wbwfp-acc summary::-webkit-details-marker{display:none}
+.wbwfp-acc summary::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s;margin-left:auto}
+.wbwfp-acc[open] summary::after{transform:rotate(225deg)}
+.wbwfp-acc summary small{font-weight:500;color:#64748b}
+.wbwfp-acc[open] summary{border-bottom:1px solid #e2e8f0}
+.wbwfp-acc .wbwfp-body{padding:16px 18px}
+.wbwfp-floor{margin-bottom:26px}
+.wbwfp-fname{margin:0 0 10px;font-size:1.1em}
+.wbwfp-note{padding:10px 14px;border:1px dashed #94a3b8;border-radius:8px;color:#475569}
+.wbwfp-section{margin:2em 0}
+
+/* zoom viewer */
+html.wbwfp-noscroll{overflow:hidden}
+.wbwfp-zv{position:fixed;inset:0;z-index:100000;background:#f8fafc;display:flex;flex-direction:column}
+.wbwfp-zv[hidden]{display:none}
+.wbwfp-zv-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:#fff;border-bottom:1px solid #e2e8f0}
+.wbwfp-zv-title{font-weight:700;color:#0f172a;padding-left:4px}
+.wbwfp-zv-tools{display:flex;gap:6px}
+.wbwfp-zv-tools button,.wbwfp-zv-tools a{display:flex;align-items:center;justify-content:center;width:42px;height:42px;padding:0;border:1px solid #e2e8f0;border-radius:10px;background:#fff;color:#0f172a;cursor:pointer}
+.wbwfp-zv-tools button:hover,.wbwfp-zv-tools a:hover{background:#0f172a;color:#fff}
+.wbwfp-zv-tools :focus-visible{outline:3px solid #0e7c66;outline-offset:2px}
+.wbwfp-zv-stage{flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:16px;touch-action:none}
+.wbwfp-zv-stage img{max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in;transition:transform .2s;user-select:none}
+.wbwfp-zv.is-zoomed img{cursor:grab;transition:none}
+
+@media (max-width:782px){
+	.wbwfp-body{grid-template-columns:1fr}
+	.wbwfp-nav{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}
+	.wbwfp-nav button{flex:0 0 auto}
+	.wbwfp-zv-title{font-size:14px}
+	.wbwfp-zv-tools button,.wbwfp-zv-tools a{width:38px;height:38px}
+}
+@container (max-width:720px){.wbwfp-body{grid-template-columns:1fr}}
+@media print{.wbwfp-nav,.wbwfp-dl,.wbwfp-badge{display:none!important}.wbwfp-panel[hidden]{display:block!important}}
