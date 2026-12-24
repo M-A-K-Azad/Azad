@@ -754,9 +754,10 @@ Download: https://webbuilderwordpress.com/free-plugins/
 
 ## 21. WBW Real Estate batch 3 – YouTube tutorial (1:48)
 
-File: `docs/videos/wbw-real-estate-3-tutorial.mp4` · Thumbnail: `docs/videos/wbw-real-estate-3-tutorial-thumbnail.jpg`
-Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-3-tutorial.mp4 and
+File: `docs/videos/wbw-real-estate-3-tutorial-narrated.mp4` · Thumbnail: `docs/videos/wbw-real-estate-3-tutorial-thumbnail.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-3-tutorial-narrated.mp4 and
 https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-3-tutorial-thumbnail.jpg
+Narrated version (24 Dec 2026): female voiceover and modern background music, with the narration in `docs/videos/wbw-real-estate-3-narration.txt`.
 
 **Title:** Agents, Leads, Viewings and Owner Listings – 4 FREE Real Estate Plugins for WordPress
 
@@ -776,21 +777,21 @@ Step-by-step tutorials:
 
 Chapters
 0:00 4 more free real estate plugins
-0:06 Get your free keys
-0:13 An agent directory
-0:20 A profile for every agent
-0:27 The right agent on each home
-0:34 Agents on phones
-0:40 Buy, rent or sell forms
-0:47 Every lead in one list
-0:54 Reply in one click
-1:01 Book a viewing in seconds
-1:07 Your opening hours
+0:07 Get your free keys
+0:17 An agent directory
+0:24 A profile for every agent
+0:32 The right agent on each home
+0:38 Agents on phones
+0:44 Buy, rent or sell forms
+0:50 Every lead in one list
+0:55 Reply in one click
+1:02 Book a viewing in seconds
+1:08 Your opening hours
 1:14 Confirm and remind
-1:20 Owners list their homes
-1:27 You approve each one
+1:22 Owners list their homes
+1:28 You approve each one
 1:34 The My Properties page
-1:41 Download free
+1:39 Download free
 
 All four work with the free WBW Property Manager. Each plugin activates with a free monthly key, and you get a reminder 5 days before it needs renewing.
 
@@ -866,11 +867,12 @@ Download: https://webbuilderwordpress.com/free-plugins/
 
 ---
 
-## 23. WBW Real Estate batch 4 – YouTube tutorial (2:01)
+## 23. WBW Real Estate batch 4 – YouTube tutorial (1:53)
 
-File: `docs/videos/wbw-real-estate-4-tutorial.mp4` · Thumbnail: `docs/videos/wbw-real-estate-4-tutorial-thumbnail.jpg`
-Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-4-tutorial.mp4 and
+File: `docs/videos/wbw-real-estate-4-tutorial-narrated.mp4` · Thumbnail: `docs/videos/wbw-real-estate-4-tutorial-thumbnail.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-4-tutorial-narrated.mp4 and
 https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-4-tutorial-thumbnail.jpg
+Narrated version (24 Dec 2026): female voiceover and modern background music, with the narration in `docs/videos/wbw-real-estate-4-narration.txt`.
 
 **Title:** Visitor Accounts, Chat, WhatsApp Buttons and Property Alerts – 4 FREE Real Estate Plugins for WordPress
 
@@ -891,22 +893,22 @@ Step-by-step tutorials:
 Chapters
 0:00 4 more free real estate plugins
 0:06 Get your free keys
-0:13 Sign up as buyer, owner or agent
-0:20 The My Account dashboard
-0:27 Accounts on phones
-0:33 Message the agent
-0:39 A real inbox
-0:46 Chat on any phone
-0:52 Moderate conversations
+0:15 Sign up as buyer, owner or agent
+0:21 The My Account dashboard
+0:29 Accounts on phones
+0:34 Message the agent
+0:40 A real inbox
+0:47 Chat on any phone
+0:53 Moderate conversations
 0:59 WhatsApp, call or email
-1:06 A contact bar on phones
-1:12 Call me back form
-1:19 See which buttons work
-1:26 Save this search
-1:33 New homes by email
-1:40 Price drop alerts
-1:46 Visitors manage alerts
-1:53 Download free
+1:05 A contact bar on phones
+1:10 Call me back form
+1:16 See which buttons work
+1:20 Save this search
+1:26 New homes by email
+1:31 Price drop alerts
+1:37 Visitors manage alerts
+1:43 Download free
 
 All four work with the free WBW Property Manager. Each plugin activates with a free monthly key, and you get a reminder 5 days before it needs renewing.
 
@@ -981,11 +983,12 @@ Each comes with a step-by-step tutorial and a free monthly key: https://webbuild
 
 ---
 
-## 25. WBW Real Estate batch 5 – YouTube tutorial (2:01)
+## 25. WBW Real Estate batch 5 – YouTube tutorial (1:51)
 
-File: `docs/videos/wbw-real-estate-5-tutorial.mp4` · Thumbnail: `docs/videos/wbw-real-estate-5-tutorial-thumbnail.jpg`
-Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-5-tutorial.mp4 and
+File: `docs/videos/wbw-real-estate-5-tutorial-narrated.mp4` · Thumbnail: `docs/videos/wbw-real-estate-5-tutorial-thumbnail.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-5-tutorial-narrated.mp4 and
 https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-5-tutorial-thumbnail.jpg
+Narrated version (24 Dec 2026): female voiceover and modern background music, with the narration in `docs/videos/wbw-real-estate-5-narration.txt`.
 
 **Title:** Photo Gallery, 360° Virtual Tours, Floor Plans and Reviews – 4 FREE Real Estate Plugins for WordPress
 
@@ -1006,22 +1009,22 @@ Step-by-step tutorials:
 Chapters
 0:00 4 more free real estate plugins
 0:06 Get your free keys
-0:13 Photos that sell
-0:20 Full-screen lightbox
-0:27 Before and after slider
-0:33 Organise the gallery
-0:39 Walk through in 360°
-0:46 Room to room
+0:15 Photos that sell
+0:23 Full-screen lightbox
+0:29 Before and after slider
+0:34 Organise the gallery
+0:40 Walk through in 360°
+0:47 Room to room
 0:52 Tours on phones
-0:59 Build a tour in minutes
-1:06 Every floor in tabs
-1:12 Zoom into the plan
-1:19 Floor plans on mobile
-1:26 Ratings for agents
-1:33 An easy review form
-1:40 Testimonials anywhere
-1:46 Ask clients for a review
-1:53 Download free
+0:58 Build a tour in minutes
+1:04 Every floor in tabs
+1:10 Zoom into the plan
+1:15 Floor plans on mobile
+1:20 Ratings for agents
+1:27 An easy review form
+1:32 Testimonials anywhere
+1:37 Ask clients for a review
+1:42 Download free
 
 All four work with the free WBW Property Manager. Each plugin activates with a free monthly key, and you get a reminder 5 days before it needs renewing.
 
@@ -1102,11 +1105,12 @@ Tutorials + free downloads: https://webbuilderwordpress.com/wbw-payments-plugin/
 
 ---
 
-## 27. WBW Real Estate batch 6 – YouTube tutorial (2:03)
+## 27. WBW Real Estate batch 6 – YouTube tutorial (2:00)
 
-File: `docs/videos/wbw-real-estate-6-tutorial.mp4` · Thumbnail: `docs/videos/wbw-real-estate-6-tutorial-thumbnail.jpg`
-Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-6-tutorial.mp4 and
+File: `docs/videos/wbw-real-estate-6-tutorial-narrated.mp4` · Thumbnail: `docs/videos/wbw-real-estate-6-tutorial-thumbnail.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-6-tutorial-narrated.mp4 and
 https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-6-tutorial-thumbnail.jpg
+Narrated version (24 Dec 2026): female voiceover and modern background music, with the narration in `docs/videos/wbw-real-estate-6-narration.txt`.
 
 **Title:** Payments, Membership Plans, Featured Listings and ROI Calculator – 4 FREE Real Estate Plugins for WordPress
 
@@ -1126,24 +1130,24 @@ Step-by-step tutorials:
 
 Chapters
 0:00 Earn money from your property site
-0:06 Get your free keys
-0:12 A checkout that works
-0:19 bKash and bank transfer
-0:25 Every payment in one place
-0:32 Invoices and receipts
-0:38 Plans for agents and owners
-0:44 Set your own limits
-0:51 Members see their plan
-0:57 Manage members
-1:04 Featured homes on top
-1:10 Owners pay to feature
-1:16 Control every spot
-1:23 Your prices and rules
-1:29 Is it a good investment?
-1:36 With or without a loan
-1:42 On every property page
-1:48 Clear on phones
-1:55 Download free
+0:05 Get your free keys
+0:15 A checkout that works
+0:22 bKash and bank transfer
+0:31 Every payment in one place
+0:36 Invoices and receipts
+0:43 Plans for agents and owners
+0:51 Set your own limits
+0:56 Members see their plan
+1:02 Manage members
+1:07 Featured homes on top
+1:13 Owners pay to feature
+1:18 Control every spot
+1:24 Your prices and rules
+1:28 Is it a good investment?
+1:35 With or without a loan
+1:41 On every property page
+1:46 Clear on phones
+1:50 Download free
 
 All four work with the free WBW Property Manager. Each plugin activates with a free monthly key, and you get a reminder 5 days before it needs renewing.
 
