@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '11';
+	const DB_VERSION = '12';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -137,6 +137,7 @@ class WBWLM_Store {
 			'wbw-ev-charging-calculator' => array( 'WBW EV Charging Cost Calculator Plugin', 'plugin', '/wbw-ev-charging-calculator-plugin/' ),
 			'wbw-fuel-vs-ev-savings' => array( 'WBW Fuel vs EV Savings Calculator Plugin', 'plugin', '/wbw-fuel-vs-ev-savings-plugin/' ),
 			'wbw-car-depreciation' => array( 'WBW Car Depreciation Calculator Plugin', 'plugin', '/wbw-car-depreciation-plugin/' ),
+			'wbw-car-ownership-cost' => array( 'WBW Total Car Ownership Cost Calculator Plugin', 'plugin', '/wbw-car-ownership-cost-plugin/' ),
 		);
 		$out  = array();
 		foreach ( $list as $slug => $p ) {

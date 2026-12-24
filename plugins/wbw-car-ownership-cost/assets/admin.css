@@ -1,0 +1,33 @@
+/* Settings → Car Ownership Cost */
+.wbwoc-admin{max-width:1240px}
+.wbwoc-admin hr.wp-header-end{border:0;margin:0}
+.wbwoc-admin [hidden]{display:none!important}
+.wbwoc-hero{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:18px 0 16px;padding:22px 26px;border-radius:16px;color:#fff;background:linear-gradient(110deg,#111827 0 72%,#be185d 72% 100%)}
+.wbwoc-logo{display:grid;place-items:center;width:60px;height:60px;border-radius:14px;background:#fff;color:#111827;font:800 19px/1 system-ui,sans-serif}
+.wbwoc-hero-t{flex:1;min-width:240px}
+.wbwoc-hero h1{margin:0 0 4px;padding:0;color:#fff;font-size:24px;font-weight:700}
+.wbwoc-hero p{margin:0;font-size:14px;color:#e5e7eb}
+.wbwoc-ver{font-size:13px;font-weight:500;color:#d1d5db}
+.wbwoc-pill{padding:7px 14px;border-radius:99px;background:#fff;color:#111827;font-weight:600;text-decoration:none}
+.wbwoc-pill:hover,.wbwoc-pill:focus{color:#be185d}
+.wbwoc-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid #c3c4c7}
+.wbwoc-tabs a{margin-bottom:-1px;padding:11px 16px;border:1px solid transparent;border-radius:10px 10px 0 0;color:#50575e;font-size:14px;font-weight:600;text-decoration:none}
+.wbwoc-tabs a:hover{color:#be185d}
+.wbwoc-tabs a.is-active{border-color:#c3c4c7 #c3c4c7 #fff;background:#fff;color:#be185d}
+.wbwoc-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start;padding:20px 26px 26px;border:1px solid #c3c4c7;border-top:0;border-radius:0 0 14px 14px;background:#fff}
+.wbwoc-save{margin-top:18px;padding-top:16px;border-top:1px solid #dcdcde}
+.wbwoc-checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 14px}
+.wbwoc-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwoc-presets i{display:inline-block;width:26px;height:14px;margin-right:8px;border-radius:4px;vertical-align:-2px}
+.wbwoc-admin .wbwoc-contrast{padding:10px 12px}
+.wbwoc-preview{position:sticky;top:48px}
+.wbwoc-preview h2{margin:6px 0 0}
+.wbwoc-preview .description{margin:4px 0 14px}
+.wbwoc-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 26px;margin:8px 0 20px 18px}
+.wbwoc-steps li::marker{font-weight:700;color:#be185d}
+.wbwoc-steps h3{margin:0 0 4px;font-size:14px}
+.wbwoc-steps p{margin:0 0 10px}
+.wbwoc-main pre{margin:0 0 10px;padding:12px 14px;border-radius:8px;background:#f0f0f1;white-space:pre-wrap;overflow-wrap:anywhere}
+@media (max-width:1100px){.wbwoc-body{grid-template-columns:minmax(0,1fr);padding:14px}.wbwoc-preview{position:static}}
+.wbwoc-admin .form-table input.small-text{width:110px}
+.wbwoc-admin .form-table select{padding-right:30px}
