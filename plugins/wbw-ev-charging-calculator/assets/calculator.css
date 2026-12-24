@@ -1,0 +1,69 @@
+/* WBW EV Charging Cost Calculator. Everything is scoped to .wbwev; the layout follows the space it gets, not the screen. */
+.wbwev{container-type:inline-size;margin:0 0 28px;color:var(--wbwev-t)}
+.wbwev,.wbwev *,.wbwev *::before{box-sizing:border-box}
+.wbwev [hidden]{display:none!important}
+.wbwev-card{--line:color-mix(in srgb,var(--wbwev-t) 16%,var(--wbwev-bg));--soft:color-mix(in srgb,var(--wbwev-t) 72%,var(--wbwev-bg));--field:color-mix(in srgb,var(--wbwev-t) 45%,var(--wbwev-bg));padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--wbwev-bg);font-size:16px;line-height:1.45}
+.wbwev-head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin:0 0 20px}
+.wbwev .wbwev-title{margin:0;padding:0;font-size:22px;line-height:1.2;font-weight:700;color:inherit}
+.wbwev-currency{display:flex;min-width:0;max-width:100%;align-items:center;gap:8px;font-size:14px}
+.wbwev .wbwev-currency label{margin:0;color:var(--soft);font-weight:500}
+.wbwev .wbwev-currency select{flex:0 1 190px;width:auto;min-width:0;appearance:auto;max-width:190px;height:44px;margin:0;padding:0 8px;border:1px solid var(--field);border-radius:10px;background:var(--wbwev-bg);color:inherit;font:inherit}
+.wbwev-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wbwev-field{margin:0 0 16px}
+.wbwev .wbwev-field>label{display:block;margin:0 0 6px;color:inherit;font-size:15px;font-weight:600}
+.wbwev-input{display:flex;align-items:stretch;height:48px;border:1px solid var(--field);border-radius:10px;background:var(--wbwev-bg);overflow:hidden}
+.wbwev-input:focus-within{border-color:var(--wbwev-a);box-shadow:0 0 0 2px var(--wbwev-a)}
+.wbwev-input:has([aria-invalid]){border-color:#b42318}
+.wbwev .wbwev-input input{flex:1;min-width:0;width:auto;height:100%;margin:0;padding:0 12px;border:0;border-radius:0;outline:0;box-shadow:none;background:transparent;color:inherit;font:inherit;font-size:17px;font-variant-numeric:tabular-nums}
+.wbwev-unit{display:grid;place-items:center;padding:0 0 0 12px;color:var(--soft)}
+.wbwev .wbwev-input input+.wbwev-unit{padding:0 14px 0 0}
+.wbwev .wbwev-input select{flex:none;appearance:auto;width:auto;height:100%;margin:0;padding:0 8px;border:0;border-left:1px solid var(--line);border-radius:0;outline:0;box-shadow:none;background:color-mix(in srgb,var(--wbwev-t) 5%,var(--wbwev-bg));color:inherit;font:inherit;font-size:15px}
+.wbwev .wbwev-input select:focus-visible{outline:2px solid var(--wbwev-a);outline-offset:-3px}
+.wbwev .wbwev-err{margin:6px 0 0;padding:4px 8px;border-radius:6px;background:#fef3f2;color:#b42318;font-size:14px}
+.wbwev .wbwev-input.is-pick select{flex:1;min-width:0;width:100%;max-width:none;padding:0 10px;border:0;background:transparent;font-size:17px}
+.wbwev-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(190px,50% - 7px),1fr));gap:0 14px;align-items:start}
+.wbwev-two.is-short{grid-template-columns:repeat(2,minmax(0,1fr))}
+.wbwev .wbwev-field small{color:var(--soft);font-size:14px;font-weight:400}
+.wbwev-actions,.wbwev-tools{display:flex;flex-wrap:wrap;gap:10px}
+.wbwev .wbwev-btn{min-height:46px;margin:0;padding:0 20px;border:1px solid var(--wbwev-a);border-radius:10px;background:var(--wbwev-a);color:var(--wbwev-ai);font:inherit;font-weight:600;line-height:1.2;text-transform:none;letter-spacing:normal;box-shadow:none;cursor:pointer}
+.wbwev .wbwev-btn:hover{filter:brightness(.92)}
+.wbwev .wbwev-btn.is-quiet{border-color:var(--field);background:var(--wbwev-bg);color:inherit}
+.wbwev .wbwev-btn:focus-visible,.wbwev-out:focus-visible,.wbwev .wbwev-currency select:focus-visible{outline:2px solid var(--wbwev-a);outline-offset:2px}
+.wbwev .wbwev-btn:disabled{opacity:.5;cursor:not-allowed}
+.wbwev-actions .wbwev-btn:first-child{flex:1}
+.wbwev-out{align-self:start;padding:14px;border-radius:14px;background:color-mix(in srgb,var(--wbwev-a) 7%,var(--wbwev-bg))}
+.wbwev-out:focus{outline:0}
+.wbwev-main-cost{padding:20px;border-radius:12px;background:var(--wbwev-a);color:var(--wbwev-ai);text-align:center}
+.wbwev-main-cost span{display:block;min-height:1.45em;font-size:15px}
+.wbwev-main-cost strong{display:block;font-size:clamp(28px,11cqi,46px);line-height:1.15;font-weight:750;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wbwev .wbwev-warn{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:#fff4e5;color:#7a2e0e;font-size:14px}
+.wbwev .wbwev-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0 0;padding:0}
+.wbwev-tiles>div{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--wbwev-bg)}
+.wbwev .wbwev-tiles dt{margin:0;padding:0;font-size:14px;font-weight:400;color:var(--soft)}
+.wbwev .wbwev-tiles dd{margin:2px 0 0;padding:0;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wbwev-battery{margin:14px 0 0}
+.wbwev-battery div{position:relative;display:flex;height:34px;margin-right:9px;padding:3px;border:2px solid var(--field);border-radius:9px;background:var(--wbwev-bg)}
+.wbwev-battery div::after{content:"";position:absolute;right:-9px;top:8px;bottom:8px;width:5px;border-radius:0 3px 3px 0;background:var(--field)}
+.wbwev-battery i{display:block;width:0;height:100%;background:var(--field);transition:width .3s ease-out}
+.wbwev-battery i:first-child{border-radius:4px 0 0 4px}
+.wbwev-battery i+i{border-radius:0 4px 4px 0;background:repeating-linear-gradient(115deg,var(--wbwev-a) 0 12px,color-mix(in srgb,var(--wbwev-a) 78%,var(--wbwev-bg)) 12px 20px)}
+.wbwev .wbwev-battery p{min-height:1.45em;margin:5px 0 0;text-align:center;font-weight:600;font-size:14px;color:var(--soft)}
+.wbwev .wbwev-session{margin:12px 0 0;padding:10px 12px;border:1px solid var(--line);border-left:4px solid var(--wbwev-a);border-radius:8px;background:var(--wbwev-bg);font-size:15px}
+.wbwev .wbwev-sum{margin:14px 0 0;padding:0}
+.wbwev-sum>div{display:flex;flex-wrap:wrap;gap:0 16px;justify-content:space-between;padding:9px 0;border-top:1px solid var(--line)}
+.wbwev .wbwev-sum dt{margin:0;padding:0;font-size:15px;font-weight:400;color:var(--soft)}
+.wbwev .wbwev-sum dd{margin:0 0 0 auto;padding:0;font-weight:600;font-variant-numeric:tabular-nums}
+.wbwev-tools{margin-top:20px}
+.wbwev .wbwev-note{margin:18px 0 0;font-size:14px;color:var(--soft)}
+.wbwev-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@container (max-width:419px){
+	.wbwev-card{padding:14px}
+	.wbwev-out{padding:10px}
+	.wbwev-tools .wbwev-btn{flex:1 1 100%}
+}
+@container (min-width:680px){
+	.wbwev-card{padding:28px}
+	.wbwev-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+	.wbwev-out{padding:18px}
+}
+@media (prefers-reduced-motion:reduce){.wbwev-battery i{transition:none}}
