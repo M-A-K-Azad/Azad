@@ -60,14 +60,14 @@ All four need a free WBW key (Settings → WBW Licenses). Activating them deacti
    https://tiktok.com/@webbuilderwp/video/7721300298538519829. Pinterest board "Free WordPress Plugins", through Metricool, with
    the tutorial thumbnails: Footer Builder pin https://www.pinterest.es/pin/682084306118107974; Header Builder pin
    https://www.pinterest.es/pin/682084306118108005. Not posted: X (no connector has an
-   X account) and the Footer Builder Short on YouTube (daily upload limit; retry scheduled for 00:15 PT on Dec 21).
+   X account).
 5. The YouTube tutorial is published at https://www.youtube.com/watch?v=6AnIBlg5ixY (public, custom thumbnail) and embedded
    on page 747. The tutorial is also posted as a native video on the "Web Builder WordPress" LinkedIn page.
-   Not yet posted: the Short (`docs/videos/wbw-footer-builder-short.mp4`, no sound), because Windsor's free plan allows
-   one YouTube upload a day. On the "Web Builder WordPress" Facebook Page: the tutorial as a video post with the English caption,
+   The Short is on YouTube at https://www.youtube.com/watch?v=GsF1MS07LAk (posted through Buffer on Dec 23, because
+   Windsor's free plan allows one YouTube upload a day). On the "Web Builder WordPress" Facebook Page: the tutorial as a video post with the English caption,
    and the Short as a Reel with the Bangla caption. On Instagram (@webbuilderwordpress): the Short as two Reels, one with
    the English caption and one with the Bangla caption. On Threads: the section 19 caption with the tutorial thumbnail.
-   Not yet posted: the X and Pinterest captions in VIDEO-PROMPTS.md section 19.
+   Not yet posted: the X caption in VIDEO-PROMPTS.md section 19.
 
 ## Media
 
