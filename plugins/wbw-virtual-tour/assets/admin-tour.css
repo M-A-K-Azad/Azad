@@ -1,0 +1,33 @@
+/* WBW Virtual Property Tour – editor */
+.wbwvt-modes{display:flex;flex-wrap:wrap;gap:8px 22px;margin:4px 0 14px}
+.wbwvt-ed-embed,.wbwvt-ed-video,.wbwvt-ed-pano{display:none}
+.wbwvt-ed[data-mode="embed"] .wbwvt-ed-embed,.wbwvt-ed[data-mode="video"] .wbwvt-ed-video,.wbwvt-ed[data-mode="panorama"] .wbwvt-ed-pano{display:block}
+.wbwvt-ed-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.wbwvt-ed-grid{display:grid;grid-template-columns:280px minmax(0,1fr);gap:16px;align-items:start}
+.wbwvt-ed-rooms{margin:0;padding:0;list-style:none;display:grid;gap:8px;max-height:560px;overflow:auto}
+.wbwvt-ed-rooms li{display:grid;grid-template-columns:76px 1fr;gap:8px;margin:0;padding:6px;border:2px solid #dcdcde;border-radius:8px;background:#fff}
+.wbwvt-ed-rooms li.is-cur{border-color:#2271b1;background:#f0f6fc}
+.wbwvt-ed-rooms li.wbwvt-ed-empty{display:block;color:#646970;border-style:dashed}
+.wbwvt-ed-pick{padding:0;border:0;background:none;cursor:pointer}
+.wbwvt-ed-pick img{display:block;width:76px;height:56px;object-fit:cover;border-radius:5px}
+.wbwvt-ed-title{width:100%}
+.wbwvt-ed-rooms code{display:block;font-size:11px;margin:3px 0;background:none;padding:0;color:#646970}
+.wbwvt-ed-row{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px}
+.wbwvt-ed-row .button-link{font-size:12px}
+.wbwvt-ed-row .wbwvt-ed-del{color:#b32d2e}
+.wbwvt-ed-warn{display:block;color:#996800;font-size:12px;font-style:normal;margin-bottom:3px}
+.wbwvt-ed-tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.wbwvt-ed-view{position:relative;height:400px;border-radius:10px;overflow:hidden;background:#1d2327;margin:0}
+.wbwvt-ed-pnlm{position:absolute;inset:0}
+.wbwvt-ed-cross{position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.4);pointer-events:none;z-index:3}
+.wbwvt-ed-cross::after{content:"";position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px 0 0 -2px;border-radius:50%;background:#fff}
+.wbwvt-ed-msg{min-height:1em;margin:6px 0;color:#00a32a;font-weight:600}
+.wbwvt-ed-spots{margin:0;padding:0;list-style:none}
+.wbwvt-ed-spots li{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 0;border-bottom:1px solid #f0f0f1}
+.wbwvt-ed-spots li.wbwvt-ed-empty{color:#646970;border:0}
+.wbwvt-ed-spots input{flex:1;min-width:160px}
+.wbwvt-ed-spot-del{color:#b32d2e}
+.wbwvt-ed-k{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#fff;border:1px solid #c3c4c7;font:700 12px/1 Georgia,serif}
+.wbwvt-ed-k.is-door{background:#0e7c66;border-color:#0e7c66;color:#fff;font-family:inherit}
+.wbwvt-ed-view .wbwvt-spot-dot{font-size:18px}
+@media (max-width:1100px){.wbwvt-ed-grid{grid-template-columns:1fr}.wbwvt-ed-view{height:320px}}

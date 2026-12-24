@@ -1,0 +1,32 @@
+/* WBW Property Appointment Booking – admin */
+.wbwbk-badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.5;white-space:nowrap;background:#fef3c7;color:#92400e}
+.wbwbk-badge.is-confirmed{background:#dcfce7;color:#166534}
+.wbwbk-badge.is-completed{background:#e0f2fe;color:#075985}
+.wbwbk-badge.is-cancelled{background:#f1f5f9;color:#64748b}
+.post-type-wbw_booking .column-wbwbk_when{width:120px}
+.post-type-wbw_booking .column-wbwbk_status{width:110px}
+.wbwbk-when.is-past{color:#64748b;font-weight:400}
+.wbwbk-soon{color:#b45309;font-weight:600}
+.wbwbk-red{color:#b32d2e}
+.wbwbk-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px}
+.wbwbk-fields p{margin:6px 0}
+.wbwbk-fields .is-wide{grid-column:1/-1}
+.wbwbk-fields label{display:block;font-weight:600;margin-bottom:4px}
+.wbwbk-fields input,.wbwbk-fields select,.wbwbk-fields textarea{width:100%;max-width:none}
+.wbwbk-reply{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.wbwbk-reply .wbwbk-wa{background:#25d366;border-color:#1faa52;color:#fff}
+.wbwbk-big{margin:0 0 10px;font-size:15px;font-weight:700;color:#0e7c66}
+.wbwbk-save{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px -12px -12px;padding:12px;border-top:1px solid #dcdcde;background:#f6f7f7}
+.wbwbk-save .submitdelete{color:#b32d2e}
+.wbwbk-notes{margin:0;padding:0;list-style:none}
+.wbwbk-notes li{margin:0 0 8px;padding:10px 12px;border-left:3px solid #0e7c66;background:#f6f7f7;border-radius:0 6px 6px 0}
+.wbwbk-notes small{display:block;margin-top:4px;color:#64748b}
+.wbwbk-days-pick{display:flex;flex-wrap:wrap;gap:6px 14px}
+.wbwbk-dash{margin:0;padding:0;list-style:none}
+.wbwbk-dash li{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid #f0f0f1}
+.wbwbk-dash li>span:nth-child(2){flex:1}
+.wbwbk-dash small{color:#64748b}
+.wbwbk-dash-d{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:#ecfdf5;color:#0e7c66;font-size:11px;text-transform:uppercase;line-height:1.1}
+.wbwbk-dash-d b{font-size:18px}
+.wbwbk-week{display:flex;flex-wrap:wrap;gap:6px 16px}
+@media (max-width:782px){.wbwbk-fields{grid-template-columns:1fr}}

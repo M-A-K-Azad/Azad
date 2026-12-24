@@ -329,7 +329,7 @@ class WBW_Smart_Cart_Admin {
 
 			<h3><?php esc_html_e( 'Questions', 'wbw-smart-cart' ); ?></h3>
 			<p><strong><?php esc_html_e( 'I still see my theme’s buttons.', 'wbw-smart-cart' ); ?></strong> <?php esc_html_e( 'Check that the free key is active, then clear your cache. If one area must keep its own buttons, add its CSS selector under General → “Leave these areas alone”.', 'wbw-smart-cart' ); ?></p>
-			<p><strong><?php esc_html_e( 'What if the key expires?', 'wbw-smart-cart' ); ?></strong> <?php esc_html_e( 'Nothing breaks. After a 7-day grace period your store simply shows its normal WooCommerce buttons again until you renew for free.', 'wbw-smart-cart' ); ?></p>
+			<p><strong><?php esc_html_e( 'What if the key expires?', 'wbw-smart-cart' ); ?></strong> <?php esc_html_e( 'You get a reminder 5 days before. If you do not get a new key in time, WBW Smart Cart is disabled automatically and your store shows its normal WooCommerce buttons until you add a new key.', 'wbw-smart-cart' ); ?></p>
 			<p><a class="button button-hero" href="<?php echo esc_url( $tutorial ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Full tutorial with screenshots →', 'wbw-smart-cart' ); ?></a></p>
 		</div>
 		<?php

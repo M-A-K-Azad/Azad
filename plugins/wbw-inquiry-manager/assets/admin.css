@@ -1,0 +1,29 @@
+/* WBW Property Inquiry Manager – admin */
+.wbwiq-badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600;line-height:1.5;background:#eef2f7;color:#334155;white-space:nowrap}
+.wbwiq-badge.is-new{background:#dbeafe;color:#1e40af}
+.wbwiq-badge.is-contacted{background:#e0f2fe;color:#075985}
+.wbwiq-badge.is-viewing{background:#fef3c7;color:#92400e}
+.wbwiq-badge.is-negotiating{background:#ede9fe;color:#5b21b6}
+.wbwiq-badge.is-won{background:#dcfce7;color:#166534}
+.wbwiq-badge.is-lost{background:#f1f5f9;color:#64748b}
+.wbwiq-mute{color:#64748b}
+.post-type-wbw_inquiry .column-wbwiq_status{width:110px}
+.post-type-wbw_inquiry .column-wbwiq_date{width:150px}
+.wbwiq-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px}
+.wbwiq-fields p{margin:6px 0}
+.wbwiq-fields .is-wide{grid-column:1/-1}
+.wbwiq-fields label{display:block;font-weight:600;margin-bottom:4px}
+.wbwiq-fields input,.wbwiq-fields select,.wbwiq-fields textarea{width:100%;max-width:none}
+.wbwiq-save{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px -12px -12px;padding:12px;border-top:1px solid #dcdcde;background:#f6f7f7}
+.wbwiq-save .submitdelete{color:#b32d2e}
+.wbwiq-reply{display:flex;flex-wrap:wrap;gap:6px}
+.wbwiq-reply .wbwiq-wa{background:#25d366;border-color:#1faa52;color:#fff}
+.wbwiq-notes{margin:0;padding:0;list-style:none}
+.wbwiq-notes li{margin:0 0 8px;padding:10px 12px;border-left:3px solid #2271b1;background:#f6f7f7;border-radius:0 6px 6px 0}
+.wbwiq-notes small{display:block;margin-top:4px;color:#64748b}
+.wbwiq-dash{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 12px;padding:0;list-style:none}
+.wbwiq-dash a{display:block;padding:10px;border:1px solid #dcdcde;border-radius:8px;text-decoration:none;text-align:center;color:#334155}
+.wbwiq-dash b{display:block;font-size:22px;color:#0e7c66}
+.wbwiq-dash-list li{margin:0 0 6px}
+.wbwiq-dash-list span{color:#64748b}
+@media (max-width:782px){.wbwiq-fields{grid-template-columns:1fr}}

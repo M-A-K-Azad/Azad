@@ -1,0 +1,25 @@
+/* WBW Property Manager – basic front end (Listings / Details Pro add more). */
+.wbwpm-grid{display:grid;grid-template-columns:repeat(var(--wbw-cols,3),minmax(0,1fr));gap:24px;margin:0 0 24px}
+.wbwpm-card{background:#fff;border:1px solid #e6e9ef;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.wbwpm-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(15,42,61,.45)}
+.wbwpm-card-img{position:relative;display:block;aspect-ratio:4/3;background:#eef1f4;overflow:hidden}
+.wbwpm-card-img img{width:100%;height:100%;object-fit:cover;display:block}
+.wbwpm-ph{display:block;width:100%;height:100%;background:linear-gradient(135deg,#e3ece9,#f4f7f6)}
+.wbwpm-badge{position:absolute;left:12px;top:12px;background:var(--wbw-accent,#0e7c66);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px}
+.wbwpm-card-body{padding:16px 18px 18px}
+.wbwpm-price{color:var(--wbw-accent,#0e7c66);font-weight:800;font-size:1.15em;margin:0 0 4px}
+.wbwpm-title{font-size:1.05em;line-height:1.35;margin:0 0 6px}
+.wbwpm-title a{color:inherit;text-decoration:none}
+.wbwpm-loc,.wbwpm-facts{margin:0 0 4px;color:#5f6b76;font-size:.9em}
+.wbwpm-pages{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.wbwpm-pages .page-numbers{padding:6px 12px;border-radius:8px;border:1px solid #e6e9ef;text-decoration:none}
+.wbwpm-pages .current{background:var(--wbw-accent,#0e7c66);color:#fff;border-color:transparent}
+.wbwpm-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;margin:20px 0}
+.wbwpm-gal img{width:100%;height:120px;object-fit:cover;border-radius:10px;display:block}
+.wbwpm-specs{width:100%;border-collapse:collapse;margin:20px 0}
+.wbwpm-specs th,.wbwpm-specs td{padding:9px 12px;border-bottom:1px solid #e6e9ef;text-align:left}
+.wbwpm-specs th{width:40%;color:#5f6b76;font-weight:600}
+.wbwpm-amen{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 20px;padding:0}
+.wbwpm-amen li{padding:5px 12px;border-radius:99px;background:#eef7f4;color:#0e7c66;font-size:.9em}
+@media (max-width:900px){.wbwpm-grid{grid-template-columns:repeat(min(2,var(--wbw-cols,3)),minmax(0,1fr))}}
+@media (max-width:600px){.wbwpm-grid{grid-template-columns:1fr}}
