@@ -3,7 +3,7 @@
  * Plugin Name:       WBW License Manager
  * Plugin URI:        https://webbuilderwordpress.com/get-license-key/
  * Description:       Issues and checks the license keys of every WebBuilderWordPress theme, template and plugin. You choose how long a key is valid (per product), the grace period and the reminder emails. Adds a searchable product picker to the key form. Takes over the /wp-json/wbw/v1/check API from the old WBW License Server and moves its keys over automatically. Install ONLY on webbuilderwordpress.com.
- * Version:           1.0.9
+ * Version:           1.0.10
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWLM_VERSION', '1.0.9' );
+define( 'WBWLM_VERSION', '1.0.10' );
 define( 'WBWLM_FILE', __FILE__ );
 define( 'WBWLM_DIR', plugin_dir_path( __FILE__ ) );
 define( 'WBWLM_URL', plugin_dir_url( __FILE__ ) );
