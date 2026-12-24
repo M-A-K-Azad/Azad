@@ -8,7 +8,7 @@ plugins. Code Snippet is rebuilt from Premium Code Snippet.
 | WBW Smart Cart 1.1.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | webbuilderwordpress.com/?page_id=688 |
 | WBW Orbit Search 2.1.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | webbuilderwordpress.com/?page_id=689 |
 | WBW Code Snippet 1.0.0 | `plugins/wbw-code-snippet/` | `dist/wbw-code-snippet.zip` | webbuilderwordpress.com/wbw-code-snippet-plugin/ |
-| WBW Auto Loan and EMI Calculator 1.0.0 | `plugins/wbw-auto-loan-calculator/` | `dist/wbw-auto-loan-calculator.zip` | Not published yet: `docs/landing-pages/` |
+| WBW Auto Loan and EMI Calculator 1.0.0 | `plugins/wbw-auto-loan-calculator/` | `dist/wbw-auto-loan-calculator.zip` | webbuilderwordpress.com/wbw-auto-loan-calculator-plugin/ |
 
 ## What's new
 
@@ -43,9 +43,14 @@ The first three need a free WBW key (Settings → WBW Licenses). Activating them
 
 ### WBW Auto Loan and EMI Calculator
 
-1. **WBW License Manager**: add the product `wbw-auto-loan-calculator` (WBW Auto Loan and EMI Calculator Plugin), one month.
-2. **WBW Product Files**: add `dist/wbw-auto-loan-calculator.zip` so `/downloads/wbw-auto-loan-calculator.zip` works.
-3. Publish the landing page from `docs/landing-pages/` with its featured image, and add its card to the Free WordPress Plugins page.
+Live since 24 Dec 2026: download, key form entry, landing page (page 1368) and Free Plugins card.
+
+## How a new plugin is published
+
+1. Put the ZIP in `site-tools/wbw-product-files/files/` together with **every** ZIP already served there, raise its version, upload it (WBW Product Files).
+2. Publish the landing page with a featured image and an excerpt.
+3. Add the product to `seed_products()` in `site-tools/wbw-license-manager/`, raise `DB_VERSION` and the plugin version, upload it. The key form and the Free Plugins card then show it.
+4. Check the download, the key form, the page and the card on the live site.
 
 ## Media
 
