@@ -39,6 +39,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Fuel Cost Calculator | 1.0.0 | `plugins/wbw-fuel-cost-calculator/` | `dist/wbw-fuel-cost-calculator.zip` | /wbw-fuel-cost-calculator-plugin/ |
 | WBW EV Charging Cost Calculator | 1.0.0 | `plugins/wbw-ev-charging-calculator/` | `dist/wbw-ev-charging-calculator.zip` | /wbw-ev-charging-calculator-plugin/ |
 | WBW Fuel vs EV Savings Calculator | 1.0.0 | `plugins/wbw-fuel-vs-ev-savings/` | `dist/wbw-fuel-vs-ev-savings.zip` | /wbw-fuel-vs-ev-savings-plugin/ |
+| WBW Car Depreciation Calculator | 1.0.0 | `plugins/wbw-car-depreciation/` | `dist/wbw-car-depreciation.zip` | /wbw-car-depreciation-plugin/ |
 
 All real-estate plugins except the Mortgage and EMI Calculator and Contact Buttons need an active Property Manager key.
 Those two work on their own and join in when Property Manager is active.
@@ -83,7 +84,7 @@ All products ship the same client, `inc/class-wbw-license-client.php` (v1.1.0). 
 Before publishing, check on the live site which versions of the two site tools are installed. If they are newer than the copies
 here, another branch published last: merge that branch first.
 
-Automotive plan: 4 of the 39 plugins are done (Auto Loan and EMI Calculator, Fuel Cost Calculator, EV Charging Cost Calculator, Fuel vs EV Savings Calculator).
+Automotive plan: 5 of the 39 plugins are done (Auto Loan and EMI Calculator, Fuel Cost Calculator, EV Charging Cost Calculator, Fuel vs EV Savings Calculator, Car Depreciation Calculator).
 Featured images are 1200 × 630 (the shape of the product cards), so nothing is cropped.
 
 ## Videos and social
