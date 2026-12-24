@@ -110,8 +110,9 @@ Featured images are 1200 × 630 (the shape of the product cards), so nothing is 
 ## Videos and social
 
 - YouTube tutorial (batch 1): https://www.youtube.com/watch?v=yEAHT7d7Yxw (uploaded 23 Dec 2026, linked on the Free
-  Plugins page). The batch-2 tutorial goes up on the next free daily upload slot, with the text in `VIDEO-PROMPTS.md`
-  section 19.
+  Plugins page).
+- YouTube tutorial (batch 2): https://www.youtube.com/watch?v=5_oTKObxZ4Y (uploaded 24 Dec 2026). Batches 3–6 go up
+  one a day on 25–28 Dec, with the text in `VIDEO-PROMPTS.md` sections 21, 23, 25 and 27.
 - TikTok: post `docs/videos/wbw-real-estate-short.mp4` in the TikTok app (the API refuses our domain's URLs).
 
 ## Media

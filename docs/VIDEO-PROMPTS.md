@@ -564,7 +564,7 @@ highlight word, real screenshots in a phone frame, gentle zoom, soft synth music
 
 ### Posted 21 Dec 2026
 - Facebook Reel (Page "Web Builder WordPress"), Instagram Reel, LinkedIn company page video, Threads text post.
-- YouTube tutorial: scheduled upload on 22 Dec 2026 (one upload a day; batch 1 uploads on 21 Dec).
+- YouTube tutorial (section 19) uploaded 24 Dec 2026: https://www.youtube.com/watch?v=5_oTKObxZ4Y
 - TikTok: post the short in the TikTok app (the API refuses our domain).
 
 ### Instagram Reels / TikTok
