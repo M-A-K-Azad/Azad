@@ -1,0 +1,72 @@
+/* WBW Auto Loan and EMI Calculator. Everything is scoped to .wbwal; the layout follows the space it gets, not the screen. */
+.wbwal{container-type:inline-size;margin:0 0 28px;color:var(--wbwal-t)}
+.wbwal,.wbwal *,.wbwal *::before{box-sizing:border-box}
+.wbwal [hidden]{display:none!important}
+.wbwal-card{--line:color-mix(in srgb,var(--wbwal-t) 16%,var(--wbwal-bg));--soft:color-mix(in srgb,var(--wbwal-t) 72%,var(--wbwal-bg));--field:color-mix(in srgb,var(--wbwal-t) 45%,var(--wbwal-bg));padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--wbwal-bg);font-size:16px;line-height:1.45}
+.wbwal-head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin:0 0 20px}
+.wbwal .wbwal-title{margin:0;padding:0;font-size:22px;line-height:1.2;font-weight:700;color:inherit}
+.wbwal-currency{display:flex;min-width:0;max-width:100%;align-items:center;gap:8px;font-size:14px}
+.wbwal .wbwal-currency label{margin:0;color:var(--soft);font-weight:500}
+.wbwal .wbwal-currency select{flex:0 1 190px;width:auto;min-width:0;appearance:auto;max-width:190px;height:44px;margin:0;padding:0 8px;border:1px solid var(--field);border-radius:10px;background:var(--wbwal-bg);color:inherit;font:inherit}
+.wbwal-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wbwal-field{margin:0 0 16px}
+.wbwal .wbwal-field>label{display:block;margin:0 0 6px;color:inherit;font-size:15px;font-weight:600}
+.wbwal-input{display:flex;align-items:stretch;height:48px;border:1px solid var(--field);border-radius:10px;background:var(--wbwal-bg);overflow:hidden}
+.wbwal-input:focus-within{border-color:var(--wbwal-a);box-shadow:0 0 0 2px var(--wbwal-a)}
+.wbwal-input:has([aria-invalid]){border-color:#b42318}
+.wbwal .wbwal-input input{flex:1;min-width:0;width:auto;height:100%;margin:0;padding:0 12px;border:0;border-radius:0;outline:0;box-shadow:none;background:transparent;color:inherit;font:inherit;font-size:17px;font-variant-numeric:tabular-nums}
+.wbwal-unit{display:grid;place-items:center;padding:0 0 0 12px;color:var(--soft)}
+.wbwal .wbwal-input input+.wbwal-unit{padding:0 14px 0 0}
+.wbwal .wbwal-input select{flex:none;appearance:auto;width:auto;height:100%;margin:0;padding:0 8px;border:0;border-left:1px solid var(--line);border-radius:0;outline:0;box-shadow:none;background:color-mix(in srgb,var(--wbwal-t) 5%,var(--wbwal-bg));color:inherit;font:inherit;font-size:15px}
+.wbwal .wbwal-input select:focus-visible{outline:2px solid var(--wbwal-a);outline-offset:-3px}
+.wbwal .wbwal-err{margin:6px 0 0;padding:4px 8px;border-radius:6px;background:#fef3f2;color:#b42318;font-size:14px}
+.wbwal .wbwal-check{display:flex;gap:10px;align-items:center;min-height:32px;margin:-6px 0 16px;color:inherit;font-size:15px;font-weight:400;cursor:pointer}
+.wbwal .wbwal-check input{width:18px;height:18px;margin:0;accent-color:var(--wbwal-a)}
+.wbwal-actions,.wbwal-tools{display:flex;flex-wrap:wrap;gap:10px}
+.wbwal .wbwal-btn{min-height:46px;margin:0;padding:0 20px;border:1px solid var(--wbwal-a);border-radius:10px;background:var(--wbwal-a);color:var(--wbwal-ai);font:inherit;font-weight:600;line-height:1.2;text-transform:none;letter-spacing:normal;box-shadow:none;cursor:pointer}
+.wbwal .wbwal-btn:hover{filter:brightness(.92)}
+.wbwal .wbwal-btn.is-quiet{border-color:var(--field);background:var(--wbwal-bg);color:inherit}
+.wbwal .wbwal-btn:focus-visible,.wbwal-out:focus-visible,.wbwal-sched:focus-visible,.wbwal .wbwal-currency select:focus-visible{outline:2px solid var(--wbwal-a);outline-offset:2px}
+.wbwal .wbwal-btn:disabled{opacity:.5;cursor:not-allowed}
+.wbwal-actions .wbwal-btn:first-child{flex:1}
+.wbwal-out{align-self:start;padding:20px;border-radius:14px;background:color-mix(in srgb,var(--wbwal-a) 7%,var(--wbwal-bg))}
+.wbwal-out:focus{outline:0}
+.wbwal-dial{position:relative;max-width:320px;margin:0 auto}
+.wbwal-dial svg{display:block;width:100%;height:auto}
+.wbwal-dial path{fill:none;stroke-width:14}
+.wbwal-arc-p{stroke:var(--wbwal-a)}
+.wbwal-arc-i{stroke:var(--wbwal-i);transition:stroke-dasharray .35s ease-out}
+.wbwal.is-empty .wbwal-arc-p{stroke:var(--line)}
+.wbwal-emi{position:absolute;inset:auto 13% 0;text-align:center;font-size:13px;line-height:1.3;color:var(--soft)}
+.wbwal-emi span{display:block;min-height:1.3em}
+.wbwal-emi strong{display:block;color:var(--wbwal-t);font-size:clamp(22px,8cqi,32px);line-height:1.2;font-weight:750;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wbwal .wbwal-share{min-height:1.45em;margin:12px 0 14px;text-align:center;font-size:14px;color:var(--soft)}
+.wbwal .wbwal-warn{margin:0 0 14px;padding:10px 12px;border-radius:8px;background:#fff4e5;color:#7a2e0e;font-size:14px}
+.wbwal .wbwal-sum{margin:0;padding:0}
+.wbwal-sum>div{display:flex;flex-wrap:wrap;gap:0 16px;justify-content:space-between;padding:9px 0;border-top:1px solid var(--line)}
+.wbwal .wbwal-sum dt{margin:0;padding:0;font-size:15px;font-weight:400;color:var(--soft)}
+.wbwal .wbwal-sum dd{margin:0 0 0 auto;padding:0;font-weight:600;font-variant-numeric:tabular-nums}
+.wbwal-sum i{display:inline-block;width:10px;height:10px;margin-right:8px;border-radius:3px}
+.wbwal-sum .is-p{background:var(--wbwal-a)}.wbwal-sum .is-i{background:var(--wbwal-i)}
+.wbwal .wbwal-sum .is-total dt,.wbwal .wbwal-sum .is-total dd{color:var(--wbwal-t);font-weight:700;font-size:17px}
+.wbwal-tools{margin-top:20px}
+.wbwal-sched{max-height:420px;margin-top:14px;overflow:auto;border:1px solid var(--line);border-radius:10px}
+.wbwal .wbwal-sched table{width:100%;margin:0;border:0;border-collapse:collapse;background:transparent;font-size:15px;font-variant-numeric:tabular-nums}
+.wbwal .wbwal-sched th,.wbwal .wbwal-sched td{padding:9px 12px;border:0;border-bottom:1px solid var(--line);background:transparent;color:inherit;text-align:right;white-space:nowrap;font-weight:400}
+.wbwal .wbwal-sched th:first-child{text-align:left}
+.wbwal .wbwal-sched thead th{position:sticky;top:0;background:var(--wbwal-bg);font-weight:700}
+.wbwal .wbwal-note{margin:18px 0 0;font-size:14px;color:var(--soft)}
+.wbwal-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@container (max-width:419px){
+	.wbwal-card{padding:14px}
+	.wbwal-out{padding:16px 14px}
+	.wbwal .wbwal-sched table{font-size:13px}
+	.wbwal .wbwal-sched th,.wbwal .wbwal-sched td{padding:8px 6px}
+	.wbwal-tools .wbwal-btn{flex:1 1 100%}
+}
+@container (min-width:680px){
+	.wbwal-card{padding:28px}
+	.wbwal-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+	.wbwal-out{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){.wbwal-arc-i{transition:none}}

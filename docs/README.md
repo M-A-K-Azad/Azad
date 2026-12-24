@@ -1,4 +1,4 @@
-# WBW free plugins: Smart Cart, Orbit Search, Code Snippet
+# WBW free plugins: Smart Cart, Orbit Search, Code Snippet, Auto Loan Calculator
 
 Free plugins by WBW (webbuilderwordpress.com). Smart Cart and Orbit Search are rebuilt from the earlier Borno
 plugins. Code Snippet is rebuilt from Premium Code Snippet.
@@ -8,6 +8,7 @@ plugins. Code Snippet is rebuilt from Premium Code Snippet.
 | WBW Smart Cart 1.1.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | webbuilderwordpress.com/?page_id=688 |
 | WBW Orbit Search 2.1.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | webbuilderwordpress.com/?page_id=689 |
 | WBW Code Snippet 1.0.0 | `plugins/wbw-code-snippet/` | `dist/wbw-code-snippet.zip` | webbuilderwordpress.com/wbw-code-snippet-plugin/ |
+| WBW Auto Loan and EMI Calculator 1.0.0 | `plugins/wbw-auto-loan-calculator/` | `dist/wbw-auto-loan-calculator.zip` | Not published yet: `docs/landing-pages/` |
 
 ## What's new
 
@@ -25,7 +26,12 @@ and How to Use tab, and converts core Code / Preformatted blocks. Without an act
 It imports `pcs_settings`, deactivates Premium Code Snippet, and keeps old `pcs/code-snippet` blocks and
 `pcs_code_snippet` Elementor widgets rendering.
 
-All three need a free WBW key (Settings → WBW Licenses). Activating them deactivates the old versions.
+**WBW Auto Loan and EMI Calculator** (new, first of the automotive plugins): vehicle price, down payment, rate, term and
+fees give the monthly installment, total interest, total cost and a printable monthly schedule. 30 currencies, 5 colour presets,
+block and `[wbw_auto_loan_calculator]`. It uses license client 1.1.0: a reminder 5 days before the key ends, then the plugin is
+disabled until a new key is added.
+
+The first three need a free WBW key (Settings → WBW Licenses). Activating them deactivates the old versions.
 
 ## Steps left on webbuilderwordpress.com
 
@@ -34,6 +40,12 @@ All three need a free WBW key (Settings → WBW Licenses). Activating them deact
 2. **WBW Downloads**: copy `dist/wbw-smart-cart.zip` and `dist/wbw-orbit-search.zip` into
    `wp-content/plugins/wbw-downloads/files/` so `/downloads/wbw-smart-cart.zip` and `/downloads/wbw-orbit-search.zip` work.
 3. Publish draft pages 688 and 689, and add both to the Free WordPress Plugins page.
+
+### WBW Auto Loan and EMI Calculator
+
+1. **WBW License Manager**: add the product `wbw-auto-loan-calculator` (WBW Auto Loan and EMI Calculator Plugin), one month.
+2. **WBW Product Files**: add `dist/wbw-auto-loan-calculator.zip` so `/downloads/wbw-auto-loan-calculator.zip` works.
+3. Publish the landing page from `docs/landing-pages/` with its featured image, and add its card to the Free WordPress Plugins page.
 
 ## Media
 
