@@ -4,7 +4,7 @@ Tags: search, woocommerce search, live search, ajax search, product search
 Requires at least: 5.8
 Tested up to: 6.8
 Requires PHP: 7.2
-Stable tag: 2.2.0
+Stable tag: 2.3.0
 License: GPLv2 or later
 
 A premium search bar with your own icons orbiting around it and live product suggestions with images and prices.
@@ -35,6 +35,12 @@ https://webbuilderwordpress.com/wp-json/wbw/v1/check twice a day. Privacy policy
 If you choose the Hind Siliguri or Poppins font, it is loaded from Google Fonts.
 
 == Changelog ==
+
+= 2.3.0 =
+* Block themes: the search bar is printed right below the header, so the page no longer moves while it loads.
+* Header drop-down menus open above the search bar.
+* Post and page suggestions show a readable type, and can show an image.
+* Developers: the wbwos_script_data filter connects the bar to your own search results.
 
 = 2.2.0 =
 * License: the plugin works while its license key from webbuilderwordpress.com is valid (one month by default, set by the site owner). You get a reminder 5 days before the key expires. If it is not renewed with a new key, the plugin is disabled automatically until a new key is added. Your content is never deleted.

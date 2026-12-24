@@ -89,14 +89,14 @@ class WBWLM_Admin {
 		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
 		wp_nonce_field( 'wbwlm_products' );
 		echo '<input type="hidden" name="action" value="wbwlm_products">';
-		echo '<table class="widefat striped"><thead><tr><th>' . esc_html__( 'Name', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Slug', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Type', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Key valid for (days)', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Grace after expiry (days)', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Tutorial URL', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'On form', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Keys', 'wbw-license-manager' ) . '</th></tr></thead><tbody>';
+		echo '<table class="widefat striped"><thead><tr><th>' . esc_html__( 'Name', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Slug', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Type', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Category', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Key valid for (days)', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Grace after expiry (days)', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Tutorial URL', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'On form', 'wbw-license-manager' ) . '</th><th>' . esc_html__( 'Keys', 'wbw-license-manager' ) . '</th></tr></thead><tbody>';
 		$counts = self::counts_by_product();
 		$i      = 0;
 		foreach ( $products as $slug => $p ) {
 			self::product_row( $i++, $slug, $p, $types, isset( $counts[ $slug ] ) ? $counts[ $slug ] : 0, false );
 		}
 		for ( $n = 0; $n < 3; $n++ ) {
-			self::product_row( $i++, '', array( 'name' => '', 'type' => 'plugin', 'duration' => 0, 'grace' => -1, 'tutorial' => '', 'enabled' => 1 ), $types, 0, true );
+			self::product_row( $i++, '', array( 'name' => '', 'type' => 'plugin', 'duration' => 0, 'grace' => -1, 'tutorial' => '', 'enabled' => 1, 'category' => '' ), $types, 0, true );
 		}
 		echo '</tbody></table>';
 		echo '<p class="description">' . esc_html__( 'Add a new product in an empty row: its slug must be the one the plugin or theme sends (for example wbw-my-plugin). To change a slug, add a new row – keys belong to their slug.', 'wbw-license-manager' ) . '</p>';
@@ -118,7 +118,13 @@ class WBWLM_Admin {
 			echo '<option value="' . esc_attr( $k ) . '"' . selected( $p['type'], $k, false ) . '>' . esc_html( $label ) . '</option>';
 		}
 		echo '</select></td>';
-		echo '<td><input type="number" min="1" max="3650" name="' . esc_attr( $n ) . '[duration]" value="' . ( (int) $p['duration'] > 0 ? (int) $p['duration'] : '' ) . '" placeholder="' . esc_attr__( 'default', 'wbw-license-manager' ) . '" style="width:7em"></td>';
+		$cat = isset( $p['category'] ) ? $p['category'] : '';
+		echo '<td><select name="' . esc_attr( $n ) . '[category]"><option value="">' . esc_html__( 'None', 'wbw-license-manager' ) . '</option>';
+		foreach ( WBWLM_Store::categories() as $k => $label ) {
+			echo '<option value="' . esc_attr( $k ) . '"' . selected( $cat, $k, false ) . '>' . esc_html( $label ) . '</option>';
+		}
+		echo '</select></td>';
+		echo '<td><input type="number" min="1 max="3650" name="' . esc_attr( $n ) . '[duration]" value="' . ( (int) $p['duration'] > 0 ? (int) $p['duration'] : '' ) . '" placeholder="' . esc_attr__( 'default', 'wbw-license-manager' ) . '" style="width:7em"></td>';
 		echo '<td><input type="number" min="0" max="365" name="' . esc_attr( $n ) . '[grace]" value="' . ( (int) $p['grace'] >= 0 ? (int) $p['grace'] : '' ) . '" placeholder="' . esc_attr__( 'default', 'wbw-license-manager' ) . '" style="width:7em"></td>';
 		echo '<td><input type="url" name="' . esc_attr( $n ) . '[tutorial]" value="' . esc_attr( $p['tutorial'] ) . '" style="width:100%"></td>';
 		echo '<td><input type="checkbox" name="' . esc_attr( $n ) . '[enabled]" value="1"' . checked( ! empty( $p['enabled'] ), true, false ) . '></td>';
@@ -157,6 +163,7 @@ class WBWLM_Admin {
 				'grace'    => isset( $row['grace'] ) && '' !== $row['grace'] ? min( 365, max( 0, (int) $row['grace'] ) ) : -1,
 				'tutorial' => isset( $row['tutorial'] ) ? esc_url_raw( $row['tutorial'] ) : '',
 				'enabled'  => empty( $row['enabled'] ) ? 0 : 1,
+				'category' => isset( $row['category'] ) && array_key_exists( $row['category'], WBWLM_Store::categories() ) ? $row['category'] : '',
 			);
 		}
 		update_option( WBWLM_Store::PRODUCTS, $out, false );

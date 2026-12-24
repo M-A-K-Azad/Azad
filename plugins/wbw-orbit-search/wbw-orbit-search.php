@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Orbit Search – Animated Live Product Search
  * Plugin URI:        https://webbuilderwordpress.com/wbw-orbit-search-plugin/
  * Description:       A premium search bar with your own icons orbiting around it and live product suggestions with images and prices. Choose, upload and add as many orbit icons as you like. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           2.2.0
+ * Version:           2.3.0
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WBWOS_VER', '2.2.0' );
+define( 'WBWOS_VER', '2.3.0' );
 define( 'WBWOS_SLUG', 'wbw-orbit-search' );
 define( 'WBWOS_FILE', __FILE__ );
 define( 'WBWOS_PATH', plugin_dir_path( __FILE__ ) );
@@ -151,9 +151,12 @@ add_action(
 		wp_enqueue_style( 'wbwos', WBWOS_URL . 'assets/wbwos.css', array(), WBWOS_VER );
 		wp_add_inline_style( 'wbwos', wbwos_css_vars( $o ) );
 		wp_enqueue_script( 'wbwos', WBWOS_URL . 'assets/wbwos.js', array(), WBWOS_VER, true );
-		wp_localize_script(
-			'wbwos',
-			'WBWOS',
+		/**
+		 * Filters the search bar's script data. A site can set 'api' (a URL that takes ?search= and ?per_page=)
+		 * and 'mode' => 'posts' to use its own results: [ { title, url, label, image } ].
+		 */
+		$data = apply_filters(
+			'wbwos_script_data',
 			array(
 				'api'       => esc_url_raw( wbwos_woo() ? rest_url( 'wc/store/v1/products' ) : rest_url( 'wp/v2/search' ) ),
 				'mode'      => wbwos_woo() ? 'products' : 'posts',
@@ -166,8 +169,10 @@ add_action(
 				'popularT'  => $o['popular_t'],
 				'noneT'     => $o['none_t'],
 				'errorT'    => $o['error_t'],
-			)
+			),
+			$o
 		);
+		wp_localize_script( 'wbwos', 'WBWOS', $data );
 	}
 );
 
@@ -248,6 +253,28 @@ function wbwos_markup() {
 	<?php
 	return ob_get_clean();
 }
+
+/** Block themes: print the bar right after the header, so the page does not move when the script runs. */
+add_filter(
+	'render_block_core/template-part',
+	function ( $html ) {
+		static $placed = false;
+		if ( $placed || is_admin() || ! preg_match( '/^\s*<header\b/i', (string) $html ) ) {
+			return $html;
+		}
+		$o = wbwos_opts();
+		if ( 'auto' !== $o['placement'] ) {
+			return $html;
+		}
+		$bar = wbwos_markup();
+		if ( ! $bar ) {
+			return $html;
+		}
+		$placed = true;
+		return $html . str_replace( 'class="wbwos-search"', 'class="wbwos-search wbwos-ready" data-placed="1"', $bar );
+	},
+	20
+);
 
 add_action(
 	'wp_footer',

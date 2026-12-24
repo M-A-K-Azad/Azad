@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '12';
+	const DB_VERSION = '13';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -54,9 +54,15 @@ class WBWLM_Store {
 			add_option( self::PRODUCTS, self::seed_products(), '', false );
 		} elseif ( is_array( $current ) ) {
 			// Add newly released products without touching ones the owner edited.
-			$missing = array_diff_key( self::seed_products(), $current );
-			if ( $missing ) {
-				update_option( self::PRODUCTS, $current + $missing, false );
+			$seed = self::seed_products();
+			$new  = $current + $seed;
+			foreach ( $new as $slug => $p ) {
+				if ( ! isset( $p['category'] ) ) { // Saved before categories existed.
+					$new[ $slug ]['category'] = isset( $seed[ $slug ] ) ? $seed[ $slug ]['category'] : '';
+				}
+			}
+			if ( $new !== $current ) {
+				update_option( self::PRODUCTS, $new, false );
 			}
 		}
 		if ( false === get_option( self::SETTINGS, false ) ) {
@@ -97,47 +103,57 @@ class WBWLM_Store {
 		);
 	}
 
+	/** The kind of website a product is made for. Each one has a page at /free-plugins/{key}/. */
+	public static function categories() {
+		return array(
+			'real-estate'   => __( 'Real Estate', 'wbw-license-manager' ),
+			'automotive'    => __( 'Automotive', 'wbw-license-manager' ),
+			'woocommerce'   => __( 'WooCommerce', 'wbw-license-manager' ),
+			'website-tools' => __( 'Website Tools', 'wbw-license-manager' ),
+		);
+	}
+
 	/** Every product that existed before this plugin, plus the real-estate suite. */
 	public static function seed_products() {
 		$site = 'https://webbuilderwordpress.com';
 		$list = array(
 			'wbw-starter'           => array( 'WBW Starter Theme', 'theme', '/wbw-starter-theme/' ),
-			'wbw-smart-toc'         => array( 'WBW Smart TOC Plugin', 'plugin', '/wbw-smart-toc-plugin/' ),
-			'wbw-smart-cart'        => array( 'WBW Smart Cart Plugin', 'plugin', '/wbw-smart-cart-plugin/' ),
-			'wbw-orbit-search'      => array( 'WBW Orbit Search Plugin', 'plugin', '/wbw-orbit-search-plugin/' ),
-			'wbw-code-snippet'      => array( 'WBW Code Snippet Plugin', 'plugin', '/wbw-code-snippet-plugin/' ),
-			'wbw-footer-builder'    => array( 'WBW Footer Builder Plugin', 'plugin', '/wbw-footer-builder-plugin/' ),
-			'wbw-header-builder'    => array( 'WBW Header Builder Plugin', 'plugin', '/wbw-header-builder-plugin/' ),
-			'wbw-property-manager'  => array( 'WBW Property Manager Plugin', 'plugin', '/wbw-property-manager-plugin/' ),
-			'wbw-property-search'   => array( 'WBW Property Search and Filter Plugin', 'plugin', '/wbw-property-search-plugin/' ),
-			'wbw-property-listings' => array( 'WBW Property Listings Plugin', 'plugin', '/wbw-property-listings-plugin/' ),
-			'wbw-property-details'  => array( 'WBW Property Details Pro Plugin', 'plugin', '/wbw-property-details-plugin/' ),
-			'wbw-property-map'        => array( 'WBW Property Map Plugin', 'plugin', '/wbw-property-map-plugin/' ),
-			'wbw-property-favorites'  => array( 'WBW Property Favorites Plugin', 'plugin', '/wbw-property-favorites-plugin/' ),
-			'wbw-property-comparison' => array( 'WBW Property Comparison Plugin', 'plugin', '/wbw-property-comparison-plugin/' ),
-			'wbw-mortgage-calculator' => array( 'WBW Mortgage and EMI Calculator Plugin', 'plugin', '/wbw-mortgage-calculator-plugin/' ),
-			'wbw-agent-manager'       => array( 'WBW Agent and Agency Manager Plugin', 'plugin', '/wbw-agent-manager-plugin/' ),
-			'wbw-inquiry-manager'     => array( 'WBW Property Inquiry Manager Plugin', 'plugin', '/wbw-inquiry-manager-plugin/' ),
-			'wbw-property-booking'    => array( 'WBW Property Appointment Booking Plugin', 'plugin', '/wbw-property-booking-plugin/' ),
-			'wbw-property-submission' => array( 'WBW Property Submission Plugin', 'plugin', '/wbw-property-submission-plugin/' ),
-			'wbw-user-accounts'       => array( 'WBW Real Estate User Accounts Plugin', 'plugin', '/wbw-user-accounts-plugin/' ),
-			'wbw-messaging'           => array( 'WBW Real Estate Messaging Plugin', 'plugin', '/wbw-messaging-plugin/' ),
-			'wbw-contact-buttons'     => array( 'WBW Real Estate Contact Buttons Plugin', 'plugin', '/wbw-contact-buttons-plugin/' ),
-			'wbw-property-alerts'     => array( 'WBW Property Alerts Plugin', 'plugin', '/wbw-property-alerts-plugin/' ),
-			'wbw-property-gallery'    => array( 'WBW Property Gallery Plugin', 'plugin', '/wbw-property-gallery-plugin/' ),
-			'wbw-virtual-tour'        => array( 'WBW Virtual Property Tour Plugin', 'plugin', '/wbw-virtual-tour-plugin/' ),
-			'wbw-floor-plans'         => array( 'WBW Property Floor Plans Plugin', 'plugin', '/wbw-floor-plans-plugin/' ),
-			'wbw-reviews'             => array( 'WBW Real Estate Reviews Plugin', 'plugin', '/wbw-reviews-plugin/' ),
-			'wbw-membership'          => array( 'WBW Real Estate Membership Plugin', 'plugin', '/wbw-membership-plugin/' ),
-			'wbw-featured-properties' => array( 'WBW Featured Property Manager Plugin', 'plugin', '/wbw-featured-properties-plugin/' ),
-			'wbw-payments'            => array( 'WBW Real Estate Payments Plugin', 'plugin', '/wbw-payments-plugin/' ),
-			'wbw-investment-calculator' => array( 'WBW Property Investment Calculator Plugin', 'plugin', '/wbw-investment-calculator-plugin/' ),
-			'wbw-auto-loan-calculator'  => array( 'WBW Auto Loan and EMI Calculator Plugin', 'plugin', '/wbw-auto-loan-calculator-plugin/' ),
-			'wbw-fuel-cost-calculator'  => array( 'WBW Fuel Cost Calculator Plugin', 'plugin', '/wbw-fuel-cost-calculator-plugin/' ),
-			'wbw-ev-charging-calculator' => array( 'WBW EV Charging Cost Calculator Plugin', 'plugin', '/wbw-ev-charging-calculator-plugin/' ),
-			'wbw-fuel-vs-ev-savings' => array( 'WBW Fuel vs EV Savings Calculator Plugin', 'plugin', '/wbw-fuel-vs-ev-savings-plugin/' ),
-			'wbw-car-depreciation' => array( 'WBW Car Depreciation Calculator Plugin', 'plugin', '/wbw-car-depreciation-plugin/' ),
-			'wbw-car-ownership-cost' => array( 'WBW Total Car Ownership Cost Calculator Plugin', 'plugin', '/wbw-car-ownership-cost-plugin/' ),
+			'wbw-smart-toc'         => array( 'WBW Smart TOC Plugin', 'plugin', '/wbw-smart-toc-plugin/', 'website-tools' ),
+			'wbw-smart-cart'        => array( 'WBW Smart Cart Plugin', 'plugin', '/wbw-smart-cart-plugin/', 'woocommerce' ),
+			'wbw-orbit-search'      => array( 'WBW Orbit Search Plugin', 'plugin', '/wbw-orbit-search-plugin/', 'woocommerce' ),
+			'wbw-code-snippet'      => array( 'WBW Code Snippet Plugin', 'plugin', '/wbw-code-snippet-plugin/', 'website-tools' ),
+			'wbw-footer-builder'    => array( 'WBW Footer Builder Plugin', 'plugin', '/wbw-footer-builder-plugin/', 'website-tools' ),
+			'wbw-header-builder'    => array( 'WBW Header Builder Plugin', 'plugin', '/wbw-header-builder-plugin/', 'website-tools' ),
+			'wbw-property-manager'  => array( 'WBW Property Manager Plugin', 'plugin', '/wbw-property-manager-plugin/', 'real-estate' ),
+			'wbw-property-search'   => array( 'WBW Property Search and Filter Plugin', 'plugin', '/wbw-property-search-plugin/', 'real-estate' ),
+			'wbw-property-listings' => array( 'WBW Property Listings Plugin', 'plugin', '/wbw-property-listings-plugin/', 'real-estate' ),
+			'wbw-property-details'  => array( 'WBW Property Details Pro Plugin', 'plugin', '/wbw-property-details-plugin/', 'real-estate' ),
+			'wbw-property-map'        => array( 'WBW Property Map Plugin', 'plugin', '/wbw-property-map-plugin/', 'real-estate' ),
+			'wbw-property-favorites'  => array( 'WBW Property Favorites Plugin', 'plugin', '/wbw-property-favorites-plugin/', 'real-estate' ),
+			'wbw-property-comparison' => array( 'WBW Property Comparison Plugin', 'plugin', '/wbw-property-comparison-plugin/', 'real-estate' ),
+			'wbw-mortgage-calculator' => array( 'WBW Mortgage and EMI Calculator Plugin', 'plugin', '/wbw-mortgage-calculator-plugin/', 'real-estate' ),
+			'wbw-agent-manager'       => array( 'WBW Agent and Agency Manager Plugin', 'plugin', '/wbw-agent-manager-plugin/', 'real-estate' ),
+			'wbw-inquiry-manager'     => array( 'WBW Property Inquiry Manager Plugin', 'plugin', '/wbw-inquiry-manager-plugin/', 'real-estate' ),
+			'wbw-property-booking'    => array( 'WBW Property Appointment Booking Plugin', 'plugin', '/wbw-property-booking-plugin/', 'real-estate' ),
+			'wbw-property-submission' => array( 'WBW Property Submission Plugin', 'plugin', '/wbw-property-submission-plugin/', 'real-estate' ),
+			'wbw-user-accounts'       => array( 'WBW Real Estate User Accounts Plugin', 'plugin', '/wbw-user-accounts-plugin/', 'real-estate' ),
+			'wbw-messaging'           => array( 'WBW Real Estate Messaging Plugin', 'plugin', '/wbw-messaging-plugin/', 'real-estate' ),
+			'wbw-contact-buttons'     => array( 'WBW Real Estate Contact Buttons Plugin', 'plugin', '/wbw-contact-buttons-plugin/', 'real-estate' ),
+			'wbw-property-alerts'     => array( 'WBW Property Alerts Plugin', 'plugin', '/wbw-property-alerts-plugin/', 'real-estate' ),
+			'wbw-property-gallery'    => array( 'WBW Property Gallery Plugin', 'plugin', '/wbw-property-gallery-plugin/', 'real-estate' ),
+			'wbw-virtual-tour'        => array( 'WBW Virtual Property Tour Plugin', 'plugin', '/wbw-virtual-tour-plugin/', 'real-estate' ),
+			'wbw-floor-plans'         => array( 'WBW Property Floor Plans Plugin', 'plugin', '/wbw-floor-plans-plugin/', 'real-estate' ),
+			'wbw-reviews'             => array( 'WBW Real Estate Reviews Plugin', 'plugin', '/wbw-reviews-plugin/', 'real-estate' ),
+			'wbw-membership'          => array( 'WBW Real Estate Membership Plugin', 'plugin', '/wbw-membership-plugin/', 'real-estate' ),
+			'wbw-featured-properties' => array( 'WBW Featured Property Manager Plugin', 'plugin', '/wbw-featured-properties-plugin/', 'real-estate' ),
+			'wbw-payments'            => array( 'WBW Real Estate Payments Plugin', 'plugin', '/wbw-payments-plugin/', 'real-estate' ),
+			'wbw-investment-calculator' => array( 'WBW Property Investment Calculator Plugin', 'plugin', '/wbw-investment-calculator-plugin/', 'real-estate' ),
+			'wbw-auto-loan-calculator'  => array( 'WBW Auto Loan and EMI Calculator Plugin', 'plugin', '/wbw-auto-loan-calculator-plugin/', 'automotive' ),
+			'wbw-fuel-cost-calculator'  => array( 'WBW Fuel Cost Calculator Plugin', 'plugin', '/wbw-fuel-cost-calculator-plugin/', 'automotive' ),
+			'wbw-ev-charging-calculator' => array( 'WBW EV Charging Cost Calculator Plugin', 'plugin', '/wbw-ev-charging-calculator-plugin/', 'automotive' ),
+			'wbw-fuel-vs-ev-savings' => array( 'WBW Fuel vs EV Savings Calculator Plugin', 'plugin', '/wbw-fuel-vs-ev-savings-plugin/', 'automotive' ),
+			'wbw-car-depreciation' => array( 'WBW Car Depreciation Calculator Plugin', 'plugin', '/wbw-car-depreciation-plugin/', 'automotive' ),
+			'wbw-car-ownership-cost' => array( 'WBW Total Car Ownership Cost Calculator Plugin', 'plugin', '/wbw-car-ownership-cost-plugin/', 'automotive' ),
 		);
 		$out  = array();
 		foreach ( $list as $slug => $p ) {
@@ -148,6 +164,7 @@ class WBWLM_Store {
 				'grace'    => -1, // -1 = use the default.
 				'tutorial' => $site . $p[2],
 				'enabled'  => 1,
+				'category' => isset( $p[3] ) ? $p[3] : '',
 			);
 		}
 		return $out;

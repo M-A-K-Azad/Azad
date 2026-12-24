@@ -73,6 +73,7 @@ class WBWSD_Admin {
 			</form>
 			<h2>Product grid</h2>
 			<p>Put <code>[wbw_product_grid type="plugin"]</code> (or <code>theme</code>, <code>template</code>, <code>all</code>) on a page to show every product from <strong>WBW Keys → Products</strong> as cards, newest first: 4 columns on computers, 2 on phones. A product's card uses its tutorial page's featured image (or a made one) and the page's excerpt as the summary.</p>
+			<p>Add <code>category="automotive"</code> to show one category. <code>[wbw_category_grid]</code> shows a card for each category, and <code>[wbw_product_finder]</code> shows every plugin with a search box and category buttons. Set a plugin's category in <strong>WBW Keys → Products</strong>. A category with only one plugin is shown under Website Tools until it has two.</p>
 		</div>
 		<?php
 	}

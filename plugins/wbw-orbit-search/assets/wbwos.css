@@ -3,6 +3,8 @@
 #wbwosSearch{--ink:var(--wbwos-ink,#1e2a4a);--mute:#6b7488;--line:#e6e9f2;--bg:#fff;--hover:#f4f6fc;--brand:var(--wbwos-brand,#4361ee);
   box-sizing:border-box;width:100%;max-width:100%;margin:0;padding:38px 40px 34px;display:flex;justify-content:center;
   position:relative;z-index:50;background:var(--wbwos-bg,#fff);font-family:var(--wbwos-font,inherit)}
+/* The theme's drop-down menus open above the bar. */
+header.wp-block-template-part:has(+ #wbwosSearch){position:relative;z-index:51}
 #wbwosSearch *,#wbwosSearch *::before,#wbwosSearch *::after{box-sizing:border-box}
 #wbwosSearch:not(.wbwos-ready){display:none}
 #wbwosSearch .wbwos-wrap{position:relative;width:100%;max-width:var(--wbwos-max,700px);margin:0 auto}

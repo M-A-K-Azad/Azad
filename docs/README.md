@@ -9,7 +9,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Header Builder | 1.2.0 | `plugins/wbw-header-builder/` | `dist/wbw-header-builder.zip` | /wbw-header-builder-plugin/ |
 | WBW Footer Builder | 1.1.0 | `plugins/wbw-footer-builder/` | `dist/wbw-footer-builder.zip` | /wbw-footer-builder-plugin/ |
 | WBW Smart Cart | 1.2.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | /wbw-smart-cart-plugin/ |
-| WBW Orbit Search | 2.2.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | /wbw-orbit-search-plugin/ |
+| WBW Orbit Search | 2.3.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | /wbw-orbit-search-plugin/ |
 | WBW Code Snippet | 1.1.0 | `plugins/wbw-code-snippet/` | `dist/wbw-code-snippet.zip` | /wbw-code-snippet-plugin/ |
 | WBW Property Manager | 1.1.5 | `plugins/wbw-property-manager/` | `dist/wbw-property-manager.zip` | /wbw-property-manager-plugin/ |
 | WBW Property Search and Filter | 1.1.1 | `plugins/wbw-property-search/` | `dist/wbw-property-search.zip` | /wbw-property-search-plugin/ |
@@ -69,8 +69,23 @@ All products ship the same client, `inc/class-wbw-license-client.php` (v1.1.0). 
 |--------|--------------|
 | `site-tools/wbw-license-manager/` | **WBW Keys** admin. Product list with key duration and grace per product, all keys (search, extend, expire, revoke, delete, issue by hand) and reminder emails. Serves `/wp-json/wbw/v1/check` and the `[wbw_license_form]` key generator. The generator has a search box above the theme / template / plugin list. Keys from the old WBW License Server are migrated the first time a site checks them. Keep the old server active for a few weeks for that. |
 | `site-tools/wbw-product-files/` | Serves `/downloads/{product}.zip` from its `files/` folder (copy `dist/*.zip` there before zipping). It answers before the older download plugins. |
-| `site-tools/wbw-site-design/` | Landing-page design. A branded 1200×630 featured image for every post without one: new posts on publish, older posts a few at a time in the background (Tools → WBW Thumbnails). Blog and Latest Posts grids use 4 columns on desktop, 3 on tablets and 2 on phones. `[wbw_product_grid type="plugin|theme|template|all"]` shows product cards from the WBW Keys product list, newest first: card image, summary (the tutorial page's excerpt), Download / Tutorial / Get key buttons. |
+| `site-tools/wbw-site-design/` | Landing-page design. A branded 1200×630 featured image for every post without one: new posts on publish, older posts a few at a time in the background (Tools → WBW Thumbnails). Blog and Latest Posts grids use 4 columns on desktop, 3 on tablets and 2 on phones. `[wbw_product_grid type="plugin|theme|template|all"]` shows product cards from the WBW Keys product list, newest first: card image, summary (the tutorial page's excerpt), Download / Tutorial / Get key buttons. Also the plugin categories, the plugin finder and the results of the site search (see below). |
 | `site-tools/wbw-real-estate-files/` | Older download plugin for the real-estate ZIPs, now a fallback. |
+
+### Plugin categories and site search
+
+- Every plugin has a category in **WBW Keys → Products**: Real Estate, Automotive, WooCommerce or Website Tools. The list is
+  `WBWLM_Store::categories()`. Each category has a page at `/free-plugins/{key}/` with
+  `[wbw_product_grid category="{key}"]` and a 1200×630 featured image.
+- Website Tools is the common category. A plugin without a category, or alone in its category, is shown there. Once a second
+  plugin joins that category, both move to their own category by themselves.
+- `/free-plugins/` lists all categories (`[wbw_category_grid]`) and every plugin with a search box and category buttons
+  (`[wbw_product_finder]`).
+- WBW Orbit Search is installed on webbuilderwordpress.com and shows below the header on every page. WBW Site Design gives it
+  results from `/wp-json/wbwsd/v1/search` (categories, plugins, then tutorials and pages) and renews this website's own
+  key when 6 days are left. Revoking that key in WBW Keys turns the bar off. Texts, icons and colours: Settings → WBW Orbit Search.
+- New category: add it to `categories()`, give its plugins the key in `seed_products()`, and publish a page with that slug under
+  Free Plugins.
 
 ### Adding a new product
 
@@ -78,7 +93,7 @@ All products ship the same client, `inc/class-wbw-license-client.php` (v1.1.0). 
 2. Copy **every** `dist/*.zip` into `site-tools/wbw-product-files/files/` (an upload replaces the whole folder, so a missing
    ZIP stops being downloadable), raise its version, then rebuild and upload WBW Product Files.
 3. Publish its tutorial page with an excerpt (the card summary). Give it a featured image, or a card image is made for you.
-4. Add it under **WBW Keys → Products** with type, name and tutorial URL. It then appears in the key generator and on
+4. Add it under **WBW Keys → Products** with type, category, name and tutorial URL. It then appears in the key generator and on
    the Free Plugins / Free Templates grids. Also add it to `WBWLM_Store::seed_products()` and bump `DB_VERSION`: on
    upgrade, missing seeded products are added without changing the ones edited in the admin.
 
