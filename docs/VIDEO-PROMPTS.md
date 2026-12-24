@@ -1031,3 +1031,125 @@ All four work with the free WBW Property Manager. Each plugin activates with a f
 **Tags:** wordpress real estate plugin, property gallery, wordpress lightbox, before after slider, 360 virtual tour wordpress, panorama viewer, floor plan plugin, room sizes, real estate reviews, agent reviews, testimonials, free wordpress plugin, real estate website, WBW, webbuilderwordpress
 
 **Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
+
+---
+
+## 26. Short / Reel / TikTok – WBW Real Estate batch 6 (24 s, 9:16)
+
+File: `docs/videos/wbw-real-estate-6-short.mp4` · Cover: `docs/videos/wbw-real-estate-6-short-cover.jpg`
+Live copy: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-6-short.mp4
+
+```
+Vertical 9:16 short, 24 seconds. Same look as sections 16 to 24: teal gradient, Poppins captions with an amber
+highlight word, real screenshots, gentle zoom, soft synth music.
+
+1 (0–4 s)   Hook: "Earn from your property site" over the membership plans
+2 (4–7 s)   bKash / bank transfer checkout. Caption: "bKash, Stripe, PayPal"
+3 (7–11 s)  Membership plans on a phone. Caption: "Plans for agents"
+4 (11–15 s) "Feature this property" packages on a phone. Caption: "Pay to be on top"
+5 (15–19 s) Investment calculator on a phone. Caption: "Is it a good buy?"
+6 (19–24 s) End card: "100% FREE", "Payments · Membership · Featured · Investment Calculator",
+            "webbuilderwordpress.com", "Link in bio"
+```
+
+**YouTube Shorts title:** 4 FREE WordPress plugins to earn from a real estate site 🏡 Payments, Membership, Featured, ROI #shorts
+**Description:** Take payments (bKash, bank transfer, Stripe, PayPal, SSLCommerz), sell membership plans with listing limits, let owners pay to feature a listing and show buyers rental yield, cash flow and ROI. Free download + tutorials: https://webbuilderwordpress.com/free-plugins/ #shorts #WordPress #RealEstate
+
+### Posted 24 Dec 2026
+- Facebook Reel (Page "Web Builder WordPress"), Instagram Reel (custom cover, shared to feed), LinkedIn company page video, Threads text post.
+- YouTube tutorial: scheduled upload on 28 Dec 2026 (one upload a day; batches 2–5 use 24–27 Dec).
+- TikTok: post the short in the TikTok app (the API refuses our domain).
+
+### Instagram Reels / TikTok
+```
+4 new free WordPress plugins for real estate websites 🏠
+💳 Real Estate Payments: listing fees, invoices and receipts
+👑 Real Estate Membership: plans with listing limits
+⭐ Featured Property Manager: paid top spots for listings
+📈 Property Investment Calculator: rental yield, cash flow and ROI
+Free tutorials and downloads at webbuilderwordpress.com (link in bio)
+#WordPress #RealEstate #WordPressPlugin #PropertyWebsite #WebDesign #WebBuilderWordPress
+```
+
+### LinkedIn / Facebook
+```
+Four new free plugins join the WBW Real Estate suite for WordPress:
+• WBW Real Estate Payments: take payments for listings and featured spots, with invoices, receipts and manual bank or mobile payments
+• WBW Real Estate Membership: plans for agents and owners with listing limits and renewals
+• WBW Featured Property Manager: let owners pay to feature a listing for 7, 15 or 30 days
+• WBW Property Investment Calculator: rental yield, monthly cash flow, ROI and a year-by-year table
+Step-by-step tutorials and free downloads: https://webbuilderwordpress.com/wbw-payments-plugin/ (and the Membership,
+Featured Property Manager and Investment Calculator pages)
+#WordPress #RealEstate #PropTech #WordPressPlugins
+```
+
+### Threads
+```
+4 new free WordPress plugins for real estate sites 🏠
+💳 Payments: listing fees, invoices, receipts
+👑 Membership: plans with listing limits
+⭐ Featured Property Manager: paid top spots
+📈 Investment Calculator: yield, cash flow, ROI
+Tutorials + free downloads: https://webbuilderwordpress.com/wbw-payments-plugin/
+```
+
+### Bangla (Facebook / Reels)
+```
+আপনার রিয়েল এস্টেট ওয়েবসাইট থেকে আয় করুন, আরও ৪টি ফ্রি WordPress প্লাগইন দিয়ে 🏡
+বিকাশ / ব্যাংক ট্রান্সফারে পেমেন্ট, এজেন্টদের জন্য মেম্বারশিপ প্ল্যান, টাকা দিয়ে ফিচার্ড লিস্টিং আর বিনিয়োগের লাভ হিসাব।
+ডাউনলোড ও টিউটোরিয়াল 👉 https://webbuilderwordpress.com/free-plugins/
+```
+
+---
+
+## 27. WBW Real Estate batch 6 – YouTube tutorial (2:03)
+
+File: `docs/videos/wbw-real-estate-6-tutorial.mp4` · Thumbnail: `docs/videos/wbw-real-estate-6-tutorial-thumbnail.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-6-tutorial.mp4 and
+https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-6-tutorial-thumbnail.jpg
+
+**Title:** Payments, Membership Plans, Featured Listings and ROI Calculator – 4 FREE Real Estate Plugins for WordPress
+
+**Description:**
+
+```
+Earn money from your property website, free: take payments with bKash, bank transfer, Stripe, PayPal or SSLCommerz, sell membership plans to agents and owners, let them pay to feature a listing, and show buyers whether a home is a good investment.
+
+⬇ Download free: https://webbuilderwordpress.com/free-plugins/
+🔑 Get your free monthly keys: https://webbuilderwordpress.com/get-license-key/
+
+Step-by-step tutorials:
+• WBW Real Estate Payments – https://webbuilderwordpress.com/wbw-payments-plugin/
+• WBW Real Estate Membership – https://webbuilderwordpress.com/wbw-membership-plugin/
+• WBW Featured Property Manager – https://webbuilderwordpress.com/wbw-featured-properties-plugin/
+• WBW Property Investment Calculator – https://webbuilderwordpress.com/wbw-investment-calculator-plugin/
+
+Chapters
+0:00 Earn money from your property site
+0:06 Get your free keys
+0:12 A checkout that works
+0:19 bKash and bank transfer
+0:25 Every payment in one place
+0:32 Invoices and receipts
+0:38 Plans for agents and owners
+0:44 Set your own limits
+0:51 Members see their plan
+0:57 Manage members
+1:04 Featured homes on top
+1:10 Owners pay to feature
+1:16 Control every spot
+1:23 Your prices and rules
+1:29 Is it a good investment?
+1:36 With or without a loan
+1:42 On every property page
+1:48 Clear on phones
+1:55 Download free
+
+All four work with the free WBW Property Manager. Each plugin activates with a free monthly key, and you get a reminder 5 days before it needs renewing.
+
+#WordPress #RealEstate #WordPressPlugin #RealEstateWebsite #PropTech
+```
+
+**Tags:** wordpress real estate plugin, real estate payments, bkash wordpress, sslcommerz wordpress, stripe paypal wordpress, real estate membership plugin, agent membership plans, featured listings plugin, paid featured property, investment calculator, rental yield calculator, roi calculator, cash flow calculator, free wordpress plugin, real estate website, WBW, webbuilderwordpress
+
+**Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"

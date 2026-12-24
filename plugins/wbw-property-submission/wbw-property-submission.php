@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Property Submission – Front-end Listings
  * Plugin URI:        https://webbuilderwordpress.com/wbw-property-submission-plugin/
  * Description:       Let owners and agents add properties from the front end: a step-by-step form with photo upload, a My Properties dashboard to edit, mark as sold or delete, and approve / reject with a reason in the admin. Emails at every step. Needs WBW Property Manager. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWSUB_VERSION', '1.0.0' );
+define( 'WBWSUB_VERSION', '1.0.1' );
 define( 'WBWSUB_SLUG', 'wbw-property-submission' );
 define( 'WBWSUB_FILE', __FILE__ );
 define( 'WBWSUB_DIR', plugin_dir_path( __FILE__ ) );

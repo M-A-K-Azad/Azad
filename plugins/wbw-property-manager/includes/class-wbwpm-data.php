@@ -20,6 +20,22 @@ class WBWPM_Data {
 		add_action( 'template_redirect', array( __CLASS__, 'count_view' ) );
 		add_action( self::CRON, array( __CLASS__, 'expire_listings' ) );
 		add_action( 'init', array( __CLASS__, 'schedule' ) );
+		add_filter( 'posts_clauses', array( __CLASS__, 'featured_first_clauses' ), 10, 2 );
+	}
+
+	/**
+	 * "Featured first" ordering for queries with the wbw_feat_first query var.
+	 * A sub-select is used because an EXISTS / NOT EXISTS meta query does not
+	 * sort reliably (non-featured rows join any meta value).
+	 */
+	public static function featured_first_clauses( $clauses, $q ) {
+		if ( ! $q->get( 'wbw_feat_first' ) ) {
+			return $clauses;
+		}
+		global $wpdb;
+		$first              = "EXISTS (SELECT 1 FROM {$wpdb->postmeta} wbwff WHERE wbwff.post_id = {$wpdb->posts}.ID AND wbwff.meta_key = '_wbw_featured' AND wbwff.meta_value NOT IN ('', '0')) DESC";
+		$clauses['orderby'] = $first . ( $clauses['orderby'] ? ', ' . $clauses['orderby'] : '' );
+		return $clauses;
 	}
 
 	/* ------------------------------------------------------------ settings */
@@ -487,12 +503,9 @@ class WBWPM_Data {
 				unset( $args['meta_query']['wbw_views'] );
 				break;
 			case 'featured':
-				$args['meta_query']['wbw_feat'] = array(
-					'relation' => 'OR',
-					'wbw_feat_yes' => array( 'key' => '_wbw_featured', 'compare' => 'EXISTS' ),
-					array( 'key' => '_wbw_featured', 'compare' => 'NOT EXISTS' ),
-				);
-				$args['orderby'] = array( 'wbw_feat_yes' => 'DESC', 'date' => 'DESC' );
+				$args['wbw_feat_first'] = 1;
+				$args['orderby']        = 'date';
+				$args['order']          = 'DESC';
 				break;
 			case 'title':
 				$args['orderby'] = 'title';
@@ -635,5 +648,9 @@ function wbw_re_suite() {
 		'WBW Virtual Property Tour'     => defined( 'WBWVT_VERSION' ),
 		'WBW Property Floor Plans'      => defined( 'WBWFP_VERSION' ),
 		'WBW Real Estate Reviews'       => defined( 'WBWRV_VERSION' ),
+		'WBW Real Estate Membership'    => defined( 'WBWMEM_VERSION' ),
+		'WBW Featured Property Manager' => defined( 'WBWFT_VERSION' ),
+		'WBW Real Estate Payments'      => defined( 'WBWPAY_VERSION' ),
+		'WBW Investment Calculator'     => defined( 'WBWIC_VERSION' ),
 	);
 }

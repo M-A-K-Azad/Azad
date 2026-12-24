@@ -51,7 +51,13 @@ class WBWSUB_Core {
 	public static function options() {
 		$o = wp_parse_args( (array) get_option( self::OPTION, array() ), self::defaults() );
 		$o['hide'] = array_values( array_intersect( (array) $o['hide'], array_keys( self::optional() ) ) );
-		return $o;
+		/**
+		 * Per-visitor limits, e.g. from WBW Real Estate Membership: max_photos, moderation, max_per_user.
+		 *
+		 * @param array $o       Options.
+		 * @param int   $user_id Current user (0 for guests).
+		 */
+		return (array) apply_filters( 'wbwsub_options', $o, get_current_user_id() );
 	}
 
 	/** Fields the site owner can hide from the form. */
@@ -185,6 +191,18 @@ class WBWSUB_Core {
 		if ( ! $edit && $user && $o['max_per_user'] && self::user_count( $user ) >= $o['max_per_user'] && ! current_user_can( 'edit_others_posts' ) ) {
 			/* translators: %d: number */
 			self::fail( sprintf( __( 'You can list up to %d properties. Delete one in My Properties to add another.', 'wbw-property-submission' ), $o['max_per_user'] ) );
+		}
+
+		/**
+		 * Last word on whether this person may submit: return a message to stop the submission.
+		 *
+		 * @param string $message Empty to allow.
+		 * @param int    $user    Current user (0 for guests).
+		 * @param int    $edit    Property being edited (0 for a new one).
+		 */
+		$stop = (string) apply_filters( 'wbwsub_submit_check', '', $user, $edit );
+		if ( '' !== $stop ) {
+			self::fail( $stop );
 		}
 
 		// Required fields.

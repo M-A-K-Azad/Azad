@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '5';
+	const DB_VERSION = '6';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -128,6 +128,10 @@ class WBWLM_Store {
 			'wbw-virtual-tour'        => array( 'WBW Virtual Property Tour Plugin', 'plugin', '/wbw-virtual-tour-plugin/' ),
 			'wbw-floor-plans'         => array( 'WBW Property Floor Plans Plugin', 'plugin', '/wbw-floor-plans-plugin/' ),
 			'wbw-reviews'             => array( 'WBW Real Estate Reviews Plugin', 'plugin', '/wbw-reviews-plugin/' ),
+			'wbw-membership'          => array( 'WBW Real Estate Membership Plugin', 'plugin', '/wbw-membership-plugin/' ),
+			'wbw-featured-properties' => array( 'WBW Featured Property Manager Plugin', 'plugin', '/wbw-featured-properties-plugin/' ),
+			'wbw-payments'            => array( 'WBW Real Estate Payments Plugin', 'plugin', '/wbw-payments-plugin/' ),
+			'wbw-investment-calculator' => array( 'WBW Property Investment Calculator Plugin', 'plugin', '/wbw-investment-calculator-plugin/' ),
 		);
 		$out  = array();
 		foreach ( $list as $slug => $p ) {

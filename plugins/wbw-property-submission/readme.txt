@@ -4,7 +4,7 @@ Tags: real estate, property submission, front end, listings, user dashboard
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 Owners and agents list their property from the front end in five short steps. You approve it in one click. They manage it in My Properties.
@@ -39,5 +39,8 @@ Full tutorial: https://webbuilderwordpress.com/wbw-property-submission-plugin/
 5. Add "List Your Property" and "My Properties" to your menu.
 
 == Changelog ==
+= 1.0.1 =
+* New filters wbwsub_options and wbwsub_submit_check, so WBW Real Estate Membership can set listing and photo limits per plan.
+
 = 1.0.0 =
 * First release.

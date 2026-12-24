@@ -4,7 +4,7 @@ Tags: real estate, login, registration, user dashboard, my account
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 Front-end login, sign-up and password recovery with buyer, tenant, owner and agent accounts, and one My Account dashboard for everything a member does on your real estate site.
@@ -41,5 +41,8 @@ Full tutorial: https://webbuilderwordpress.com/wbw-user-accounts-plugin/
 5. Add the "WBW Account Link" block to your header, or choose a menu on the Account page tab.
 
 == Changelog ==
+= 1.0.1 =
+* Icons for the Membership, Payments and Promote tabs added by the new WBW plugins.
+
 = 1.0.0 =
 * First release.

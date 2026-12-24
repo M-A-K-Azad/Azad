@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Real Estate User Accounts
  * Plugin URI:        https://webbuilderwordpress.com/wbw-user-accounts-plugin/
  * Description:       Front-end login, registration and password recovery for real estate websites, with buyer, tenant, owner and agent accounts, email verification, profiles with photos and one "My Account" dashboard for saved homes, enquiries, viewings, listings, messages and alerts. Needs WBW Property Manager. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWUA_VERSION', '1.0.0' );
+define( 'WBWUA_VERSION', '1.0.1' );
 define( 'WBWUA_SLUG', 'wbw-user-accounts' );
 define( 'WBWUA_FILE', __FILE__ );
 define( 'WBWUA_DIR', plugin_dir_path( __FILE__ ) );
