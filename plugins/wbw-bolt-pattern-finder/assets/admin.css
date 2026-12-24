@@ -1,0 +1,44 @@
+/* Settings → Bolt Pattern Finder */
+.wbwbp-admin{max-width:1240px}
+.wbwbp-admin hr.wp-header-end{border:0;margin:0}
+.wbwbp-admin [hidden]{display:none!important}
+.wbwbp-hero{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:18px 0 16px;padding:22px 26px;border-radius:16px;color:#fff;background:linear-gradient(110deg,#111827 0 72%,#6d28d9 72% 100%)}
+.wbwbp-logo{display:grid;place-items:center;width:60px;height:60px;border-radius:14px;background:#fff;color:#111827;font:800 19px/1 system-ui,sans-serif}
+.wbwbp-hero-t{flex:1;min-width:240px}
+.wbwbp-hero h1{margin:0 0 4px;padding:0;color:#fff;font-size:24px;font-weight:700}
+.wbwbp-hero p{margin:0;font-size:14px;color:#e5e7eb}
+.wbwbp-ver{font-size:13px;font-weight:500;color:#d1d5db}
+.wbwbp-pill{padding:7px 14px;border-radius:99px;background:#fff;color:#111827;font-weight:600;text-decoration:none}
+.wbwbp-pill:hover,.wbwbp-pill:focus{color:#6d28d9}
+.wbwbp-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid #c3c4c7}
+.wbwbp-tabs a{margin-bottom:-1px;padding:11px 16px;border:1px solid transparent;border-radius:10px 10px 0 0;color:#50575e;font-size:14px;font-weight:600;text-decoration:none}
+.wbwbp-tabs a:hover{color:#6d28d9}
+.wbwbp-tabs a.is-active{border-color:#c3c4c7 #c3c4c7 #fff;background:#fff;color:#6d28d9}
+.wbwbp-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start;padding:20px 26px 26px;border:1px solid #c3c4c7;border-top:0;border-radius:0 0 14px 14px;background:#fff}
+.wbwbp-save{margin-top:18px;padding-top:16px;border-top:1px solid #dcdcde}
+.wbwbp-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwbp-presets i{display:inline-block;width:26px;height:14px;margin-right:8px;border-radius:4px;vertical-align:-2px}
+.wbwbp-admin .wbwbp-contrast{padding:10px 12px}
+.wbwbp-preview{position:sticky;top:48px}
+.wbwbp-preview h2{margin:6px 0 0}
+.wbwbp-preview .description{margin:4px 0 14px}
+.wbwbp-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 26px;margin:8px 0 20px 18px}
+.wbwbp-steps li::marker{font-weight:700;color:#6d28d9}
+.wbwbp-steps h3{margin:0 0 4px;font-size:14px}
+.wbwbp-steps p{margin:0 0 10px}
+.wbwbp-main pre{margin:0 0 10px;padding:12px 14px;border-radius:8px;background:#f0f0f1;white-space:pre-wrap;overflow-wrap:anywhere}
+.wbwbp-body.is-list{grid-template-columns:minmax(0,1fr)}
+.wbwbp-body.is-list .wbwbp-preview{display:none}
+.wbwbp-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwbp-bar input[type=search]{flex:1 1 200px;max-width:320px}
+.wbwbp-count{margin:10px 0;font-weight:600}
+.wbwbp-scroll{max-height:60vh;overflow:auto;border:1px solid #c3c4c7}
+.wbwbp-scroll table{min-width:760px;border:0}
+.wbwbp-scroll thead th,.wbwbp-scroll thead td{position:sticky;top:0;z-index:1;background:#fff;box-shadow:0 1px 0 #c3c4c7}
+.wbwbp-scroll td{padding:5px 8px;vertical-align:middle}
+.wbwbp-scroll th:nth-child(1){width:15%}
+.wbwbp-scroll th:nth-child(3),.wbwbp-scroll th:nth-child(4){width:13%}
+.wbwbp-scroll thead td{width:60px}
+.wbwbp-scroll td input{width:100%}
+.wbwbp-scroll [aria-invalid]{border-color:#b42318;box-shadow:0 0 0 1px #b42318}
+@media (max-width:1100px){.wbwbp-body{grid-template-columns:minmax(0,1fr);padding:14px}.wbwbp-preview{position:static}}

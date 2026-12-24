@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '16';
+	const DB_VERSION = '17';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -157,6 +157,7 @@ class WBWLM_Store {
 			'wbw-tire-size-calculator' => array( 'WBW Tire Size Calculator Plugin', 'plugin', '/wbw-tire-size-calculator-plugin/', 'automotive' ),
 			'wbw-tire-wheel-comparison' => array( 'WBW Tire and Wheel Comparison Calculator Plugin', 'plugin', '/wbw-tire-wheel-comparison-plugin/', 'automotive' ),
 			'wbw-wheel-offset-calculator' => array( 'WBW Wheel Offset Calculator Plugin', 'plugin', '/wbw-wheel-offset-calculator-plugin/', 'automotive' ),
+			'wbw-bolt-pattern-finder' => array( 'WBW Bolt Pattern Finder Plugin', 'plugin', '/wbw-bolt-pattern-finder-plugin/', 'automotive' ),
 		);
 		$out  = array();
 		foreach ( $list as $slug => $p ) {
