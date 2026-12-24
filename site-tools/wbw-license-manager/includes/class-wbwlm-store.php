@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '14';
+	const DB_VERSION = '15';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -155,6 +155,7 @@ class WBWLM_Store {
 			'wbw-car-depreciation' => array( 'WBW Car Depreciation Calculator Plugin', 'plugin', '/wbw-car-depreciation-plugin/', 'automotive' ),
 			'wbw-car-ownership-cost' => array( 'WBW Total Car Ownership Cost Calculator Plugin', 'plugin', '/wbw-car-ownership-cost-plugin/', 'automotive' ),
 			'wbw-tire-size-calculator' => array( 'WBW Tire Size Calculator Plugin', 'plugin', '/wbw-tire-size-calculator-plugin/', 'automotive' ),
+			'wbw-tire-wheel-comparison' => array( 'WBW Tire and Wheel Comparison Calculator Plugin', 'plugin', '/wbw-tire-wheel-comparison-plugin/', 'automotive' ),
 		);
 		$out  = array();
 		foreach ( $list as $slug => $p ) {
