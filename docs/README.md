@@ -11,7 +11,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Smart Cart | 1.2.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | /wbw-smart-cart-plugin/ |
 | WBW Orbit Search | 2.3.0 | `plugins/wbw-orbit-search/` | `dist/wbw-orbit-search.zip` | /wbw-orbit-search-plugin/ |
 | WBW Code Snippet | 1.1.0 | `plugins/wbw-code-snippet/` | `dist/wbw-code-snippet.zip` | /wbw-code-snippet-plugin/ |
-| WBW Property Manager | 1.1.5 | `plugins/wbw-property-manager/` | `dist/wbw-property-manager.zip` | /wbw-property-manager-plugin/ |
+| WBW Property Manager | 1.1.6 | `plugins/wbw-property-manager/` | `dist/wbw-property-manager.zip` | /wbw-property-manager-plugin/ |
 | WBW Property Search and Filter | 1.1.1 | `plugins/wbw-property-search/` | `dist/wbw-property-search.zip` | /wbw-property-search-plugin/ |
 | WBW Property Listings | 1.1.1 | `plugins/wbw-property-listings/` | `dist/wbw-property-listings.zip` | /wbw-property-listings-plugin/ |
 | WBW Property Details Pro | 1.1.2 | `plugins/wbw-property-details/` | `dist/wbw-property-details.zip` | /wbw-property-details-plugin/ |
@@ -35,6 +35,10 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Real Estate Membership | 1.0.0 | `plugins/wbw-membership/` | `dist/wbw-membership.zip` | /wbw-membership-plugin/ |
 | WBW Featured Property Manager | 1.0.0 | `plugins/wbw-featured-properties/` | `dist/wbw-featured-properties.zip` | /wbw-featured-properties-plugin/ |
 | WBW Property Investment Calculator | 1.0.0 | `plugins/wbw-investment-calculator/` | `dist/wbw-investment-calculator.zip` | /wbw-investment-calculator-plugin/ |
+| WBW AI Property Assistant | 1.0.0 | `plugins/wbw-ai-assistant/` | `dist/wbw-ai-assistant.zip` | /wbw-ai-property-assistant-plugin/ |
+| WBW Property Analytics | 1.0.0 | `plugins/wbw-property-analytics/` | `dist/wbw-property-analytics.zip` | /wbw-property-analytics-plugin/ |
+| WBW Real Estate SEO | 1.0.0 | `plugins/wbw-real-estate-seo/` | `dist/wbw-real-estate-seo.zip` | /wbw-real-estate-seo-plugin/ |
+| WBW Property Verification | 1.0.0 | `plugins/wbw-property-verification/` | `dist/wbw-property-verification.zip` | /wbw-property-verification-plugin/ |
 | WBW Auto Loan and EMI Calculator | 1.0.0 | `plugins/wbw-auto-loan-calculator/` | `dist/wbw-auto-loan-calculator.zip` | /wbw-auto-loan-calculator-plugin/ |
 | WBW Fuel Cost Calculator | 1.0.0 | `plugins/wbw-fuel-cost-calculator/` | `dist/wbw-fuel-cost-calculator.zip` | /wbw-fuel-cost-calculator-plugin/ |
 | WBW EV Charging Cost Calculator | 1.0.0 | `plugins/wbw-ev-charging-calculator/` | `dist/wbw-ev-charging-calculator.zip` | /wbw-ev-charging-calculator-plugin/ |
@@ -50,7 +54,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 All real-estate plugins except the Mortgage and EMI Calculator and Contact Buttons need an active Property Manager key.
 Those two work on their own and join in when Property Manager is active.
 
-Real-estate plan: 24 of the 30 plugins are done (01–24). Property Map ships Leaflet 1.9.4 and
+Real-estate plan: 28 of the 30 plugins are done (01–28). Property Map ships Leaflet 1.9.4 and
 Leaflet.markercluster 1.5.3 in `vendor/` (BSD-2 / MIT, licence files included) and uses OpenStreetMap tiles by default.
 
 ## License rules (every product, now and in future)

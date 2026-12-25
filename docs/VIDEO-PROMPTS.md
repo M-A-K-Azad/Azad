@@ -1157,3 +1157,84 @@ All four work with the free WBW Property Manager. Each plugin activates with a f
 **Tags:** wordpress real estate plugin, real estate payments, bkash wordpress, sslcommerz wordpress, stripe paypal wordpress, real estate membership plugin, agent membership plans, featured listings plugin, paid featured property, investment calculator, rental yield calculator, roi calculator, cash flow calculator, free wordpress plugin, real estate website, WBW, webbuilderwordpress
 
 **Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
+
+---
+
+## 28. Short / Reel / TikTok – WBW Real Estate batch 7 (29 s, 9:16)
+
+File: `docs/videos/wbw-real-estate-7-short.mp4` · Cover: `docs/videos/wbw-real-estate-7-short-cover.jpg`
+Live copy: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-7-short.mp4
+Narrated from the start: female voiceover, background music ducked under the voice, and word-by-word animated captions.
+Narration in `docs/videos/wbw-real-estate-7-narration.txt`. Posted 25 Dec 2026 to Facebook (Reel), Instagram (Reel) and TikTok.
+
+```
+Vertical 9:16 short, 29 seconds. Teal gradient, Poppins titles with an amber highlight word, real screenshots,
+gentle zoom, word-by-word captions near the bottom.
+
+1 (0–5 s)   Hook: "An AI assistant for your listings" over a saved chat
+2 (5–9 s)   The chat on a phone with a property card. Title: "Finds homes in seconds"
+3 (9–14 s)  Analytics dashboard. Title: "Which homes get calls?"
+4 (14–19 s) SEO title templates. Title: "Get found on Google"
+5 (19–23 s) "Get Verified" page on a phone. Title: "Show buyers you are real"
+6 (23–29 s) End card: "100% FREE", "AI Assistant · Analytics · SEO · Verification",
+            "webbuilderwordpress.com", "Link in bio"
+```
+
+**YouTube Shorts title:** An AI assistant for your property website 🤖🏡 + Analytics, SEO, Verified badges – 4 FREE WordPress plugins #shorts
+**Description:** Visitors ask in plain words and get matching homes, see which listings get calls and WhatsApp clicks, get every listing found on Google and give buyers Verified badges. Free download + tutorials: https://webbuilderwordpress.com/free-plugins/ #shorts #WordPress #RealEstate
+
+---
+
+## 29. WBW Real Estate batch 7 – YouTube tutorial (2:13)
+
+File: `docs/videos/wbw-real-estate-7-tutorial-narrated.mp4` · Thumbnail: `docs/videos/wbw-real-estate-7-tutorial-thumbnail.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-7-tutorial-voiceover.mp4 and
+https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-7-tutorial-thumbnail.jpg
+Embedded on the four tutorial pages and posted to LinkedIn on 25 Dec 2026. Not yet on YouTube: the free Windsor plan
+allows one upload a day and that day's upload was already used.
+
+**Title:** AI Property Assistant, Analytics, SEO and Verification – 4 FREE Real Estate Plugins for WordPress
+
+**Description:**
+
+```
+Make your WordPress property website smarter, free: an AI assistant that finds homes from plain-word questions, analytics for every listing, SEO that gets listings found on Google, and Verified badges buyers trust.
+
+⬇ Download free: https://webbuilderwordpress.com/free-plugins/
+🔑 Get your free monthly keys: https://webbuilderwordpress.com/get-license-key/
+
+Step-by-step tutorials:
+• WBW AI Property Assistant – https://webbuilderwordpress.com/wbw-ai-property-assistant-plugin/
+• WBW Property Analytics – https://webbuilderwordpress.com/wbw-property-analytics-plugin/
+• WBW Real Estate SEO – https://webbuilderwordpress.com/wbw-real-estate-seo-plugin/
+• WBW Property Verification – https://webbuilderwordpress.com/wbw-property-verification-plugin/
+
+Chapters
+0:00 Want a smarter property website?
+0:07 Get your free keys
+0:17 Visitors ask in plain words
+0:25 Answers as property cards
+0:32 Hands over to a person
+0:39 Claude, OpenAI or Gemini
+0:47 Every chat on your dashboard
+0:53 Full screen on phones
+0:59 See what really works
+1:06 Compare every property
+1:12 Agents and leads
+1:17 Friendly to privacy
+1:23 Titles that sell
+1:31 Sharing cards for WhatsApp
+1:36 Google understands listings
+1:43 An SEO check
+1:49 A Verified badge buyers trust
+1:57 Review documents safely
+2:03 Download free
+
+All four work with the free WBW Property Manager. Each plugin activates with a free monthly key, and you get a reminder 5 days before it needs renewing.
+
+#WordPress #RealEstate #WordPressPlugin #RealEstateWebsite #PropTech
+```
+
+**Tags:** ai property assistant, real estate chatbot, property analytics, real estate seo, property schema, property verification, verified agent badge, free wordpress plugin, real estate website, wordpress tutorial, WBW, webbuilderwordpress
+
+**Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
