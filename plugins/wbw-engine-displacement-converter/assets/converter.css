@@ -1,0 +1,96 @@
+/* WBW Engine Displacement Converter. Everything is scoped to .wbwed; the layout follows the space it gets, not the screen. */
+.wbwed{container-type:inline-size;margin:0 0 28px;color:var(--wbwed-t)}
+.wbwed,.wbwed *,.wbwed *::before{box-sizing:border-box}
+.wbwed [hidden]{display:none!important}
+.wbwed-card{--line:color-mix(in srgb,var(--wbwed-t) 16%,var(--wbwed-bg));--soft:color-mix(in srgb,var(--wbwed-t) 72%,var(--wbwed-bg));--field:color-mix(in srgb,var(--wbwed-t) 45%,var(--wbwed-bg));padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--wbwed-bg);font-size:16px;line-height:1.45}
+.wbwed-head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin:0 0 20px}
+.wbwed .wbwed-title{margin:0;padding:0;font-size:22px;line-height:1.2;font-weight:700;color:inherit}
+.wbwed-field{margin:0 0 16px}
+.wbwed .wbwed-field>label{display:block;margin:0 0 6px;color:inherit;font-size:15px;font-weight:600}
+.wbwed-input{display:flex;align-items:stretch;height:48px;border:1px solid var(--field);border-radius:10px;background:var(--wbwed-bg);overflow:hidden}
+.wbwed-input:focus-within{border-color:var(--wbwed-a);box-shadow:0 0 0 2px var(--wbwed-a)}
+.wbwed-input:has([aria-invalid]){border-color:#b42318}
+.wbwed .wbwed-input input{flex:1;min-width:0;width:auto;height:100%;margin:0;padding:0 12px;border:0;border-radius:0;outline:0;box-shadow:none;background:transparent;color:inherit;font:inherit;font-size:17px;font-variant-numeric:tabular-nums}
+.wbwed-unit{display:grid;place-items:center;padding:0 0 0 12px;color:var(--soft)}
+.wbwed .wbwed-input input+.wbwed-unit{padding:0 14px 0 0}
+.wbwed .wbwed-err{margin:6px 0 0;padding:4px 8px;border-radius:6px;background:#fef3f2;color:#b42318;font-size:14px}
+.wbwed .wbwed-btn{min-height:46px;margin:0;padding:0 20px;border:1px solid var(--wbwed-a);border-radius:10px;background:var(--wbwed-a);color:var(--wbwed-ai);font:inherit;font-weight:600;line-height:1.2;text-transform:none;letter-spacing:normal;box-shadow:none;cursor:pointer}
+.wbwed .wbwed-btn:hover{filter:brightness(.92)}
+.wbwed .wbwed-btn.is-quiet{border-color:var(--field);background:var(--wbwed-bg);color:inherit}
+.wbwed .wbwed-btn:focus-visible,.wbwed-out:focus-visible{outline:2px solid var(--wbwed-a);outline-offset:2px}
+.wbwed .wbwed-btn:disabled{opacity:.5;cursor:not-allowed}
+.wbwed-out:focus{outline:0}
+.wbwed .wbwed-warn{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:#fff4e5;color:#7a2e0e;font-size:14px}
+.wbwed .wbwed-select{display:block;appearance:auto;width:100%;max-width:none;height:48px;margin:0;padding:0 10px;border:1px solid var(--field);border-radius:10px;background:var(--wbwed-bg);color:inherit;font:inherit;box-shadow:none;text-overflow:ellipsis}
+.wbwed .wbwed-select:focus-visible{outline:2px solid var(--wbwed-a);outline-offset:1px}
+.wbwed .wbwed-note{margin:18px 0 0;font-size:14px;color:var(--soft)}
+.wbwed-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wbwed form{margin:0;padding:0}
+.wbwed-select option{background:var(--wbwed-bg);color:var(--wbwed-t)}
+.wbwed .wbwed-modes{display:grid;grid-template-columns:1fr 1fr;gap:4px;min-width:0;margin:0 0 20px;padding:4px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--wbwed-t) 5%,var(--wbwed-bg))}
+.wbwed .wbwed-modes label{position:relative;display:block;margin:0;color:inherit}
+.wbwed .wbwed-modes input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.wbwed-modes span{display:grid;place-items:center;min-height:44px;padding:6px 8px;border-radius:9px;font-size:16px;font-weight:600;line-height:1.2;text-align:center}
+.wbwed-modes input:checked+span{background:var(--wbwed-a);color:var(--wbwed-ai)}
+.wbwed-modes input:focus-visible+span{outline:2px solid var(--wbwed-a);outline-offset:2px}
+.wbwed-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}
+.wbwed-out{margin-top:4px;padding:18px;border-radius:14px;background:color-mix(in srgb,var(--wbwed-a) 8%,var(--wbwed-bg))}
+.wbwed .wbwed-out h4{margin:0 0 12px;padding:0;color:inherit;font-size:18px;line-height:1.3;font-weight:700}
+.wbwed .wbwed-tiles,.wbwed .wbwed-more{margin:0;padding:0}
+.wbwed-tiles{display:grid;grid-template-columns:minmax(0,1fr);gap:0 16px}
+.wbwed-tiles>div{display:flex;gap:4px 12px;align-items:baseline;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)}
+.wbwed .wbwed-out dt,.wbwed .wbwed-out dd{margin:0;padding:0;color:inherit}
+.wbwed .wbwed-tiles dt{color:var(--soft);font-size:15px;font-weight:400}
+.wbwed .wbwed-tiles dd{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;text-align:end;overflow-wrap:anywhere}
+.wbwed-tiles>.is-main{display:block;padding:14px 16px;margin-bottom:8px;border:0;border-radius:12px;background:var(--wbwed-a);color:var(--wbwed-ai)}
+.wbwed .wbwed-tiles .is-main dt{color:inherit}
+.wbwed .wbwed-tiles .is-main dd{font-size:34px;line-height:1.2;text-align:start}
+.wbwed .wbwed-tiles .is-main dd small{display:block;margin-top:4px;font-size:14px;font-weight:400}
+.wbwed-more{display:grid;gap:8px 24px;border-top:1px solid var(--line)}
+.wbwed .wbwed-more{padding:12px 0 0;font-size:15px}
+.wbwed .wbwed-more dt{font-weight:600}
+.wbwed .wbwed-more dd{overflow-wrap:anywhere}
+.wbwed .wbwed-about{margin:12px 0 0;font-size:14px;color:var(--soft)}
+.wbwed .wbwed-empty{margin:0;color:var(--soft)}
+.wbwed-tools{display:flex;justify-content:flex-end;margin:14px 0 0}
+.wbwed .wbwed-table{display:table;width:100%;margin:26px 0 0;border:1px solid var(--line);border-spacing:0;border-collapse:separate;border-radius:12px;table-layout:auto;background:var(--wbwed-bg);font-size:16px;font-variant-numeric:tabular-nums}
+.wbwed .wbwed-table caption{caption-side:top;padding:0 0 10px;color:inherit;font-size:18px;line-height:1.3;font-weight:700;text-align:start}
+.wbwed .wbwed-table caption small{display:block;margin-top:4px;color:var(--soft);font-size:14px;font-weight:400}
+.wbwed .wbwed-table th,.wbwed .wbwed-table td{padding:9px 12px;border:0;border-top:1px solid var(--line);background:none;color:inherit;text-align:end;vertical-align:middle}
+.wbwed .wbwed-table td{white-space:nowrap}
+.wbwed .wbwed-table th:first-child{text-align:start;font-weight:600;white-space:nowrap}
+.wbwed .wbwed-table thead th{border-top:0;background:var(--wbwed-a);color:var(--wbwed-ai);font-size:15px;line-height:1.25;font-weight:600}
+.wbwed .wbwed-table thead th:first-child{border-start-start-radius:11px}
+.wbwed .wbwed-table thead th:last-child{border-start-end-radius:11px}
+.wbwed .wbwed-table tr.is-now>*{background:color-mix(in srgb,var(--wbwed-a) 16%,var(--wbwed-bg));font-weight:700}
+.wbwed .wbwed-table tbody tr:last-child>:first-child{border-end-start-radius:11px}
+.wbwed .wbwed-table tbody tr:last-child>:last-child{border-end-end-radius:11px}
+@container (max-width:419px){
+	.wbwed-card{padding:14px}
+	.wbwed-out{padding:14px}
+	.wbwed .wbwed-table{font-size:15px}
+	.wbwed .wbwed-table th,.wbwed .wbwed-table td{padding:8px 5px}
+	.wbwed .wbwed-table th:first-child{padding-inline-start:9px}
+	.wbwed .wbwed-table th:last-child,.wbwed .wbwed-table td:last-child{padding-inline-end:9px}
+	.wbwed .wbwed-table thead th{font-size:14px}
+	.wbwed .wbwed-input input{padding:0 4px 0 10px}
+	.wbwed .wbwed-input input+.wbwed-unit{padding:0 10px 0 0}
+}
+/* The cc column repeats the liters, so it is the one to go. */
+@container (max-width:319px){
+	.wbwed .wbwed-table :is(th,td):nth-child(2){display:none}
+}
+@container (max-width:279px){
+	.wbwed-fields{grid-template-columns:minmax(0,1fr)}
+}
+@container (min-width:560px){
+	.wbwed-card{padding:28px}
+	.wbwed-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+	.wbwed-tiles>div{display:block;border-top:0}
+	.wbwed .wbwed-tiles dd{font-size:22px;text-align:start}
+	.wbwed-tiles>.is-main{grid-column:1/-1}
+	.wbwed-more{grid-template-columns:auto auto 1fr}
+}
+@container (min-width:680px){
+	.wbwed-fields.is-four{grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr))}
+}
