@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '21';
+	const DB_VERSION = '22';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -165,6 +165,7 @@ class WBWLM_Store {
 			'wbw-auto-unit-converter' => array( 'WBW Automotive Unit Converter Plugin', 'plugin', '/wbw-automotive-unit-converter-plugin/', 'automotive' ),
 			'wbw-vehicle-dimension-converter' => array( 'WBW Vehicle Dimension Converter Plugin', 'plugin', '/wbw-vehicle-dimension-converter-plugin/', 'automotive' ),
 			'wbw-engine-displacement-converter' => array( 'WBW Engine Displacement Converter Plugin', 'plugin', '/wbw-engine-displacement-converter-plugin/', 'automotive' ),
+			'wbw-fuel-economy-converter' => array( 'WBW Fuel Economy Converter Plugin', 'plugin', '/wbw-fuel-economy-converter-plugin/', 'automotive' ),
 		);
 		$out  = array();
 		foreach ( $list as $slug => $p ) {

@@ -1,0 +1,30 @@
+/* Settings → Fuel Economy Converter */
+.wbwmpg-admin{max-width:1240px}
+.wbwmpg-admin hr.wp-header-end{border:0;margin:0}
+.wbwmpg-admin [hidden]{display:none!important}
+.wbwmpg-hero{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:18px 0 16px;padding:22px 26px;border-radius:16px;color:#fff;background:linear-gradient(110deg,#111827 0 72%,#1e3a8a 72% 100%)}
+.wbwmpg-logo{display:grid;place-items:center;width:60px;height:60px;border-radius:14px;background:#fff;color:#111827;font:800 19px/1 system-ui,sans-serif}
+.wbwmpg-hero-t{flex:1;min-width:240px}
+.wbwmpg-hero h1{margin:0 0 4px;padding:0;color:#fff;font-size:24px;font-weight:700}
+.wbwmpg-hero p{margin:0;font-size:14px;color:#e5e7eb}
+.wbwmpg-ver{font-size:13px;font-weight:500;color:#d1d5db}
+.wbwmpg-pill{padding:7px 14px;border-radius:99px;background:#fff;color:#111827;font-weight:600;text-decoration:none}
+.wbwmpg-pill:hover,.wbwmpg-pill:focus{color:#1e3a8a}
+.wbwmpg-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid #c3c4c7}
+.wbwmpg-tabs a{margin-bottom:-1px;padding:11px 16px;border:1px solid transparent;border-radius:10px 10px 0 0;color:#50575e;font-size:14px;font-weight:600;text-decoration:none}
+.wbwmpg-tabs a:hover{color:#1e3a8a}
+.wbwmpg-tabs a.is-active{border-color:#c3c4c7 #c3c4c7 #fff;background:#fff;color:#1e3a8a}
+.wbwmpg-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start;padding:20px 26px 26px;border:1px solid #c3c4c7;border-top:0;border-radius:0 0 14px 14px;background:#fff}
+.wbwmpg-save{margin-top:18px;padding-top:16px;border-top:1px solid #dcdcde}
+.wbwmpg-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwmpg-presets i{display:inline-block;width:26px;height:14px;margin-right:8px;border-radius:4px;vertical-align:-2px}
+.wbwmpg-admin .wbwmpg-contrast{padding:10px 12px}
+.wbwmpg-preview{position:sticky;top:48px}
+.wbwmpg-preview h2{margin:6px 0 0}
+.wbwmpg-preview .description{margin:4px 0 14px}
+.wbwmpg-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 26px;margin:8px 0 20px 18px}
+.wbwmpg-steps li::marker{font-weight:700;color:#1e3a8a}
+.wbwmpg-steps h3{margin:0 0 4px;font-size:14px}
+.wbwmpg-steps p{margin:0 0 10px}
+.wbwmpg-main pre{margin:0 0 10px;padding:12px 14px;border-radius:8px;background:#f0f0f1;white-space:pre-wrap;overflow-wrap:anywhere}
+@media (max-width:1100px){.wbwmpg-body{grid-template-columns:minmax(0,1fr);padding:14px}.wbwmpg-preview{position:static}}
