@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '18';
+	const DB_VERSION = '19';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -148,6 +148,10 @@ class WBWLM_Store {
 			'wbw-featured-properties' => array( 'WBW Featured Property Manager Plugin', 'plugin', '/wbw-featured-properties-plugin/', 'real-estate' ),
 			'wbw-payments'            => array( 'WBW Real Estate Payments Plugin', 'plugin', '/wbw-payments-plugin/', 'real-estate' ),
 			'wbw-investment-calculator' => array( 'WBW Property Investment Calculator Plugin', 'plugin', '/wbw-investment-calculator-plugin/', 'real-estate' ),
+			'wbw-ai-assistant'          => array( 'WBW AI Property Assistant Plugin', 'plugin', '/wbw-ai-property-assistant-plugin/', 'real-estate' ),
+			'wbw-property-analytics'    => array( 'WBW Property Analytics Plugin', 'plugin', '/wbw-property-analytics-plugin/', 'real-estate' ),
+			'wbw-real-estate-seo'       => array( 'WBW Real Estate SEO Plugin', 'plugin', '/wbw-real-estate-seo-plugin/', 'real-estate' ),
+			'wbw-property-verification' => array( 'WBW Property Verification Plugin', 'plugin', '/wbw-property-verification-plugin/', 'real-estate' ),
 			'wbw-auto-loan-calculator'  => array( 'WBW Auto Loan and EMI Calculator Plugin', 'plugin', '/wbw-auto-loan-calculator-plugin/', 'automotive' ),
 			'wbw-fuel-cost-calculator'  => array( 'WBW Fuel Cost Calculator Plugin', 'plugin', '/wbw-fuel-cost-calculator-plugin/', 'automotive' ),
 			'wbw-ev-charging-calculator' => array( 'WBW EV Charging Cost Calculator Plugin', 'plugin', '/wbw-ev-charging-calculator-plugin/', 'automotive' ),

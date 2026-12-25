@@ -13,7 +13,8 @@
 .wbwan-tile em.up{background:#e7f7ef;color:#067647}.wbwan-tile em.down{background:#fdecec;color:#b42318}
 .wbwan-card{border:1px solid #e6ebf0;border-radius:14px;padding:14px 18px;margin:16px 0;background:#fff}
 .wbwan-card h3{margin:0 0 10px;font-size:15px}
-.wbwan-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.wbwan-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.wbwan-cols .wbwan-card{min-width:0;overflow-x:auto}
 .wbwan-cols .wbwan-card{margin:0}
 .wbwan-chart{width:100%;height:auto;display:block}
 .wbwan-chart text{font-size:11px;fill:#8a9099}

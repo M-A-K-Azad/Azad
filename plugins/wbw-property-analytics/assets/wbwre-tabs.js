@@ -17,7 +17,9 @@
 			history.replaceState(null, '', '#' + id);
 		});
 		var h = location.hash.slice(1);
-		show(h && $panels.filter('[data-panel="' + h + '"]').length ? h : $tabs.first().attr('href').slice(1));
+		if ($tabs.length) {
+			show(h && $panels.filter('[data-panel="' + h + '"]').length ? h : $tabs.first().attr('href').slice(1));
+		}
 		if ($.fn.wpColorPicker) {
 			$('.wbwre-color').wpColorPicker({ change: function (e, ui) { $(e.target).val(ui.color.toString()).trigger('wbwre:change'); }, clear: function (e) { $(e.target).closest('.wp-picker-container').find('.wbwre-color').trigger('wbwre:change'); } });
 		}

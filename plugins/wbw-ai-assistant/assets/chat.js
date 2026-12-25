@@ -62,6 +62,13 @@
 		var host = document.querySelector('[data-wbwai-inline]');
 		C.inline = !!host;
 		var root = el('div', 'wbwai wbwai-' + C.position + (C.inline ? ' wbwai-inline' : ''));
+		// WBW Contact Buttons on the same side: sit above its button instead of on top of it.
+		if (!C.inline && document.querySelector('.wbwcb.wbwcb-pos-' + C.position)) {
+			root.className += ' wbwai-stack';
+		}
+		if (!C.inline && document.querySelector('.wbwcb.wbwcb-m-bar')) {
+			root.className += ' wbwai-above-bar';
+		}
 		root.style.setProperty('--wbwai-accent', C.accent);
 
 		var panel = el('section', 'wbwai-panel');

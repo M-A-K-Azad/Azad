@@ -326,7 +326,7 @@ class WBWAI_Tools {
 			$add['agent'] = trim( $p['agent_name'] . ( $p['agent_title'] ? ', ' . $p['agent_title'] : '' ) );
 		}
 		if ( $o['src_content'] ) {
-			$add['description'] = mb_substr( trim( preg_replace( '/\s+/', ' ', wp_strip_all_tags( strip_shortcodes( get_post_field( 'post_content', $id ) ) ) ) ), 0, 1500 );
+			$add['description'] = mb_substr( trim( preg_replace( '/\s+/', ' ', wp_strip_all_tags( preg_replace( '/<[^>]+>/', ' $0', strip_shortcodes( get_post_field( 'post_content', $id ) ) ) ) ) ), 0, 1500 );
 		}
 		self::$cards[] = (int) $id;
 		self::$cards   = array_values( array_unique( self::$cards ) );
@@ -588,8 +588,9 @@ class WBWAI_Tools {
 		if ( is_wp_error( $terms ) ) {
 			return '';
 		}
-		foreach ( $terms as $t ) {
-			foreach ( $needles as $n ) {
+		// The first needle is the most specific: "rent" must win over "lease".
+		foreach ( $needles as $n ) {
+			foreach ( $terms as $t ) {
 				if ( false !== stripos( $t->name . ' ' . $t->slug, $n ) ) {
 					return $t->name;
 				}

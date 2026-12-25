@@ -250,10 +250,14 @@ class WBWSEO_Core {
 		};
 		$out = preg_replace_callback(
 			'/\[([^\[\]]*)\]/',
-			static function ( $m ) use ( $vars, $fill ) {
+			static function ( $m ) use ( $vars, $fill, $tpl ) {
 				if ( preg_match_all( '/%([a-z_]+)%/', $m[1], $names ) ) {
 					foreach ( $names[1] as $n ) {
 						if ( ! isset( $vars[ $n ] ) || '' === trim( (string) $vars[ $n ] ) ) {
+							return '';
+						}
+						// "in %location%" adds nothing when the title already names the area.
+						if ( in_array( $n, array( 'location', 'city' ), true ) && false === strpos( $m[1], '%title%' ) && false !== strpos( (string) $tpl, '%title%' ) && ! empty( $vars['title'] ) && false !== mb_stripos( (string) $vars['title'], (string) $vars[ $n ] ) ) {
 							return '';
 						}
 					}
@@ -265,6 +269,7 @@ class WBWSEO_Core {
 		$out = $fill( $out );
 		$sep = preg_quote( (string) ( $vars['sep'] ?? '' ), '/' );
 		$out = preg_replace( '/\s+/u', ' ', $out );
+		$out = preg_replace( '/\bfor\s+for\b/iu', 'for', $out ); // "Apartment for For Sale".
 		$out = preg_replace( '/\s+([.,;:!?])/u', '$1', $out );
 		$out = preg_replace( '/([.,;:])(?:\s*[.,;:])+/u', '$1', $out );
 		if ( $sep ) {

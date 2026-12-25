@@ -2,6 +2,7 @@
 .wbwai{--wbwai-accent:#0e7c66;--wbwai-ink:#0f1f1b;--wbwai-mute:#5f6f6a;--wbwai-line:#e3ebe8;--wbwai-bg:#f6f9f8;position:fixed;bottom:20px;z-index:99990;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--wbwai-ink)}
 .wbwai *{box-sizing:border-box}
 .wbwai-right{right:20px}.wbwai-left{left:20px}
+.wbwai.wbwai-stack:not(.is-open){bottom:100px}
 .wbwai button{font:inherit;cursor:pointer}
 .wbwai-fab{display:flex;align-items:center;gap:10px;border:0;border-radius:999px;padding:14px 20px 14px 16px;background:var(--wbwai-accent);color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.22);font-weight:600;transition:transform .2s,box-shadow .2s}
 .wbwai-fab:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(0,0,0,.28)}
@@ -17,7 +18,8 @@
 .wbwai-online{color:#7dffb5;font-size:10px}
 .wbwai-icon{display:grid;place-items:center;width:34px;height:34px;border:0;border-radius:50%;background:transparent;color:#fff}
 .wbwai-icon:hover{background:rgba(255,255,255,.16)}
-.wbwai-log{flex:1;overflow-y:auto;padding:16px 14px;background:var(--wbwai-bg);display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.wbwai-log{flex:1;min-height:0;overflow-y:auto;padding:16px 14px;background:var(--wbwai-bg);display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.wbwai-log>*{flex-shrink:0}
 .wbwai-msg{max-width:86%;padding:10px 14px;border-radius:16px;word-wrap:break-word;animation:wbwai-pop .18s ease-out}
 .wbwai-msg p{margin:0}.wbwai-msg p+p{margin-top:8px}
 @keyframes wbwai-pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -33,7 +35,7 @@
 .wbwai-chip:hover{background:color-mix(in srgb,var(--wbwai-accent) 10%,#fff)}
 .wbwai-consent{background:#fff;border:1px dashed var(--wbwai-line);border-radius:14px;padding:10px 12px;font-size:13px;color:var(--wbwai-mute)}
 .wbwai-consent p{margin:0 0 4px;width:100%}
-.wbwai-cards{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 8px;scroll-snap-type:x mandatory}
+.wbwai-cards{flex-shrink:0;display:flex;gap:10px;overflow-x:auto;padding:2px 2px 8px;scroll-snap-type:x mandatory}
 .wbwai-card{flex:0 0 210px;scroll-snap-align:start;background:#fff;border:1px solid var(--wbwai-line);border-radius:14px;overflow:hidden;text-decoration:none!important;color:inherit!important;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
 .wbwai-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,31,27,.12)}
 .wbwai-card img,.wbwai-noimg{width:100%;height:118px;object-fit:cover;display:block;background:#e9f1ee}
@@ -64,6 +66,8 @@
 .wbwai-inline .wbwai-panel{width:100%;max-width:760px;height:620px;margin:0 auto;box-shadow:0 12px 40px rgba(15,31,27,.14);animation:none}
 @media (max-width:520px){
 	.wbwai:not(.wbwai-inline){bottom:14px}
+	.wbwai.wbwai-stack:not(.is-open){bottom:90px}
+	.wbwai.wbwai-above-bar:not(.is-open){bottom:84px}
 	.wbwai-right{right:14px}.wbwai-left{left:14px}
 	.wbwai-fab-t{display:none}
 	.wbwai-fab{padding:16px}
