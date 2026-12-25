@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-class WBWAL_Settings {
+class WBWLN_Settings {
 
 	const PAGE = 'wbw-auto-loan-calculator';
 
@@ -15,8 +15,8 @@ class WBWAL_Settings {
 		add_action( 'admin_menu', array( __CLASS__, 'menu' ) );
 		add_action( 'admin_init', array( __CLASS__, 'register' ) );
 		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'assets' ) );
-		add_action( 'admin_post_wbwal_reset', array( __CLASS__, 'reset' ) );
-		add_filter( 'plugin_action_links_' . plugin_basename( WBWAL_FILE ), array( __CLASS__, 'action_links' ) );
+		add_action( 'admin_post_wbwln_reset', array( __CLASS__, 'reset' ) );
+		add_filter( 'plugin_action_links_' . plugin_basename( WBWLN_FILE ), array( __CLASS__, 'action_links' ) );
 	}
 
 	public static function url() {
@@ -34,8 +34,8 @@ class WBWAL_Settings {
 
 	public static function register() {
 		register_setting(
-			'wbwal_group',
-			WBWAL_Core::OPTION,
+			'wbwln_group',
+			WBWLN_Core::OPTION,
 			array(
 				'type'              => 'array',
 				'sanitize_callback' => array( __CLASS__, 'sanitize' ),
@@ -45,8 +45,8 @@ class WBWAL_Settings {
 
 	public static function sanitize( $in ) {
 		$in  = is_array( $in ) ? $in : array();
-		$d   = WBWAL_Core::defaults();
-		$all = WBWAL_Core::currencies();
+		$d   = WBWLN_Core::defaults();
+		$all = WBWLN_Core::currencies();
 		$num = static function ( $key, $min, $max ) use ( $in, $d ) {
 			$v = isset( $in[ $key ] ) && is_scalar( $in[ $key ] ) ? str_replace( array( ',', ' ' ), '', (string) $in[ $key ] ) : '';
 			return is_numeric( $v ) ? min( $max, max( $min, round( (float) $v, 4 ) ) ) : $d[ $key ];
@@ -61,7 +61,7 @@ class WBWAL_Settings {
 		$out               = array(
 			'title'      => $text( 'title' ),
 			'disclaimer' => $text( 'disclaimer' ),
-			'max_years'  => (int) $num( 'max_years', 1, WBWAL_Core::TERM_LIMIT ),
+			'max_years'  => (int) $num( 'max_years', 1, WBWLN_Core::TERM_LIMIT ),
 			'max_rate'   => $num( 'max_rate', 1, 100 ),
 			'price'      => $num( 'price', 1, 1e12 ),
 			'fees'       => $num( 'fees', 0, 1e12 ),
@@ -91,9 +91,9 @@ class WBWAL_Settings {
 		if ( ! current_user_can( 'manage_options' ) ) {
 			wp_die( esc_html__( 'You are not allowed to do this.', 'wbw-auto-loan-calculator' ), 403 );
 		}
-		check_admin_referer( 'wbwal_reset' );
-		delete_option( WBWAL_Core::OPTION );
-		wp_safe_redirect( add_query_arg( 'wbwal_reset', 1, self::url() ) );
+		check_admin_referer( 'wbwln_reset' );
+		delete_option( WBWLN_Core::OPTION );
+		wp_safe_redirect( add_query_arg( 'wbwln_reset', 1, self::url() ) );
 		exit;
 	}
 
@@ -102,13 +102,13 @@ class WBWAL_Settings {
 			return;
 		}
 		wp_enqueue_style( 'wp-color-picker' );
-		wp_enqueue_style( 'wbwal' );
-		wp_enqueue_script( 'wbwal' );
-		wp_enqueue_style( 'wbwal-admin', WBWAL_URL . 'assets/admin.css', array(), WBWAL_VERSION );
-		wp_enqueue_script( 'wbwal-admin', WBWAL_URL . 'assets/admin.js', array( 'jquery', 'wp-color-picker' ), WBWAL_VERSION, true );
+		wp_enqueue_style( 'wbwln' );
+		wp_enqueue_script( 'wbwln' );
+		wp_enqueue_style( 'wbwln-admin', WBWLN_URL . 'assets/admin.css', array(), WBWLN_VERSION );
+		wp_enqueue_script( 'wbwln-admin', WBWLN_URL . 'assets/admin.js', array( 'jquery', 'wp-color-picker' ), WBWLN_VERSION, true );
 		wp_localize_script(
-			'wbwal-admin',
-			'WBWAL_ADMIN',
+			'wbwln-admin',
+			'WBWLN_ADMIN',
 			array(
 				'reset' => __( 'Put every setting back to its original value? Your license key is kept.', 'wbw-auto-loan-calculator' ),
 			)
@@ -118,12 +118,12 @@ class WBWAL_Settings {
 	/* ------------------------------------------------------------ fields */
 
 	private static function name( $key ) {
-		return WBWAL_Core::OPTION . '[' . $key . ']';
+		return WBWLN_Core::OPTION . '[' . $key . ']';
 	}
 
 	private static function input( $o, $key, $suffix = '', $class = 'small-text' ) {
 		printf(
-			'<input type="text" id="wbwal_%1$s" class="%2$s" name="%3$s" value="%4$s"> %5$s',
+			'<input type="text" id="wbwln_%1$s" class="%2$s" name="%3$s" value="%4$s"> %5$s',
 			esc_attr( $key ),
 			esc_attr( $class ),
 			esc_attr( self::name( $key ) ),
@@ -133,7 +133,7 @@ class WBWAL_Settings {
 	}
 
 	private static function select( $o, $key, $options, $label = '' ) {
-		printf( '<select id="wbwal_%1$s" name="%2$s"%3$s>', esc_attr( $key ), esc_attr( self::name( $key ) ), $label ? ' aria-label="' . esc_attr( $label ) . '"' : '' );
+		printf( '<select id="wbwln_%1$s" name="%2$s"%3$s>', esc_attr( $key ), esc_attr( self::name( $key ) ), $label ? ' aria-label="' . esc_attr( $label ) . '"' : '' );
 		foreach ( $options as $value => $text ) {
 			printf( '<option value="%1$s" %2$s>%3$s</option>', esc_attr( $value ), selected( $o[ $key ], $value, false ), esc_html( $text ) );
 		}
@@ -145,7 +145,7 @@ class WBWAL_Settings {
 	}
 
 	private static function row( $key, $label ) {
-		echo '<tr><th scope="row">' . ( $key ? '<label for="wbwal_' . esc_attr( $key ) . '">' . esc_html( $label ) . '</label>' : esc_html( $label ) ) . '</th><td>';
+		echo '<tr><th scope="row">' . ( $key ? '<label for="wbwln_' . esc_attr( $key ) . '">' . esc_html( $label ) . '</label>' : esc_html( $label ) ) . '</th><td>';
 	}
 
 	/** Colour presets: accent, interest, background, text. */
@@ -165,8 +165,8 @@ class WBWAL_Settings {
 		if ( ! current_user_can( 'manage_options' ) ) {
 			return;
 		}
-		$o     = WBWAL_Core::options();
-		$all   = WBWAL_Core::currencies();
+		$o     = WBWLN_Core::options();
+		$all   = WBWLN_Core::currencies();
 		$names = array();
 		foreach ( $all as $code => $c ) {
 			$names[ $code ] = $code . ' – ' . $c[0] . ' (' . trim( $c[1] ) . ')';
@@ -180,30 +180,30 @@ class WBWAL_Settings {
 			'how-to'   => __( 'How to Use', 'wbw-auto-loan-calculator' ),
 		);
 		?>
-		<div class="wrap wbwal-admin">
+		<div class="wrap wbwln-admin">
 			<hr class="wp-header-end">
-			<div class="wbwal-hero">
-				<div class="wbwal-logo">WBW</div>
-				<div class="wbwal-hero-t">
-					<h1><?php esc_html_e( 'WBW Auto Loan and EMI Calculator', 'wbw-auto-loan-calculator' ); ?> <span class="wbwal-ver">v<?php echo esc_html( WBWAL_VERSION ); ?></span></h1>
+			<div class="wbwln-hero">
+				<div class="wbwln-logo">WBW</div>
+				<div class="wbwln-hero-t">
+					<h1><?php esc_html_e( 'WBW Auto Loan and EMI Calculator', 'wbw-auto-loan-calculator' ); ?> <span class="wbwln-ver">v<?php echo esc_html( WBWLN_VERSION ); ?></span></h1>
 					<p><?php esc_html_e( 'Show car buyers their monthly installment, total interest and full cost before they call you.', 'wbw-auto-loan-calculator' ); ?></p>
 				</div>
-				<a class="wbwal-pill" href="<?php echo esc_url( admin_url( 'options-general.php?page=wbw-licenses' ) ); ?>"><?php esc_html_e( 'License key active', 'wbw-auto-loan-calculator' ); ?></a>
+				<a class="wbwln-pill" href="<?php echo esc_url( admin_url( 'options-general.php?page=wbw-licenses' ) ); ?>"><?php esc_html_e( 'License key active', 'wbw-auto-loan-calculator' ); ?></a>
 			</div>
-			<?php if ( isset( $_GET['wbwal_reset'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended ?>
+			<?php if ( isset( $_GET['wbwln_reset'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended ?>
 				<div class="notice notice-success inline"><p><?php esc_html_e( 'All settings are back to their original values.', 'wbw-auto-loan-calculator' ); ?></p></div>
 			<?php endif; ?>
 
-			<nav class="wbwal-tabs" aria-label="<?php esc_attr_e( 'Settings sections', 'wbw-auto-loan-calculator' ); ?>">
+			<nav class="wbwln-tabs" aria-label="<?php esc_attr_e( 'Settings sections', 'wbw-auto-loan-calculator' ); ?>">
 				<?php foreach ( $tabs as $tab => $label ) : ?>
 				<a href="#<?php echo esc_attr( $tab ); ?>"><?php echo esc_html( $label ); ?></a>
 				<?php endforeach; ?>
 			</nav>
 
-			<div class="wbwal-body">
-				<div class="wbwal-main">
-				<form method="post" action="options.php" id="wbwal-form">
-					<?php settings_fields( 'wbwal_group' ); ?>
+			<div class="wbwln-body">
+				<div class="wbwln-main">
+				<form method="post" action="options.php" id="wbwln-form">
+					<?php settings_fields( 'wbwln_group' ); ?>
 
 					<section data-panel="start">
 						<p><?php esc_html_e( 'What visitors see first. They can change every value.', 'wbw-auto-loan-calculator' ); ?></p>
@@ -246,7 +246,7 @@ class WBWAL_Settings {
 							echo '</td></tr>';
 							self::row( 'max_years', __( 'Longest loan', 'wbw-auto-loan-calculator' ) );
 							/* translators: %d: highest number of years */
-							self::input( $o, 'max_years', sprintf( __( 'years (up to %d)', 'wbw-auto-loan-calculator' ), WBWAL_Core::TERM_LIMIT ) );
+							self::input( $o, 'max_years', sprintf( __( 'years (up to %d)', 'wbw-auto-loan-calculator' ), WBWLN_Core::TERM_LIMIT ) );
 							echo '</td></tr>';
 							self::row( 'max_rate', __( 'Highest interest rate', 'wbw-auto-loan-calculator' ) );
 							self::input( $o, 'max_rate', '%' );
@@ -265,7 +265,7 @@ class WBWAL_Settings {
 							self::check( $o, 'switcher', __( 'Let visitors pick a currency', 'wbw-auto-loan-calculator' ) );
 							echo '<p class="description">' . esc_html__( 'Only the symbol and number format change. Amounts are never converted.', 'wbw-auto-loan-calculator' ) . '</p></td></tr>';
 							self::row( '', __( 'Currencies to offer', 'wbw-auto-loan-calculator' ) );
-							echo '<fieldset class="wbwal-checks"><legend class="screen-reader-text">' . esc_html__( 'Currencies to offer', 'wbw-auto-loan-calculator' ) . '</legend>';
+							echo '<fieldset class="wbwln-checks"><legend class="screen-reader-text">' . esc_html__( 'Currencies to offer', 'wbw-auto-loan-calculator' ) . '</legend>';
 							foreach ( $names as $code => $label ) {
 								printf( '<label><input type="checkbox" name="%1$s[]" value="%2$s" %3$s> %4$s</label>', esc_attr( self::name( 'currencies' ) ), esc_attr( $code ), checked( in_array( $code, (array) $o['currencies'], true ), true, false ), esc_html( $label ) );
 							}
@@ -286,14 +286,14 @@ class WBWAL_Settings {
 							self::check( $o, 'print', __( 'Print button', 'wbw-auto-loan-calculator' ) );
 							echo '</td></tr>';
 							self::row( 'disclaimer', __( 'Note under the results', 'wbw-auto-loan-calculator' ) );
-							printf( '<textarea id="wbwal_disclaimer" class="large-text" rows="3" name="%1$s">%2$s</textarea>', esc_attr( self::name( 'disclaimer' ) ), esc_textarea( $o['disclaimer'] ) );
+							printf( '<textarea id="wbwln_disclaimer" class="large-text" rows="3" name="%1$s">%2$s</textarea>', esc_attr( self::name( 'disclaimer' ) ), esc_textarea( $o['disclaimer'] ) );
 							echo '<p class="description">' . esc_html__( 'Keep a note that results are estimates and the lender decides the final terms.', 'wbw-auto-loan-calculator' ) . '</p></td></tr>';
 							?>
 						</table>
 					</section>
 
 					<section data-panel="colours">
-						<p class="wbwal-presets"><strong><?php esc_html_e( 'Presets', 'wbw-auto-loan-calculator' ); ?></strong>
+						<p class="wbwln-presets"><strong><?php esc_html_e( 'Presets', 'wbw-auto-loan-calculator' ); ?></strong>
 							<?php foreach ( self::presets() as $label => $colours ) : ?>
 							<button type="button" class="button" data-preset="<?php echo esc_attr( implode( ',', $colours ) ); ?>"><i style="background:linear-gradient(90deg,<?php echo esc_attr( $colours[0] ); ?> 60%,<?php echo esc_attr( $colours[1] ); ?> 60%)"></i><?php echo esc_html( $label ); ?></button>
 							<?php endforeach; ?>
@@ -301,18 +301,18 @@ class WBWAL_Settings {
 						<table class="form-table" role="presentation">
 							<?php
 							$colours = array(
-								'accent'     => array( __( 'Main colour', 'wbw-auto-loan-calculator' ), '--wbwal-a' ),
-								'interest'   => array( __( 'Interest', 'wbw-auto-loan-calculator' ), '--wbwal-i' ),
-								'background' => array( __( 'Background', 'wbw-auto-loan-calculator' ), '--wbwal-bg' ),
-								'text'       => array( __( 'Text', 'wbw-auto-loan-calculator' ), '--wbwal-t' ),
+								'accent'     => array( __( 'Main colour', 'wbw-auto-loan-calculator' ), '--wbwln-a' ),
+								'interest'   => array( __( 'Interest', 'wbw-auto-loan-calculator' ), '--wbwln-i' ),
+								'background' => array( __( 'Background', 'wbw-auto-loan-calculator' ), '--wbwln-bg' ),
+								'text'       => array( __( 'Text', 'wbw-auto-loan-calculator' ), '--wbwln-t' ),
 							);
 							foreach ( $colours as $key => $c ) {
 								self::row( $key, $c[0] );
-								printf( '<input type="text" class="wbwal-color" id="wbwal_%1$s" name="%2$s" value="%3$s" data-default-color="%4$s" data-var="%5$s"></td></tr>', esc_attr( $key ), esc_attr( self::name( $key ) ), esc_attr( $o[ $key ] ), esc_attr( WBWAL_Core::defaults()[ $key ] ), esc_attr( $c[1] ) );
+								printf( '<input type="text" class="wbwln-color" id="wbwln_%1$s" name="%2$s" value="%3$s" data-default-color="%4$s" data-var="%5$s"></td></tr>', esc_attr( $key ), esc_attr( self::name( $key ) ), esc_attr( $o[ $key ] ), esc_attr( WBWLN_Core::defaults()[ $key ] ), esc_attr( $c[1] ) );
 							}
 							?>
 						</table>
-						<p class="wbwal-contrast notice notice-warning inline" hidden><?php esc_html_e( 'The text and background colours are too similar to read easily. Choose a darker or lighter text colour.', 'wbw-auto-loan-calculator' ); ?></p>
+						<p class="wbwln-contrast notice notice-warning inline" hidden><?php esc_html_e( 'The text and background colours are too similar to read easily. Choose a darker or lighter text colour.', 'wbw-auto-loan-calculator' ); ?></p>
 					</section>
 
 					<section data-panel="data">
@@ -320,22 +320,22 @@ class WBWAL_Settings {
 						<?php self::check( $o, 'delete_data', __( 'Also delete its settings and license key', 'wbw-auto-loan-calculator' ) ); ?>
 						<p class="description"><?php esc_html_e( 'Off: they are kept, so you can install the plugin again and carry on. The calculator never stores what visitors type.', 'wbw-auto-loan-calculator' ); ?></p>
 						<h2><?php esc_html_e( 'Reset', 'wbw-auto-loan-calculator' ); ?></h2>
-						<p><button type="submit" form="wbwal-reset" class="button"><?php esc_html_e( 'Reset all settings', 'wbw-auto-loan-calculator' ); ?></button></p>
+						<p><button type="submit" form="wbwln-reset" class="button"><?php esc_html_e( 'Reset all settings', 'wbw-auto-loan-calculator' ); ?></button></p>
 					</section>
 
-					<div class="wbwal-save"><?php submit_button( __( 'Save changes', 'wbw-auto-loan-calculator' ), 'primary large', 'submit', false ); ?></div>
+					<div class="wbwln-save"><?php submit_button( __( 'Save changes', 'wbw-auto-loan-calculator' ), 'primary large', 'submit', false ); ?></div>
 				</form>
-				<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" id="wbwal-reset">
-					<input type="hidden" name="action" value="wbwal_reset">
-					<?php wp_nonce_field( 'wbwal_reset' ); ?>
+				<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" id="wbwln-reset">
+					<input type="hidden" name="action" value="wbwln_reset">
+					<?php wp_nonce_field( 'wbwln_reset' ); ?>
 				</form>
 				<section data-panel="how-to"><?php self::how_to(); ?></section>
 				</div>
 
-				<aside class="wbwal-preview" aria-label="<?php esc_attr_e( 'Preview', 'wbw-auto-loan-calculator' ); ?>">
+				<aside class="wbwln-preview" aria-label="<?php esc_attr_e( 'Preview', 'wbw-auto-loan-calculator' ); ?>">
 					<h2><?php esc_html_e( 'Preview', 'wbw-auto-loan-calculator' ); ?></h2>
 					<p class="description"><?php esc_html_e( 'Colours change at once. Save to see other changes.', 'wbw-auto-loan-calculator' ); ?></p>
-					<?php echo WBWAL_Core::shortcode( array() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in shortcode(). ?>
+					<?php echo WBWLN_Core::shortcode( array() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in shortcode(). ?>
 				</aside>
 			</div>
 		</div>
@@ -359,7 +359,7 @@ class WBWAL_Settings {
 			'title'                                => __( 'Your own title, or none to hide it', 'wbw-auto-loan-calculator' ),
 			'switcher, show_fees, schedule, print' => __( 'yes or no', 'wbw-auto-loan-calculator' ),
 		);
-		echo '<ol class="wbwal-steps">';
+		echo '<ol class="wbwln-steps">';
 		foreach ( $steps as $s ) {
 			echo '<li><h3>' . esc_html( $s[0] ) . '</h3><p>' . esc_html( $s[1] ) . '</p></li>';
 		}

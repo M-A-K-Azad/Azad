@@ -4,7 +4,7 @@ Tags: auto loan calculator, emi calculator, car loan, car dealer, automotive
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 Show car buyers their monthly installment, total interest, full cost and a month-by-month schedule. For dealerships, showrooms and automotive websites.
@@ -55,12 +55,16 @@ Yes. Put the price in the shortcode: [wbw_auto_loan_calculator price="32000"].
 No. Changing the currency changes the symbol and number format only.
 
 = Can I load it in a popup? =
-Yes. If your popup adds the calculator to the page later, run document.dispatchEvent(new Event('wbwal:refresh')) after it opens.
+Yes. If your popup adds the calculator to the page later, run document.dispatchEvent(new Event('wbwln:refresh')) after it opens.
 
 == Known limitations ==
 * Interest is fixed for the whole loan and paid monthly. Balloon payments, changing rates and daily interest are not covered.
 * Taxes are entered as an amount, not worked out by region.
 
 == Changelog ==
+= 1.0.1 =
+* Fixed: activating this plugin together with WBW Property Alerts stopped WordPress with an error.
+* Your settings, shortcodes, blocks and license key stay as they are.
+* For developers: CSS classes and script names now start with wbwln instead of wbwal. The wbwal:refresh event still works.
 = 1.0.0 =
 * First release.

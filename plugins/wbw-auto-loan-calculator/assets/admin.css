@@ -1,31 +1,31 @@
 /* Settings → Auto Loan Calculator */
-.wbwal-admin{max-width:1240px}
-.wbwal-admin hr.wp-header-end{border:0;margin:0}
-.wbwal-admin [hidden]{display:none!important}
-.wbwal-hero{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:18px 0 16px;padding:22px 26px;border-radius:16px;color:#fff;background:linear-gradient(110deg,#111827 0 72%,#1d4ed8 72% 100%)}
-.wbwal-logo{display:grid;place-items:center;width:60px;height:60px;border-radius:14px;background:#fff;color:#111827;font:800 19px/1 system-ui,sans-serif}
-.wbwal-hero-t{flex:1;min-width:240px}
-.wbwal-hero h1{margin:0 0 4px;padding:0;color:#fff;font-size:24px;font-weight:700}
-.wbwal-hero p{margin:0;font-size:14px;color:#e5e7eb}
-.wbwal-ver{font-size:13px;font-weight:500;color:#d1d5db}
-.wbwal-pill{padding:7px 14px;border-radius:99px;background:#fff;color:#111827;font-weight:600;text-decoration:none}
-.wbwal-pill:hover,.wbwal-pill:focus{color:#1d4ed8}
-.wbwal-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid #c3c4c7}
-.wbwal-tabs a{margin-bottom:-1px;padding:11px 16px;border:1px solid transparent;border-radius:10px 10px 0 0;color:#50575e;font-size:14px;font-weight:600;text-decoration:none}
-.wbwal-tabs a:hover{color:#1d4ed8}
-.wbwal-tabs a.is-active{border-color:#c3c4c7 #c3c4c7 #fff;background:#fff;color:#1d4ed8}
-.wbwal-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start;padding:20px 26px 26px;border:1px solid #c3c4c7;border-top:0;border-radius:0 0 14px 14px;background:#fff}
-.wbwal-save{margin-top:18px;padding-top:16px;border-top:1px solid #dcdcde}
-.wbwal-checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 14px}
-.wbwal-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.wbwal-presets i{display:inline-block;width:26px;height:14px;margin-right:8px;border-radius:4px;vertical-align:-2px}
-.wbwal-admin .wbwal-contrast{padding:10px 12px}
-.wbwal-preview{position:sticky;top:48px}
-.wbwal-preview h2{margin:6px 0 0}
-.wbwal-preview .description{margin:4px 0 14px}
-.wbwal-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 26px;margin:8px 0 20px 18px}
-.wbwal-steps li::marker{font-weight:700;color:#1d4ed8}
-.wbwal-steps h3{margin:0 0 4px;font-size:14px}
-.wbwal-steps p{margin:0 0 10px}
-.wbwal-main pre{margin:0 0 10px;padding:12px 14px;border-radius:8px;background:#f0f0f1;white-space:pre-wrap;overflow-wrap:anywhere}
-@media (max-width:1100px){.wbwal-body{grid-template-columns:minmax(0,1fr);padding:14px}.wbwal-preview{position:static}}
+.wbwln-admin{max-width:1240px}
+.wbwln-admin hr.wp-header-end{border:0;margin:0}
+.wbwln-admin [hidden]{display:none!important}
+.wbwln-hero{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:18px 0 16px;padding:22px 26px;border-radius:16px;color:#fff;background:linear-gradient(110deg,#111827 0 72%,#1d4ed8 72% 100%)}
+.wbwln-logo{display:grid;place-items:center;width:60px;height:60px;border-radius:14px;background:#fff;color:#111827;font:800 19px/1 system-ui,sans-serif}
+.wbwln-hero-t{flex:1;min-width:240px}
+.wbwln-hero h1{margin:0 0 4px;padding:0;color:#fff;font-size:24px;font-weight:700}
+.wbwln-hero p{margin:0;font-size:14px;color:#e5e7eb}
+.wbwln-ver{font-size:13px;font-weight:500;color:#d1d5db}
+.wbwln-pill{padding:7px 14px;border-radius:99px;background:#fff;color:#111827;font-weight:600;text-decoration:none}
+.wbwln-pill:hover,.wbwln-pill:focus{color:#1d4ed8}
+.wbwln-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid #c3c4c7}
+.wbwln-tabs a{margin-bottom:-1px;padding:11px 16px;border:1px solid transparent;border-radius:10px 10px 0 0;color:#50575e;font-size:14px;font-weight:600;text-decoration:none}
+.wbwln-tabs a:hover{color:#1d4ed8}
+.wbwln-tabs a.is-active{border-color:#c3c4c7 #c3c4c7 #fff;background:#fff;color:#1d4ed8}
+.wbwln-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start;padding:20px 26px 26px;border:1px solid #c3c4c7;border-top:0;border-radius:0 0 14px 14px;background:#fff}
+.wbwln-save{margin-top:18px;padding-top:16px;border-top:1px solid #dcdcde}
+.wbwln-checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 14px}
+.wbwln-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwln-presets i{display:inline-block;width:26px;height:14px;margin-right:8px;border-radius:4px;vertical-align:-2px}
+.wbwln-admin .wbwln-contrast{padding:10px 12px}
+.wbwln-preview{position:sticky;top:48px}
+.wbwln-preview h2{margin:6px 0 0}
+.wbwln-preview .description{margin:4px 0 14px}
+.wbwln-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 26px;margin:8px 0 20px 18px}
+.wbwln-steps li::marker{font-weight:700;color:#1d4ed8}
+.wbwln-steps h3{margin:0 0 4px;font-size:14px}
+.wbwln-steps p{margin:0 0 10px}
+.wbwln-main pre{margin:0 0 10px;padding:12px 14px;border-radius:8px;background:#f0f0f1;white-space:pre-wrap;overflow-wrap:anywhere}
+@media (max-width:1100px){.wbwln-body{grid-template-columns:minmax(0,1fr);padding:14px}.wbwln-preview{position:static}}

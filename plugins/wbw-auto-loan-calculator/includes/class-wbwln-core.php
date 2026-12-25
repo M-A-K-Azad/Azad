@@ -7,9 +7,13 @@
 
 defined( 'ABSPATH' ) || exit;
 
-class WBWAL_Core {
+class WBWLN_Core {
 
-	const OPTION    = 'wbwal_settings';
+	const OPTION    = 'wbwln_settings';
+
+	/** Option of version 1.0.0. WBW Property Alerts uses the same name for its own settings. */
+	const OLD_OPTION = 'wbwal_settings';
+
 	const SHORTCODE = 'wbw_auto_loan_calculator';
 
 	/** Longest loan the owner can allow, in years. */
@@ -23,6 +27,26 @@ class WBWAL_Core {
 	}
 
 	/* ------------------------------------------------------------ options */
+
+	/** The settings of version 1.0.0, or null when there are none or they belong to WBW Property Alerts. */
+	public static function old_settings() {
+		$old = get_option( self::OLD_OPTION );
+		return is_array( $old ) && isset( $old['down_type'], $old['term_unit'], $old['max_years'] ) ? $old : null;
+	}
+
+	/** Moves the settings of version 1.0.0 to their new name, once. */
+	public static function migrate() {
+		$old = self::old_settings();
+		if ( null === $old ) {
+			return;
+		}
+		if ( false === get_option( self::OPTION ) ) {
+			update_option( self::OPTION, $old );
+		}
+		if ( false !== get_option( self::OPTION ) ) {
+			delete_option( self::OLD_OPTION );
+		}
+	}
 
 	public static function defaults() {
 		return array(
@@ -121,13 +145,13 @@ class WBWAL_Core {
 	/* ------------------------------------------------------------ assets, shortcode, block */
 
 	public static function register() {
-		load_plugin_textdomain( 'wbw-auto-loan-calculator', false, dirname( plugin_basename( WBWAL_FILE ) ) . '/languages' );
+		load_plugin_textdomain( 'wbw-auto-loan-calculator', false, dirname( plugin_basename( WBWLN_FILE ) ) . '/languages' );
 
-		wp_register_style( 'wbwal', WBWAL_URL . 'assets/calculator.css', array(), WBWAL_VERSION );
-		wp_register_script( 'wbwal', WBWAL_URL . 'assets/calculator.js', array(), WBWAL_VERSION, true );
+		wp_register_style( 'wbwln', WBWLN_URL . 'assets/calculator.css', array(), WBWLN_VERSION );
+		wp_register_script( 'wbwln', WBWLN_URL . 'assets/calculator.js', array(), WBWLN_VERSION, true );
 		wp_localize_script(
-			'wbwal',
-			'WBWAL_I18N',
+			'wbwln',
+			'WBWLN_I18N',
 			array(
 				'price'     => __( 'Enter a vehicle price above zero.', 'wbw-auto-loan-calculator' ),
 				'down'      => __( 'Enter a down payment of zero or more.', 'wbw-auto-loan-calculator' ),
@@ -154,8 +178,8 @@ class WBWAL_Core {
 
 		add_shortcode( self::SHORTCODE, array( __CLASS__, 'shortcode' ) );
 
-		wp_register_script( 'wbwal-block', WBWAL_URL . 'assets/block.js', array( 'wp-blocks', 'wp-element', 'wp-components', 'wp-block-editor', 'wp-i18n' ), WBWAL_VERSION, true );
-		wp_set_script_translations( 'wbwal-block', 'wbw-auto-loan-calculator' );
+		wp_register_script( 'wbwln-block', WBWLN_URL . 'assets/block.js', array( 'wp-blocks', 'wp-element', 'wp-components', 'wp-block-editor', 'wp-i18n' ), WBWLN_VERSION, true );
+		wp_set_script_translations( 'wbwln-block', 'wbw-auto-loan-calculator' );
 		$text = array(
 			'type'    => 'string',
 			'default' => '',
@@ -166,7 +190,7 @@ class WBWAL_Core {
 				'api_version'     => 3,
 				'title'           => __( 'WBW Auto Loan Calculator', 'wbw-auto-loan-calculator' ),
 				'category'        => 'widgets',
-				'editor_script'   => 'wbwal-block',
+				'editor_script'   => 'wbwln-block',
 				'render_callback' => array( __CLASS__, 'render_block' ),
 				'attributes'      => array(
 					'title' => $text,
@@ -208,8 +232,8 @@ class WBWAL_Core {
 			is_array( $atts ) ? $atts : array(),
 			self::SHORTCODE
 		);
-		wp_enqueue_style( 'wbwal' );
-		wp_enqueue_script( 'wbwal' );
+		wp_enqueue_style( 'wbwln' );
+		wp_enqueue_script( 'wbwln' );
 
 		$all       = self::currencies();
 		$currency  = strtoupper( (string) $a['currency'] );
@@ -241,18 +265,18 @@ class WBWAL_Core {
 		);
 
 		++self::$count;
-		$id    = 'wbwal-' . self::$count;
-		$style = sprintf( '--wbwal-a:%1$s;--wbwal-ai:%2$s;--wbwal-i:%3$s;--wbwal-bg:%4$s;--wbwal-t:%5$s', $o['accent'], self::ink( $o['accent'] ), $o['interest'], $o['background'], $o['text'] );
+		$id    = 'wbwln-' . self::$count;
+		$style = sprintf( '--wbwln-a:%1$s;--wbwln-ai:%2$s;--wbwln-i:%3$s;--wbwln-bg:%4$s;--wbwln-t:%5$s', $o['accent'], self::ink( $o['accent'] ), $o['interest'], $o['background'], $o['text'] );
 
 		ob_start();
 		?>
-		<div class="wbwal" data-wbwal="<?php echo esc_attr( wp_json_encode( $config ) ); ?>" style="<?php echo esc_attr( $style ); ?>">
-			<section class="wbwal-card" aria-label="<?php echo esc_attr( $title ? $title : __( 'Car loan calculator', 'wbw-auto-loan-calculator' ) ); ?>">
+		<div class="wbwln" data-wbwln="<?php echo esc_attr( wp_json_encode( $config ) ); ?>" style="<?php echo esc_attr( $style ); ?>">
+			<section class="wbwln-card" aria-label="<?php echo esc_attr( $title ? $title : __( 'Car loan calculator', 'wbw-auto-loan-calculator' ) ); ?>">
 				<?php if ( $title || count( $offered ) > 1 ) : ?>
-				<header class="wbwal-head">
-					<?php if ( $title ) : ?><h3 class="wbwal-title"><?php echo esc_html( $title ); ?></h3><?php endif; ?>
+				<header class="wbwln-head">
+					<?php if ( $title ) : ?><h3 class="wbwln-title"><?php echo esc_html( $title ); ?></h3><?php endif; ?>
 					<?php if ( count( $offered ) > 1 ) : ?>
-					<div class="wbwal-currency">
+					<div class="wbwln-currency">
 						<label for="<?php echo esc_attr( $id ); ?>-cur"><?php esc_html_e( 'Currency', 'wbw-auto-loan-calculator' ); ?></label>
 						<select id="<?php echo esc_attr( $id ); ?>-cur" data-k="currency" title="<?php esc_attr_e( 'Changes the currency symbol only. Amounts are not converted.', 'wbw-auto-loan-calculator' ); ?>">
 							<?php foreach ( $offered as $code => $c ) : ?>
@@ -265,10 +289,10 @@ class WBWAL_Core {
 				<?php endif; ?>
 				<?php if ( count( $offered ) < 2 ) : ?><input type="hidden" data-k="currency" value="<?php echo esc_attr( $currency ); ?>"><?php endif; ?>
 
-				<noscript><p class="wbwal-warn"><?php esc_html_e( 'Please turn on JavaScript to use this calculator.', 'wbw-auto-loan-calculator' ); ?></p></noscript>
+				<noscript><p class="wbwln-warn"><?php esc_html_e( 'Please turn on JavaScript to use this calculator.', 'wbw-auto-loan-calculator' ); ?></p></noscript>
 
-				<div class="wbwal-grid">
-					<form class="wbwal-form" novalidate>
+				<div class="wbwln-grid">
+					<form class="wbwln-form" novalidate>
 						<?php
 						self::field( $id, 'price', __( 'Vehicle price', 'wbw-auto-loan-calculator' ), $values['price'], 'money' );
 						self::field(
@@ -305,31 +329,31 @@ class WBWAL_Core {
 						if ( $show_fees ) {
 							self::field( $id, 'fees', __( 'Taxes and extra fees (optional)', 'wbw-auto-loan-calculator' ), $values['fees'], 'money' );
 							?>
-							<label class="wbwal-check"><input type="checkbox" data-k="feesLoan" <?php checked( (bool) $o['fees_loan'] ); ?>> <?php esc_html_e( 'Add the fees to the loan', 'wbw-auto-loan-calculator' ); ?></label>
+							<label class="wbwln-check"><input type="checkbox" data-k="feesLoan" <?php checked( (bool) $o['fees_loan'] ); ?>> <?php esc_html_e( 'Add the fees to the loan', 'wbw-auto-loan-calculator' ); ?></label>
 							<?php
 						}
 						?>
-						<div class="wbwal-actions">
-							<button type="submit" class="wbwal-btn"><?php esc_html_e( 'Calculate', 'wbw-auto-loan-calculator' ); ?></button>
-							<button type="button" class="wbwal-btn is-quiet" data-act="reset"><?php esc_html_e( 'Reset', 'wbw-auto-loan-calculator' ); ?></button>
+						<div class="wbwln-actions">
+							<button type="submit" class="wbwln-btn"><?php esc_html_e( 'Calculate', 'wbw-auto-loan-calculator' ); ?></button>
+							<button type="button" class="wbwln-btn is-quiet" data-act="reset"><?php esc_html_e( 'Reset', 'wbw-auto-loan-calculator' ); ?></button>
 						</div>
 					</form>
 
-					<div class="wbwal-out" data-o="out" tabindex="-1" role="group" aria-label="<?php esc_attr_e( 'Your result', 'wbw-auto-loan-calculator' ); ?>">
-						<div class="wbwal-dial">
+					<div class="wbwln-out" data-o="out" tabindex="-1" role="group" aria-label="<?php esc_attr_e( 'Your result', 'wbw-auto-loan-calculator' ); ?>">
+						<div class="wbwln-dial">
 							<svg viewBox="0 0 200 108" aria-hidden="true" focusable="false">
-								<path class="wbwal-arc-p" d="M14 100a86 86 0 0 1 172 0" pathLength="100"/>
-								<path class="wbwal-arc-i" d="M14 100a86 86 0 0 1 172 0" pathLength="100" data-o="arc" stroke-dasharray="0 200"/>
+								<path class="wbwln-arc-p" d="M14 100a86 86 0 0 1 172 0" pathLength="100"/>
+								<path class="wbwln-arc-i" d="M14 100a86 86 0 0 1 172 0" pathLength="100" data-o="arc" stroke-dasharray="0 200"/>
 							</svg>
-							<div class="wbwal-emi">
+							<div class="wbwln-emi">
 								<span><?php esc_html_e( 'Monthly installment (EMI)', 'wbw-auto-loan-calculator' ); ?></span>
 								<strong data-o="emi">—</strong>
 								<span data-o="months"></span>
 							</div>
 						</div>
-						<p class="wbwal-share" data-o="share"></p>
-						<p class="wbwal-warn" data-o="note" hidden></p>
-						<dl class="wbwal-sum">
+						<p class="wbwln-share" data-o="share"></p>
+						<p class="wbwln-warn" data-o="note" hidden></p>
+						<dl class="wbwln-sum">
 							<div><dt><i class="is-p"></i><?php esc_html_e( 'Loan amount', 'wbw-auto-loan-calculator' ); ?></dt><dd data-o="principal">—</dd></div>
 							<div><dt><i class="is-i"></i><?php esc_html_e( 'Total interest', 'wbw-auto-loan-calculator' ); ?></dt><dd data-o="interest">—</dd></div>
 							<div><dt><?php esc_html_e( 'Total loan repayment', 'wbw-auto-loan-calculator' ); ?></dt><dd data-o="repay">—</dd></div>
@@ -337,7 +361,7 @@ class WBWAL_Core {
 							<?php if ( $show_fees ) : ?><div><dt><?php esc_html_e( 'Taxes and extra fees', 'wbw-auto-loan-calculator' ); ?></dt><dd data-o="feesAmt">—</dd></div><?php endif; ?>
 							<div class="is-total"><dt><?php esc_html_e( 'Total cost of the vehicle', 'wbw-auto-loan-calculator' ); ?></dt><dd data-o="cost">—</dd></div>
 						</dl>
-						<p class="wbwal-sr" role="status" data-o="live"></p>
+						<p class="wbwln-sr" role="status" data-o="live"></p>
 					</div>
 				</div>
 
@@ -346,13 +370,13 @@ class WBWAL_Core {
 				$has_print    = self::flag( $a['print'], $o['print'] );
 				if ( $has_schedule || $has_print ) :
 					?>
-				<div class="wbwal-tools">
-					<?php if ( $has_schedule ) : ?><button type="button" class="wbwal-btn is-quiet" data-act="schedule" aria-expanded="false" aria-controls="<?php echo esc_attr( $id ); ?>-sched"><?php esc_html_e( 'Show monthly schedule', 'wbw-auto-loan-calculator' ); ?></button><?php endif; ?>
-					<?php if ( $has_print ) : ?><button type="button" class="wbwal-btn is-quiet" data-act="print"><?php esc_html_e( 'Print results', 'wbw-auto-loan-calculator' ); ?></button><?php endif; ?>
+				<div class="wbwln-tools">
+					<?php if ( $has_schedule ) : ?><button type="button" class="wbwln-btn is-quiet" data-act="schedule" aria-expanded="false" aria-controls="<?php echo esc_attr( $id ); ?>-sched"><?php esc_html_e( 'Show monthly schedule', 'wbw-auto-loan-calculator' ); ?></button><?php endif; ?>
+					<?php if ( $has_print ) : ?><button type="button" class="wbwln-btn is-quiet" data-act="print"><?php esc_html_e( 'Print results', 'wbw-auto-loan-calculator' ); ?></button><?php endif; ?>
 				</div>
 				<?php endif; ?>
 				<?php if ( $has_schedule ) : ?>
-				<div class="wbwal-sched" id="<?php echo esc_attr( $id ); ?>-sched" tabindex="0" role="region" aria-label="<?php esc_attr_e( 'Monthly schedule', 'wbw-auto-loan-calculator' ); ?>" hidden>
+				<div class="wbwln-sched" id="<?php echo esc_attr( $id ); ?>-sched" tabindex="0" role="region" aria-label="<?php esc_attr_e( 'Monthly schedule', 'wbw-auto-loan-calculator' ); ?>" hidden>
 					<table>
 						<thead><tr>
 							<th scope="col"><?php esc_html_e( 'Month', 'wbw-auto-loan-calculator' ); ?></th>
@@ -364,7 +388,7 @@ class WBWAL_Core {
 					</table>
 				</div>
 				<?php endif; ?>
-				<?php if ( $o['disclaimer'] ) : ?><p class="wbwal-note" data-o="disclaimer"><?php echo esc_html( $o['disclaimer'] ); ?></p><?php endif; ?>
+				<?php if ( $o['disclaimer'] ) : ?><p class="wbwln-note" data-o="disclaimer"><?php echo esc_html( $o['disclaimer'] ); ?></p><?php endif; ?>
 			</section>
 		</div>
 		<?php
@@ -384,12 +408,12 @@ class WBWAL_Core {
 	private static function field( $id, $key, $label, $value, $unit ) {
 		$fid = $id . '-' . $key;
 		?>
-		<div class="wbwal-field">
+		<div class="wbwln-field">
 			<label for="<?php echo esc_attr( $fid ); ?>"><?php echo esc_html( $label ); ?></label>
-			<div class="wbwal-input">
-				<?php if ( 'money' === $unit ) : ?><span class="wbwal-unit" data-symbol aria-hidden="true"></span><?php endif; ?>
+			<div class="wbwln-input">
+				<?php if ( 'money' === $unit ) : ?><span class="wbwln-unit" data-symbol aria-hidden="true"></span><?php endif; ?>
 				<input id="<?php echo esc_attr( $fid ); ?>" type="text" inputmode="decimal" autocomplete="off" data-k="<?php echo esc_attr( $key ); ?>" value="<?php echo esc_attr( (string) $value ); ?>" aria-describedby="<?php echo esc_attr( $fid ); ?>-e">
-				<?php if ( 'percent' === $unit ) : ?><span class="wbwal-unit" aria-hidden="true">%</span><?php endif; ?>
+				<?php if ( 'percent' === $unit ) : ?><span class="wbwln-unit" aria-hidden="true">%</span><?php endif; ?>
 				<?php if ( is_array( $unit ) ) : ?>
 				<select data-k="<?php echo esc_attr( $unit['key'] ); ?>" aria-label="<?php echo esc_attr( $unit['label'] ); ?>">
 					<?php foreach ( $unit['options'] as $v => $text ) : ?>
@@ -398,7 +422,7 @@ class WBWAL_Core {
 				</select>
 				<?php endif; ?>
 			</div>
-			<p class="wbwal-err" id="<?php echo esc_attr( $fid ); ?>-e" data-e="<?php echo esc_attr( $key ); ?>" hidden></p>
+			<p class="wbwln-err" id="<?php echo esc_attr( $fid ); ?>-e" data-e="<?php echo esc_attr( $key ); ?>" hidden></p>
 		</div>
 		<?php
 	}

@@ -56,20 +56,20 @@
 
 	/* ---------------------------------------------------------------- calculator */
 
-	var T = window.WBWAL_I18N || {};
+	var T = window.WBWLN_I18N || {};
 	var MONEY = ['price', 'fees'];
 
 	function setup(root) {
-		if (root.wbwalReady) { return; }
-		root.wbwalReady = true;
+		if (root.wbwlnReady) { return; }
+		root.wbwlnReady = true;
 
-		var cfg = JSON.parse(root.getAttribute('data-wbwal'));
+		var cfg = JSON.parse(root.getAttribute('data-wbwln'));
 		var f = {}, o = {}, e = {}, last = null, timer;
 		root.querySelectorAll('[data-k]').forEach(function (x) { f[x.getAttribute('data-k')] = x; });
 		root.querySelectorAll('[data-o]').forEach(function (x) { o[x.getAttribute('data-o')] = x; });
 		root.querySelectorAll('[data-e]').forEach(function (x) { e[x.getAttribute('data-e')] = x; });
 		var act = function (name) { return root.querySelector('[data-act="' + name + '"]'); };
-		var form = root.querySelector('form'), sched = root.querySelector('.wbwal-sched');
+		var form = root.querySelector('form'), sched = root.querySelector('.wbwln-sched');
 		var currency = function () { return cfg.currencies[f.currency.value]; };
 
 		function put(name, text) { if (o[name]) { o[name].textContent = text; } }
@@ -181,7 +181,7 @@
 			var cur = currency(), doc = document.implementation.createHTMLDocument('');
 			var add = function (parent, tag, text) { var x = doc.createElement(tag); if (text != null) { x.textContent = text; } parent.appendChild(x); return x; };
 			var line = function (table, label, value) { var tr = add(table, 'tr'); add(tr, 'th', label); add(tr, 'td', value); };
-			var h = root.querySelector('.wbwal-title'), name = h ? h.textContent : T.emi;
+			var h = root.querySelector('.wbwln-title'), name = h ? h.textContent : T.emi;
 			add(doc.head, 'style', 'body{font:14px/1.45 system-ui,sans-serif;color:#111;margin:24px}h1{font-size:21px;margin:0 0 2px}h2{font-size:16px;margin:22px 0 6px}p{margin:0 0 12px}table{width:100%;border-collapse:collapse}th,td{padding:5px 8px;border-bottom:1px solid #ccc;text-align:right;font-variant-numeric:tabular-nums}th:first-child{text-align:left}th{font-weight:500}thead{display:table-header-group}thead th{font-weight:700}tr{break-inside:avoid}.big{font-size:26px;font-weight:700;margin:12px 0}');
 			doc.title = name;
 			add(doc.body, 'h1', name);
@@ -190,7 +190,7 @@
 			var sum = add(doc.body, 'table');
 			line(sum, root.querySelector('label[for="' + f.price.id + '"]').textContent, money(parse(f.price.value), cur));
 			line(sum, root.querySelector('label[for="' + f.rate.id + '"]').textContent, parse(f.rate.value) + '%');
-			root.querySelectorAll('.wbwal-sum > div').forEach(function (d) { line(sum, d.querySelector('dt').textContent, d.querySelector('dd').textContent); });
+			root.querySelectorAll('.wbwln-sum > div').forEach(function (d) { line(sum, d.querySelector('dt').textContent, d.querySelector('dd').textContent); });
 			if (sched) {
 				add(doc.body, 'h2', T.schedule);
 				var table = add(doc.body, 'table'), body;
@@ -256,8 +256,10 @@
 		restore();
 	}
 
-	function boot() { document.querySelectorAll('[data-wbwal]').forEach(setup); }
+	function boot() { document.querySelectorAll('[data-wbwln]').forEach(setup); }
 	if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', boot); } else { boot(); }
-	/* For popups and tabs that add the calculator later: document.dispatchEvent(new Event('wbwal:refresh')). */
+	/* For popups and tabs that add the calculator later: document.dispatchEvent(new Event('wbwln:refresh')). */
+	document.addEventListener('wbwln:refresh', boot);
+	/* The name used by version 1.0.0. */
 	document.addEventListener('wbwal:refresh', boot);
 })();

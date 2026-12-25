@@ -39,7 +39,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Property Analytics | 1.0.0 | `plugins/wbw-property-analytics/` | `dist/wbw-property-analytics.zip` | /wbw-property-analytics-plugin/ |
 | WBW Real Estate SEO | 1.0.0 | `plugins/wbw-real-estate-seo/` | `dist/wbw-real-estate-seo.zip` | /wbw-real-estate-seo-plugin/ |
 | WBW Property Verification | 1.0.0 | `plugins/wbw-property-verification/` | `dist/wbw-property-verification.zip` | /wbw-property-verification-plugin/ |
-| WBW Auto Loan and EMI Calculator | 1.0.0 | `plugins/wbw-auto-loan-calculator/` | `dist/wbw-auto-loan-calculator.zip` | /wbw-auto-loan-calculator-plugin/ |
+| WBW Auto Loan and EMI Calculator | 1.0.1 | `plugins/wbw-auto-loan-calculator/` | `dist/wbw-auto-loan-calculator.zip` | /wbw-auto-loan-calculator-plugin/ |
 | WBW Fuel Cost Calculator | 1.0.0 | `plugins/wbw-fuel-cost-calculator/` | `dist/wbw-fuel-cost-calculator.zip` | /wbw-fuel-cost-calculator-plugin/ |
 | WBW EV Charging Cost Calculator | 1.0.0 | `plugins/wbw-ev-charging-calculator/` | `dist/wbw-ev-charging-calculator.zip` | /wbw-ev-charging-calculator-plugin/ |
 | WBW Fuel vs EV Savings Calculator | 1.0.0 | `plugins/wbw-fuel-vs-ev-savings/` | `dist/wbw-fuel-vs-ev-savings.zip` | /wbw-fuel-vs-ev-savings-plugin/ |

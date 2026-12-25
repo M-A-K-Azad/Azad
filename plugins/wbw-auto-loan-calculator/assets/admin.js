@@ -1,7 +1,7 @@
 /* Settings tabs, colour presets with live preview, and the reset question. */
 jQuery(function ($) {
 	'use strict';
-	var $tabs = $('.wbwal-tabs a'), $panels = $('[data-panel]'), preview = document.querySelector('.wbwal-preview .wbwal');
+	var $tabs = $('.wbwln-tabs a'), $panels = $('[data-panel]'), preview = document.querySelector('.wbwln-preview .wbwln');
 
 	function show(id) {
 		if (!$panels.filter('[data-panel="' + id + '"]').length) { id = 'start'; }
@@ -11,10 +11,10 @@ jQuery(function ($) {
 			if (on) { this.setAttribute('aria-current', 'true'); } else { this.removeAttribute('aria-current'); }
 		});
 		$panels.each(function () { this.hidden = this.getAttribute('data-panel') !== id; });
-		$('.wbwal-save').prop('hidden', id === 'how-to');
+		$('.wbwln-save').prop('hidden', id === 'how-to');
 		/* options.php returns to this address, so saving keeps the open tab. */
-		var $ref = $('#wbwal-form input[name="_wp_http_referer"]');
-		$ref.val($ref.val().replace(/[&?]wbwal_reset=1/, '').split('#')[0] + '#' + id);
+		var $ref = $('#wbwln-form input[name="_wp_http_referer"]');
+		$ref.val($ref.val().replace(/[&?]wbwln_reset=1/, '').split('#')[0] + '#' + id);
 	}
 	$tabs.on('click', function (e) {
 		e.preventDefault();
@@ -34,18 +34,18 @@ jQuery(function ($) {
 	function paint(input, colour) {
 		var key = input.getAttribute('data-var');
 		preview.style.setProperty(key, colour);
-		if (key === '--wbwal-a') { preview.style.setProperty('--wbwal-ai', ratio(colour, '#ffffff') >= ratio(colour, '#000000') ? '#ffffff' : '#000000'); }
-		var bg = key === '--wbwal-bg' ? colour : $('#wbwal_background').val(), text = key === '--wbwal-t' ? colour : $('#wbwal_text').val();
-		$('.wbwal-contrast').prop('hidden', ratio(bg, text) >= 4.5);
+		if (key === '--wbwln-a') { preview.style.setProperty('--wbwln-ai', ratio(colour, '#ffffff') >= ratio(colour, '#000000') ? '#ffffff' : '#000000'); }
+		var bg = key === '--wbwln-bg' ? colour : $('#wbwln_background').val(), text = key === '--wbwln-t' ? colour : $('#wbwln_text').val();
+		$('.wbwln-contrast').prop('hidden', ratio(bg, text) >= 4.5);
 	}
-	$('.wbwal-color').wpColorPicker({
+	$('.wbwln-color').wpColorPicker({
 		change: function (e, ui) { paint(e.target, ui.color.toString()); }
 	});
 	$('[data-preset]').on('click', function () {
 		var colours = this.getAttribute('data-preset').split(',');
-		$('.wbwal-color').each(function (i) { $(this).wpColorPicker('color', colours[i]); });
-		$('.wbwal-color').each(function (i) { paint(this, colours[i]); });
+		$('.wbwln-color').each(function (i) { $(this).wpColorPicker('color', colours[i]); });
+		$('.wbwln-color').each(function (i) { paint(this, colours[i]); });
 	});
 
-	$('#wbwal-reset').on('submit', function () { return window.confirm(window.WBWAL_ADMIN.reset); });
+	$('#wbwln-reset').on('submit', function () { return window.confirm(window.WBWLN_ADMIN.reset); });
 });
