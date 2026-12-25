@@ -32,7 +32,7 @@ In Elementor layouts these are the widgets' own typography settings.
 
 - The old design is not overwritten. The plugin replaces the header, footer and old custom CSS while a page is being built, and the new homepage is a page of its own. The old homepage becomes the draft `home-old-design`.
 - Deactivating the plugin brings the old design back. Activating it again brings the new one back.
-- Version 1.0.0 only installs the layouts and shows them in a private preview (`?bsd_preview=<key>`, linked from Appearance > Borno Design). A release with `BSD_PUBLISH_ON_UPDATE` set to `true` publishes them once.
+- Version 1.0.0 installed the layouts as a private preview (`?bsd_preview=<key>`, linked from Appearance > Borno Design). Version 1.0.1 published them on 25 December 2026, through `BSD_PUBLISH_ON_UPDATE`. Set that to `false` in the next release, so that an update never publishes a design the owner has restored away from.
 - A layout that was edited in Elementor is never replaced by an update.
 - The newsletter form is Jetpack's subscription form.
 - Borno Smart Cart and Borno Orbit Search keep working as they are; `assets/smart-cart.js` and `assets/store.css` only change their look and labels.

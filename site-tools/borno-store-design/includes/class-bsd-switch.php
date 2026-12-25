@@ -87,7 +87,9 @@ class BSD_Switch {
 			return;
 		}
 		if ( ! get_option( self::PREVIEW ) ) {
-			update_option( self::PREVIEW, strtolower( wp_generate_password( 20, false ) ), false );
+			// A build made for checking the live site can bring its own key; it is not kept in the repository.
+			$own = BSD_DIR . 'preview-key.php';
+			update_option( self::PREVIEW, is_file( $own ) ? sanitize_key( include $own ) : strtolower( wp_generate_password( 20, false ) ), false );
 		}
 		$ready = BSD_Layouts::install();
 		if ( $ready && ( BSD_PUBLISH_ON_UPDATE || get_option( 'bsd_was_live' ) ) && ! self::is_live() ) {

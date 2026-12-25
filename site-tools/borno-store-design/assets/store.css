@@ -40,6 +40,8 @@ body.bsd-on { background: #fff; color: var(--b-ink); font-family: var(--b-font);
 .bsd-cart .wc-block-mini-cart__button { padding: 0; color: inherit; background: none; }
 .bsd-cart .wc-block-mini-cart__button::after { content: ''; position: absolute; inset: 0; }
 .bsd-cart .wc-block-mini-cart__badge { background: var(--b-red); color: #fff; font-weight: 700; font-size: 13px; }
+.bsd-tools button.bsd-tool.bsd-tool { background-color: transparent; }
+.bsd-tools button.bsd-tool.bsd-tool:is(:hover, [aria-expanded=true]) { background-color: var(--b-wash); }
 .bsd-menu-button { display: none; }
 .bsd-menu ul { display: flex; flex-wrap: wrap; gap: 0 28px; }
 .bsd-menu li { margin: 0; }
@@ -89,7 +91,7 @@ body.bsd-on { background: #fff; color: var(--b-ink); font-family: var(--b-font);
 	.bsd-header .bsd-logo img { width: 142px; }
 	.bsd-header .bsd-tools-cell { order: 2; margin-inline-end: -10px; }
 	.bsd-header .bsd-search-cell { order: 3; flex-basis: 100%; max-width: none; }
-	.bsd-menu-button { display: flex; }
+	.bsd-menu-button, .bsd-tools button.bsd-menu-button { display: flex; }
 	.bsd-nav-row { display: none; }
 	.bsd-nav-row.is-open { display: flex; border-top: 1px solid var(--b-line); }
 	.bsd-menu, .bsd-nav-row .elementor-widget { width: 100%; }
@@ -119,7 +121,7 @@ body.bsd-on { background: #fff; color: var(--b-ink); font-family: var(--b-font);
 @media (max-width: 767px) {
 	.bsd-khata { --rule: 26px; }
 	.bsd-khata::before { left: 7px; }
-	.bsd-khata.e-con > .e-con-inner { padding-block: 26px; }
+	.bsd-khata.e-con > .e-con-inner { padding-block: 52px 26px; }
 	.bsd-khata .bsd-khata-text { padding-top: 0; }
 	.bsd-khata-title { top: -13px; }
 	.bsd-khata-lead { top: -10px; }
@@ -283,6 +285,10 @@ body.bsd-on { background: #fff; color: var(--b-ink); font-family: var(--b-font);
 .bsd-on .woocommerce-notices-wrapper:empty { display: none; }
 .bsd-on .wc-block-components-notice-banner { font-size: 16px; border-radius: 8px; }
 .bsd-on #payment { background: var(--b-wash); border-radius: 8px; }
+.bsd-on #payment .payment_box.payment_box { background: #fff; color: var(--b-ink); font-size: 16px; border-radius: 6px; }
+.bsd-on #payment .payment_box.payment_box::before { border-bottom-color: #fff; }
+.bsd-on .comment-form-author label, .bsd-on .comment-form-email label { display: block; margin-bottom: 4px; }
+.bsd-on .comment-form-author input, .bsd-on .comment-form-email input { width: 100%; max-width: 420px; }
 .bsd-on #payment #place_order { width: 100%; float: none; min-height: 54px; font-size: 18px; }
 .bsd-on .woocommerce-MyAccount-navigation ul { list-style: none; margin: 0; padding: 0; }
 .bsd-on .woocommerce-MyAccount-navigation li a { display: block; padding: 10px 0; border-bottom: 1px solid var(--b-line); text-decoration: none; }
@@ -300,6 +306,8 @@ body.bsd-on { background: #fff; color: var(--b-ink); font-family: var(--b-font);
 
 /* ---------- Text pages ---------- */
 .bsd-on main .entry-content.has-global-padding.has-global-padding.has-global-padding { padding-inline: 0; margin-inline: 0 !important; }
+.bsd-page-wholesale-client-registration main :is(.wp-block-post-title, .entry-content) { max-width: 780px !important; margin-inline: auto !important; padding-inline: 10px; box-sizing: border-box; }
+.page.bsd-on.bsd-page-wholesale-client-registration main .entry-content.entry-content.alignfull { width: 100%; margin-left: auto !important; margin-right: auto !important; padding-inline: 0; }
 .bsd-page-product-categories .wp-block-post-title { display: none; }
 .bsd-page-product-categories main .entry-content > * { max-width: var(--b-wide) !important; }
 .bsd-on main .wp-block-group.alignfull.has-global-padding { margin-inline: 0 !important; padding: 12px 0 !important; }

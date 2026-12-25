@@ -21,6 +21,12 @@
 		if (!bar || !slot) return;
 		if (bar.parentNode !== slot) slot.appendChild(bar);
 		bar.classList.add('bso-ready');
+		// One steady hint instead of the typed-out ones.
+		var field = bar.querySelector('.bso-input');
+		if (field) {
+			field.placeholder = 'খাতা, কলম, কাগজ খুঁজুন';
+			Object.defineProperty(field, 'placeholder', { configurable: true, get: function () { return field.getAttribute('placeholder'); }, set: function () {} });
+		}
 		slot.classList.add('has-orbit');
 	}
 	search();

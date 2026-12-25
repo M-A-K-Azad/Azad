@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Borno Store Design
  * Description:       Store and blog design for bornostationery.store. The homepage, header, footer and blog intro are Elementor layouts you can edit. Restore the old design at any time under Appearance > Borno Design. Install only on bornostationery.store.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.6
  * Requires PHP:      7.4
  * Requires Plugins:  elementor, woocommerce
@@ -14,13 +14,13 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BSD_VERSION', '1.0.0' );
+define( 'BSD_VERSION', '1.0.1' );
 define( 'BSD_FILE', __FILE__ );
 define( 'BSD_DIR', plugin_dir_path( __FILE__ ) );
 define( 'BSD_URL', plugin_dir_url( __FILE__ ) );
 
 /** Set to true in the release that goes live: the design is then published once, on update. */
-define( 'BSD_PUBLISH_ON_UPDATE', false );
+define( 'BSD_PUBLISH_ON_UPDATE', true );
 
 require_once BSD_DIR . 'includes/helpers.php';
 require_once BSD_DIR . 'includes/class-bsd-switch.php';
