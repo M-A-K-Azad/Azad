@@ -656,5 +656,7 @@ function wbw_re_suite() {
 		'WBW Property Analytics'        => defined( 'WBWAN_VERSION' ),
 		'WBW Real Estate SEO'           => defined( 'WBWSEO_VERSION' ),
 		'WBW Property Verification'     => defined( 'WBWPV_VERSION' ),
+		'WBW Property Locations'        => defined( 'WBWLOC_VERSION' ),
+		'WBW Real Estate Core'          => defined( 'WBWCORE_VERSION' ),
 	);
 }
