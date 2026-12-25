@@ -1,0 +1,66 @@
+/* Borno Blog Design. The store's own styles use !important on titles and widths, so these must too. */
+
+/* ---------- Header band ---------- */
+.wp-site-blocks main > .borno-blog-band { margin: 0 !important; max-width: none !important; background: linear-gradient(135deg, #0b2a1e 0%, #176b45 100%); color: #fff; text-align: center; border-bottom: 4px solid #e7b64a; }
+main > .borno-blog-band::after { display: none !important; }
+.borno-blog-band h1,
+.borno-blog-band .wp-block-post-title { color: #fff !important; margin: 0 auto !important; max-width: 900px !important; font-size: clamp(1.7rem, 1.2rem + 2.2vw, 2.7rem) !important; line-height: 1.3 !important; }
+.borno-blog-band p { color: #dcefe3; margin: .75rem auto 0 !important; max-width: 640px !important; font-size: 1.05rem; }
+.borno-blog-band .wp-block-post-terms,
+.borno-blog-band .wp-block-post-date { color: #a9dfbf; font-size: .9rem !important; }
+.borno-blog-band .wp-block-post-terms { font-weight: 700; margin-bottom: .6rem !important; }
+.borno-blog-band .wp-block-post-date { margin-top: .8rem !important; }
+.borno-blog-band a { color: inherit !important; text-decoration: none; }
+.borno-blog-band a:hover { text-decoration: underline; }
+
+/* ---------- Card grid: 4 columns, 3 on tablets, 2 on phones ---------- */
+.wp-site-blocks main .borno-blog-wrap > * { max-width: min(1240px, calc(100% - 32px)) !important; margin-left: auto !important; margin-right: auto !important; }
+.borno-blog-grid .wp-block-post-template { display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)) !important; gap: 1.5rem !important; max-width: none !important; margin: 0 !important; padding: 0; list-style: none; }
+.borno-blog-grid .wp-block-post { margin: 0 !important; max-width: none !important; }
+.borno-post-card { --pad: 1.15rem; display: flex; flex-direction: column; height: 100%; box-sizing: border-box; padding: 0 var(--pad) var(--pad) !important; overflow: hidden; background: #fff; border: 1px solid #dce9df; border-radius: 16px; box-shadow: 0 1px 2px rgba(20, 61, 45, .05); transition: transform .2s ease, box-shadow .2s ease; }
+.borno-post-card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(20, 61, 45, .12); }
+.borno-post-card > * { max-width: none !important; margin-left: 0 !important; margin-right: 0 !important; }
+.borno-post-card > .wp-block-post-featured-image { margin: 0 calc(var(--pad) * -1) 1rem !important; width: auto !important; aspect-ratio: 1200 / 630; overflow: hidden; background: #0f3d29; }
+.borno-post-card > .wp-block-post-featured-image a,
+.borno-post-card > .wp-block-post-featured-image img { display: block; width: 100%; height: 100% !important; object-fit: cover; transition: transform .35s ease; }
+.borno-post-card:hover > .wp-block-post-featured-image img { transform: scale(1.04); }
+.borno-post-card .wp-block-post-title { font-size: 1.08rem !important; line-height: 1.5 !important; margin: 0 0 .5rem !important; }
+.borno-post-card .wp-block-post-title a { color: #176b45; text-decoration: none; }
+.borno-post-card .wp-block-post-title a:hover { text-decoration: underline; }
+.borno-post-card .wp-block-post-excerpt { margin: 0 0 .75rem !important; }
+.borno-post-card .wp-block-post-excerpt__excerpt { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin: 0; font-size: .92rem; line-height: 1.65; color: #33473c; }
+.borno-post-card .wp-block-post-date { margin-top: auto !important; font-size: .8rem !important; color: #5a6f63; }
+.borno-blog-grid .wp-block-query-pagination { margin-top: 2.25rem !important; max-width: none !important; }
+@media (max-width: 1100px) { .borno-blog-grid .wp-block-post-template { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } }
+@media (max-width: 781px) {
+	.borno-blog-grid .wp-block-post-template { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: .75rem !important; }
+	.borno-post-card { --pad: .7rem; border-radius: 12px; }
+	.borno-post-card > .wp-block-post-featured-image { margin-bottom: .6rem !important; }
+	.borno-post-card .wp-block-post-title { font-size: .92rem !important; }
+	.borno-post-card .wp-block-post-excerpt__excerpt { -webkit-line-clamp: 2; font-size: .8rem; }
+	.borno-post-card .wp-block-post-date { font-size: .72rem !important; }
+}
+
+/* ---------- Single post ---------- */
+.wp-site-blocks main .borno-single > .wp-block-post-featured-image { max-width: min(1000px, calc(100% - 32px)) !important; margin: 0 auto 1.75rem !important; }
+.borno-single > .wp-block-post-featured-image img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.wp-site-blocks main .borno-single .wp-block-post-content > *,
+.wp-site-blocks main .borno-single > .borno-post-foot,
+.wp-site-blocks main .borno-single > .wp-block-comments { max-width: min(760px, calc(100% - 32px)) !important; margin-left: auto !important; margin-right: auto !important; box-sizing: border-box; }
+.borno-single .wp-block-post-content > p,
+.borno-single .wp-block-post-content li { line-height: 1.85; }
+.borno-single .wp-block-post-content > h2 { font-size: clamp(1.35rem, 1.1rem + 1vw, 1.75rem) !important; line-height: 1.4 !important; }
+.borno-single .wp-block-post-content > .bornobd-rt { margin-bottom: 1rem; }
+.bornobd-rt { width: fit-content; }
+.wp-site-blocks main .borno-single .wp-block-post-content > .bornobd-rt { margin-left: max(16px, calc(50% - 380px)) !important; padding: .2em .85em; border-radius: 99px; background: #e3f3e8; color: #14573a; font-size: .88rem; font-weight: 600; }
+.bornobd-toc { margin: 1.5em 0; padding: 1em 1.25em; border: 1px solid #cfe5d5; border-radius: 10px; background: #fff; font-size: .97em; }
+.bornobd-toc summary { cursor: pointer; font-weight: 700; font-size: 1.05em; color: #174c35; }
+.bornobd-toc ul { margin: .75em 0 0; padding: 0; list-style: none; }
+.bornobd-toc li { margin: .35em 0; line-height: 1.6 !important; }
+.bornobd-toc .bornobd-l3 { margin-left: 1.3em; }
+.bornobd-toc a { color: #176b45; text-decoration: none; }
+.bornobd-toc a:hover { text-decoration: underline; }
+.borno-single [id^="section-"] { scroll-margin-top: 90px; }
+.bornobd-top { position: fixed; right: 18px; bottom: 18px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #176b45; color: #fff; font-size: 20px; cursor: pointer; box-shadow: 0 4px 12px rgba(0, 0, 0, .2); opacity: 0; visibility: hidden; transition: opacity .2s; z-index: 99; }
+.bornobd-top.is-visible { opacity: 1; visibility: visible; }
+@media (prefers-reduced-motion: reduce) { .borno-post-card, .borno-post-card img { transition: none !important; } }
