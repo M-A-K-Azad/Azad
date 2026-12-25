@@ -652,5 +652,9 @@ function wbw_re_suite() {
 		'WBW Featured Property Manager' => defined( 'WBWFT_VERSION' ),
 		'WBW Real Estate Payments'      => defined( 'WBWPAY_VERSION' ),
 		'WBW Investment Calculator'     => defined( 'WBWIC_VERSION' ),
+		'WBW AI Property Assistant'     => defined( 'WBWAI_VERSION' ),
+		'WBW Property Analytics'        => defined( 'WBWAN_VERSION' ),
+		'WBW Real Estate SEO'           => defined( 'WBWSEO_VERSION' ),
+		'WBW Property Verification'     => defined( 'WBWPV_VERSION' ),
 	);
 }

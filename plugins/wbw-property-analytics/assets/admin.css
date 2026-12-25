@@ -1,0 +1,56 @@
+/* WBW Property Analytics – dashboard */
+.wbwan-filter{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end;padding:16px 0 12px;border-bottom:1px solid #eef0f5;margin-bottom:14px}
+.wbwan-filter label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:#50575e}
+.wbwan-filter select,.wbwan-filter input{min-width:150px}
+.wbwan-two{display:flex;gap:6px}
+.wbwan-actions{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.wbwan-print-head{display:none}
+.wbwan-tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:6px 0 6px}
+.wbwan-tile{position:relative;border:1px solid #e6ebf0;border-radius:14px;padding:14px 16px;background:linear-gradient(180deg,#fff,#f8fbfa)}
+.wbwan-tile span{display:block;font-size:12px;color:#646970;font-weight:600}
+.wbwan-tile strong{display:block;font-size:26px;line-height:1.2;margin-top:4px;color:#0f2a3d}
+.wbwan-tile em{position:absolute;right:12px;top:12px;font-style:normal;font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px;background:#f0f0f1;color:#50575e}
+.wbwan-tile em.up{background:#e7f7ef;color:#067647}.wbwan-tile em.down{background:#fdecec;color:#b42318}
+.wbwan-card{border:1px solid #e6ebf0;border-radius:14px;padding:14px 18px;margin:16px 0;background:#fff}
+.wbwan-card h3{margin:0 0 10px;font-size:15px}
+.wbwan-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.wbwan-cols .wbwan-card{margin:0}
+.wbwan-chart{width:100%;height:auto;display:block}
+.wbwan-chart text{font-size:11px;fill:#8a9099}
+.wbwan-chart line.g{stroke:#eef0f5}
+.wbwan-chart .a{fill:rgba(14,124,102,.10)}
+.wbwan-chart .v{fill:none;stroke:#0e7c66;stroke-width:2.5;stroke-linejoin:round}
+.wbwan-chart .u{fill:none;stroke:#2e90fa;stroke-width:2;stroke-dasharray:5 4;stroke-linejoin:round}
+.wbwan-chart .b{fill:#f79009;opacity:.85}
+.wbwan-legend{display:flex;gap:16px;font-size:12px;color:#50575e;margin-top:6px}
+.wbwan-legend span::before{content:"";display:inline-block;width:12px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle;background:#0e7c66}
+.wbwan-legend .u::before{background:#2e90fa}.wbwan-legend .b::before{background:#f79009;height:10px}
+.wbwan-months{display:flex;gap:8px;align-items:flex-end;height:130px;margin:6px 0 14px}
+.wbwan-months div{flex:1;display:flex;flex-direction:column;align-items:center;height:100%;justify-content:flex-end}
+.wbwan-months i{position:relative;display:block;width:100%;max-width:40px;min-height:2px;border-radius:6px 6px 0 0;background:linear-gradient(180deg,#36b37e,#0e7c66);overflow:hidden}
+.wbwan-months i b{position:absolute;left:0;right:0;bottom:0;background:#f79009;opacity:.9}
+.wbwan-months span{font-size:11px;color:#8a9099;margin-top:4px}
+.wbwan-scroll{overflow-x:auto}
+.wbwan-t td,.wbwan-t th{white-space:nowrap}
+.wbwan-prop{display:flex;align-items:center;gap:8px}
+.wbwan-prop img{width:34px;height:34px;border-radius:8px;object-fit:cover}
+.wbwan-muted{color:#8a9099}
+.wbwan-empty{border:1px dashed #b7d7cd;background:#f4faf8;border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.wbwan-empty h3{margin:0 0 4px}
+.wbwan-sort{display:inline-block;padding:3px 10px;border-radius:99px;background:#f0f2f5;text-decoration:none;margin-right:4px}
+.wbwan-sort.is-on{background:#0e7c66;color:#fff}
+.wbwan-hbar{display:grid;grid-template-columns:140px 1fr 40px;gap:10px;align-items:center;margin:6px 0}
+.wbwan-hbar i{display:block;height:10px;border-radius:5px;background:linear-gradient(90deg,#0e7c66,#36b37e);min-width:2px}
+.wbwan-hbar b{text-align:right}
+@media (max-width:1200px){.wbwan-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:782px){.wbwan-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.wbwan-cols{grid-template-columns:1fr}.wbwan-actions{margin-left:0}}
+@media print{
+	#adminmenumain,#wpadminbar,#wpfooter,.wbwre-tabs,.wbwre-suite,.wbwre-hero-l,.wbwan-filter,.wbwre-save,.notice,.wbwan-empty{display:none!important}
+	#wpcontent{margin-left:0!important;padding:0!important}
+	.wbwre-form{border:0;padding:0}
+	.wbwre-panel{display:none!important}.wbwre-panel[data-panel="dashboard"]{display:block!important}
+	.wbwan-print-head{display:block;font-weight:600;margin:0 0 10px}
+	.wbwre-hero{background:#0f2a3d!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+	.wbwan-card{break-inside:avoid}
+	.wbwan-tiles{grid-template-columns:repeat(5,1fr)}
+}

@@ -1,0 +1,11 @@
+.wbwan-own{border:1px solid #e6ebf0;border-radius:16px;padding:18px;background:#fff}
+.wbwan-own h3{margin:0 0 12px}
+.wbwan-tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.wbwan-tiles div{border-radius:12px;background:#f4faf8;padding:12px;text-align:center}
+.wbwan-tiles strong{display:block;font-size:22px;color:#0e7c66}
+.wbwan-tiles span{font-size:12px;color:#5b6470}
+.wbwan-scroll{overflow-x:auto}
+.wbwan-t{width:100%;border-collapse:collapse;font-size:14px}
+.wbwan-t th,.wbwan-t td{padding:8px 10px;border-bottom:1px solid #eef0f5;text-align:left;white-space:nowrap}
+.wbwan-t th{font-size:12px;color:#5b6470;text-transform:uppercase;letter-spacing:.03em}
+@media (max-width:640px){.wbwan-tiles{grid-template-columns:repeat(2,1fr)}}
