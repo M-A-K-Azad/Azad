@@ -50,6 +50,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Wheel Offset Calculator | 1.0.0 | `plugins/wbw-wheel-offset-calculator/` | `dist/wbw-wheel-offset-calculator.zip` | /wbw-wheel-offset-calculator-plugin/ |
 | WBW Bolt Pattern Finder | 1.0.0 | `plugins/wbw-bolt-pattern-finder/` | `dist/wbw-bolt-pattern-finder.zip` | /wbw-bolt-pattern-finder-plugin/ |
 | WBW Automotive Unit Converter | 1.0.0 | `plugins/wbw-auto-unit-converter/` | `dist/wbw-auto-unit-converter.zip` | /wbw-automotive-unit-converter-plugin/ |
+| WBW Vehicle Dimension Converter | 1.0.0 | `plugins/wbw-vehicle-dimension-converter/` | `dist/wbw-vehicle-dimension-converter.zip` | /wbw-vehicle-dimension-converter-plugin/ |
 
 All real-estate plugins except the Mortgage and EMI Calculator and Contact Buttons need an active Property Manager key.
 Those two work on their own and join in when Property Manager is active.
@@ -109,7 +110,7 @@ All products ship the same client, `inc/class-wbw-license-client.php` (v1.1.0). 
 Before publishing, check on the live site which versions of the two site tools are installed. If they are newer than the copies
 here, another branch published last: merge that branch first.
 
-Automotive plan: 11 of the 39 plugins are done (Auto Loan and EMI Calculator, Fuel Cost Calculator, EV Charging Cost Calculator, Fuel vs EV Savings Calculator, Car Depreciation Calculator, Total Car Ownership Cost Calculator, Tire Size Calculator, Tire and Wheel Comparison Calculator, Wheel Offset Calculator, Bolt Pattern Finder, Automotive Unit Converter).
+Automotive plan: 12 of the 39 plugins are done (Auto Loan and EMI Calculator, Fuel Cost Calculator, EV Charging Cost Calculator, Fuel vs EV Savings Calculator, Car Depreciation Calculator, Total Car Ownership Cost Calculator, Tire Size Calculator, Tire and Wheel Comparison Calculator, Wheel Offset Calculator, Bolt Pattern Finder, Automotive Unit Converter, Vehicle Dimension Converter).
 Featured images are 1200 × 630 (the shape of the product cards), so nothing is cropped.
 
 ## Videos and social
