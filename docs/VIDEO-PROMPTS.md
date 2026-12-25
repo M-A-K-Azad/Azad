@@ -758,6 +758,7 @@ File: `docs/videos/wbw-real-estate-3-tutorial-narrated.mp4` · Thumbnail: `docs/
 Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-3-tutorial-narrated.mp4 and
 https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-3-tutorial-thumbnail.jpg
 Narrated version (24 Dec 2026): female voiceover and modern background music, with the narration in `docs/videos/wbw-real-estate-3-narration.txt`.
+Posted: YouTube https://www.youtube.com/watch?v=i58MZKVJHmU (25 Dec 2026, public, with thumbnail).
 
 **Title:** Agents, Leads, Viewings and Owner Listings – 4 FREE Real Estate Plugins for WordPress
 
