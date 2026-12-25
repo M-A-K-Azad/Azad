@@ -1239,3 +1239,75 @@ All four work with the free WBW Property Manager. Each plugin activates with a f
 **Tags:** ai property assistant, real estate chatbot, property analytics, real estate seo, property schema, property verification, verified agent badge, free wordpress plugin, real estate website, wordpress tutorial, WBW, webbuilderwordpress
 
 **Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
+
+---
+
+## 30. Short / Reel / TikTok – WBW Real Estate batch 8 (27 s, 9:16)
+
+File: `docs/videos/wbw-real-estate-8-short.mp4` · Cover: `docs/videos/wbw-real-estate-8-short-cover.jpg`
+Live copy: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-8-short.mp4
+Female voiceover (local Kokoro TTS), background music ducked under the voice, word-by-word animated captions.
+Narration in `docs/videos/wbw-real-estate-8-narration.txt`. Posted 25 Dec 2026 to Facebook (Reel), Instagram (Reel), Threads and TikTok.
+
+```
+Vertical 9:16 short, 27 seconds. Teal gradient, Poppins titles with an amber highlight word, real screenshots,
+gentle zoom, word-by-word captions near the bottom.
+
+1 (0–4 s)   Hook: "A page for every area" over the Gulshan location page
+2 (4–9 s)   Dhaka location page on a phone. Title: "Photos, homes and a map"
+3 (9–12 s)  Add many screen. Title: "A whole city in one click"
+4 (12–16 s) Core dashboard. Title: "All 30 plugins, one dashboard"
+5 (16–21 s) Design tab with brand colour. Title: "Set up once"
+6 (21–27 s) End card: "100% FREE", "Locations · Core · all 30 plugins", "webbuilderwordpress.com", "Link in bio"
+```
+
+**YouTube Shorts title:** A page for every area of your city 🏙️ + one dashboard for 30 FREE real estate plugins #shorts
+**Description:** Property Locations gives every city and area its own page with photos, homes and a map. Real Estate Core puts all 30 WBW real estate plugins on one dashboard. Free download + tutorials: https://webbuilderwordpress.com/free-plugins/real-estate/ #shorts #WordPress #RealEstate
+
+---
+
+## 31. WBW Real Estate batch 8 – YouTube tutorial (2:04)
+
+File: `docs/videos/wbw-real-estate-8-tutorial-narrated.mp4` · Thumbnail: `docs/videos/wbw-real-estate-8-tutorial-thumbnail.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-8-tutorial.mp4 and
+https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-8-tutorial-thumbnail.jpg
+Embedded on both tutorial pages and posted to LinkedIn on 25 Dec 2026. YouTube upload is scheduled for 30 Dec 2026
+(the free Windsor plan allows one upload a day, and 26–29 Dec are used by batches 4–7).
+
+**Title:** Property Locations + Real Estate Core – the last 2 FREE Real Estate Plugins for WordPress (Tutorial)
+
+**Description:**
+
+```
+The free WBW real estate suite for WordPress is complete: 30 plugins. The last two give every city and area its own page, and put all 30 plugins on one dashboard.
+
+⬇ Download free: https://webbuilderwordpress.com/free-plugins/real-estate/
+🔑 Get your free monthly keys: https://webbuilderwordpress.com/get-license-key/
+
+Step-by-step tutorials:
+• WBW Property Locations – https://webbuilderwordpress.com/wbw-property-locations-plugin/
+• WBW Real Estate Core and Integrations – https://webbuilderwordpress.com/wbw-real-estate-core-plugin/
+
+Chapters
+0:00 Area pages and one dashboard
+0:09 Get your free keys
+0:18 A page for every area
+0:26 A whole city in one go
+0:35 See what is missing
+0:43 Popular areas and a directory
+0:51 Edit each location
+0:59 Clear on phones
+1:06 All 30 plugins, one dashboard
+1:15 Connect once
+1:24 One brand everywhere
+1:32 Email and SMS alerts
+1:39 Roles and system status
+1:45 Built for developers
+1:52 Download free
+
+Each plugin activates with a free monthly key, and you get a reminder 5 days before it needs renewing.
+
+#WordPress #RealEstate #WordPressPlugin #RealEstateWebsite #PropTech
+```
+
+**Tags:** property locations, area pages, location landing pages, real estate dashboard, real estate integrations, sms notifications wordpress, free wordpress plugin, real estate website, wordpress tutorial, WBW, webbuilderwordpress
