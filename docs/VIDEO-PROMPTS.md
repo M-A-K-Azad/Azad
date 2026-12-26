@@ -920,6 +920,8 @@ All four work with the free WBW Property Manager. Each plugin activates with a f
 
 **Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
 
+**Posted:** YouTube https://www.youtube.com/watch?v=MZdYedb3ZOw (26 Dec 2026, public, custom thumbnail). The title was shortened to "Accounts, Chat, WhatsApp Buttons and Property Alerts – 4 FREE Real Estate Plugins for WordPress" to fit YouTube's 100-character limit.
+
 ---
 
 ## 24. Short / Reel / TikTok – WBW Real Estate batch 5 (24 s, 9:16)

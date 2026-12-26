@@ -126,6 +126,7 @@ Featured images are 1200 × 630 (the shape of the product cards), so nothing is 
 - YouTube tutorial (batch 2): https://www.youtube.com/watch?v=5_oTKObxZ4Y (uploaded 24 Dec 2026).
 - YouTube tutorial (batch 3, narrated): https://www.youtube.com/watch?v=i58MZKVJHmU (uploaded 25 Dec 2026). Batches 4–7 go up
   one a day on 26–29 Dec, with the text in `VIDEO-PROMPTS.md` sections 21, 23, 25, 27 and 29. They are the new narrated versions (voiceover and background music), `docs/videos/wbw-real-estate-{3..6}-tutorial-narrated.mp4`.
+- YouTube tutorial (batch 4, narrated): https://www.youtube.com/watch?v=MZdYedb3ZOw (uploaded 26 Dec 2026). Batch 8 goes up on 30 Dec.
 - TikTok: post `docs/videos/wbw-real-estate-short.mp4` in the TikTok app (the API refuses our domain's URLs).
 
 ## Media
