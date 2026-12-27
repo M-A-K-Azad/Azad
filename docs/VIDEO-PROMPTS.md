@@ -1038,6 +1038,8 @@ All four work with the free WBW Property Manager. Each plugin activates with a f
 
 **Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
 
+**Posted:** YouTube https://www.youtube.com/watch?v=TF5asYkuoV0 (27 Dec 2026, public, custom thumbnail, in the "Free WordPress Plugins" playlist). The title was shortened to "Photo Gallery, 360° Tours, Floor Plans and Reviews – 4 FREE Real Estate Plugins for WordPress" to fit YouTube's 100-character limit.
+
 ---
 
 ## 26. Short / Reel / TikTok – WBW Real Estate batch 6 (24 s, 9:16)
