@@ -60,6 +60,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Variation Swatches for WooCommerce | 1.0.0 | `plugins/wbw-variation-swatches/` | `dist/wbw-variation-swatches.zip` | /wbw-variation-swatches-plugin/ |
 | WBW Wishlist for WooCommerce | 1.0.0 | `plugins/wbw-wishlist/` | `dist/wbw-wishlist.zip` | /wbw-wishlist-plugin/ |
 | WBW Quick View for WooCommerce | 1.0.0 | `plugins/wbw-quick-view/` | `dist/wbw-quick-view.zip` | /wbw-quick-view-plugin/ |
+| WBW Product Badges and Labels for WooCommerce | 1.0.0 | `plugins/wbw-product-badges/` | `dist/wbw-product-badges.zip` | /wbw-product-badges-plugin/ |
 
 All real-estate plugins except the Mortgage and EMI Calculator and Contact Buttons need an active Property Manager key.
 Those two work on their own and join in when Property Manager is active.
@@ -67,9 +68,9 @@ Those two work on their own and join in when Property Manager is active.
 Real-estate plan: all 30 plugins are done (01–30). Published 25–26 Dec 2026 with WBW License Manager 1.0.25 and WBW Product Files 1.0.28 (53 ZIPs). Property Map ships Leaflet 1.9.4 and
 Leaflet.markercluster 1.5.3 in `vendor/` (BSD-2 / MIT, licence files included) and uses OpenStreetMap tiles by default.
 
-WooCommerce and Elementor plan (one plugin at a time, each free with all free and pro features): 3 of 16 done, Variation
-Swatches, Wishlist and Quick View. Quick View was published on 26 Dec 2026 with WBW License Manager 1.0.28 and WBW Product
-Files 1.0.31 (56 ZIPs). Next, in this order: Product Badges, Compare, Checkout Field Editor, Side Cart, Size Chart. Then for
+WooCommerce and Elementor plan (one plugin at a time, each free with all free and pro features): 4 of 16 done, Variation
+Swatches, Wishlist, Quick View and Product Badges. Product Badges was published on 27 Dec 2026 with WBW License Manager
+1.0.29 and WBW Product Files 1.0.32 (57 ZIPs). Next, in this order: Compare, Checkout Field Editor, Side Cart, Size Chart. Then for
 Elementor: Header Footer Builder, WooCommerce Widgets, Post Grid, Mega Menu, Advanced Forms, Pricing Table, Interactive Image,
 Advanced Content.
 

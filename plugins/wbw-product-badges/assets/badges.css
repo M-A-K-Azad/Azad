@@ -1,0 +1,79 @@
+/* WBW Product Badges */
+:root{--wbwpb-k:1}
+.wbwpb,.wbwpb *{box-sizing:border-box}
+.wbwpb-pic,li.product:has(>.wbwpb-over),.wc-block-grid__product:has(>.wbwpb-over){position:relative}
+/* Laid over the picture by badges.js, because every theme builds its cards differently. */
+.wbwpb-over{position:absolute;z-index:7;pointer-events:none;visibility:hidden}
+.wbwpb-over.is-set,.wbwpb-fill{visibility:visible}
+.wbwpb-fill{position:absolute;z-index:2;inset:0;pointer-events:none}
+@media (scripting:none){.wbwpb-over{visibility:visible;top:0;left:0;right:0}.wbwpb-over :is(.wbwpb-cc,.wbwpb-bl,.wbwpb-bc,.wbwpb-br){position:static}}
+.wbwpb-inline{display:flex;flex-wrap:wrap;gap:var(--wbwpb-gap,6px);align-items:center}
+
+/* The seven places. The first badge lies nearest to its corner. Left and right are fixed, also in right-to-left languages. */
+.wbwpb-at{position:absolute;display:flex;flex-direction:column;direction:ltr;gap:var(--wbwpb-gap,6px);max-width:100%}
+.wbwpb-tl{top:0;left:0;align-items:flex-start}
+.wbwpb-tr{top:0;right:0;align-items:flex-end}
+.wbwpb-tc{top:0;left:0;right:0;align-items:center}
+.wbwpb-cc{inset:0;align-items:center;justify-content:center}
+.wbwpb-bl{bottom:0;left:0;align-items:flex-start;flex-direction:column-reverse}
+.wbwpb-br{bottom:0;right:0;align-items:flex-end;flex-direction:column-reverse}
+.wbwpb-bc{bottom:0;left:0;right:0;align-items:center;flex-direction:column-reverse}
+.wbwpb-tl>.wbwpb-b,.wbwpb-bl>.wbwpb-b{margin-left:calc(var(--wb-x)*var(--wbwpb-k))}
+.wbwpb-tr>.wbwpb-b,.wbwpb-br>.wbwpb-b{margin-right:calc(var(--wb-x)*var(--wbwpb-k))}
+:is(.wbwpb-tl,.wbwpb-tr,.wbwpb-tc)>.wbwpb-b:first-child{margin-top:calc(var(--wb-y)*var(--wbwpb-k))}
+:is(.wbwpb-bl,.wbwpb-br,.wbwpb-bc)>.wbwpb-b:first-child{margin-bottom:calc(var(--wb-y)*var(--wbwpb-k))}
+.wbwpb-at>.wbwpb-s-ribbon{margin:0!important}
+
+/* One badge */
+.wbwpb-b{display:block;flex:none;max-width:100%;opacity:var(--wb-o);transform:rotate(var(--wb-t))}
+.wbwpb-b.is-off,.wbwpb-b[hidden]{display:none}
+.wbwpb-i{position:relative;display:block;padding:calc(var(--wb-py)*var(--wbwpb-k)) calc(var(--wb-px)*var(--wbwpb-k));background:linear-gradient(100deg,var(--wb-bg),var(--wb-bg2,var(--wb-bg)));color:var(--wb-c);font-family:var(--wb-ff);font-size:calc(var(--wb-f)*var(--wbwpb-k));font-weight:var(--wb-w);font-style:normal;line-height:1.25;letter-spacing:var(--wb-ls);text-align:center;text-transform:none;white-space:nowrap}
+.wbwpb-x{display:block;overflow:hidden;text-overflow:ellipsis}
+.wbwpb-upper .wbwpb-i{text-transform:uppercase}
+.wbwpb-italic .wbwpb-i{font-style:italic}
+.wbwpb-shadow{filter:drop-shadow(0 2px 4px rgba(0,0,0,.35))}
+.wbwpb-s-square .wbwpb-i,.wbwpb-s-round .wbwpb-i,.wbwpb-s-pill .wbwpb-i,.wbwpb-s-circle .wbwpb-i{border:var(--wb-l) solid var(--wb-lc);background-clip:border-box;background-origin:border-box}
+.wbwpb-s-round .wbwpb-i{border-radius:var(--wb-r)}
+.wbwpb-s-pill .wbwpb-i{border-radius:999px}
+.wbwpb-s-circle .wbwpb-i,.wbwpb-s-burst .wbwpb-i{display:grid;place-items:center;align-content:center;width:calc(var(--wb-d)*var(--wbwpb-k));height:calc(var(--wb-d)*var(--wbwpb-k));padding:.35em;line-height:1.1;white-space:normal;overflow-wrap:anywhere}
+.wbwpb-s-circle .wbwpb-i{border-radius:50%}
+.wbwpb-s-burst .wbwpb-i{padding:.7em;clip-path:polygon(50.0% 0.0%,58.2% 8.8%,69.1% 3.8%,73.3% 15.1%,85.4% 14.6%,84.9% 26.7%,96.2% 30.9%,91.2% 41.8%,100.0% 50.0%,91.2% 58.2%,96.2% 69.1%,84.9% 73.3%,85.4% 85.4%,73.3% 84.9%,69.1% 96.2%,58.2% 91.2%,50.0% 100.0%,41.8% 91.2%,30.9% 96.2%,26.7% 84.9%,14.6% 85.4%,15.1% 73.3%,3.8% 69.1%,8.8% 58.2%,0.0% 50.0%,8.8% 41.8%,3.8% 30.9%,15.1% 26.7%,14.6% 14.6%,26.7% 15.1%,30.9% 3.8%,41.8% 8.8%)}
+.wbwpb-s-flag .wbwpb-i{padding-right:calc(var(--wb-px)*var(--wbwpb-k) + .7em);clip-path:polygon(0 0,100% 0,calc(100% - .6em) 50%,100% 100%,0 100%)}
+.wbwpb-s-arrow .wbwpb-i{padding-right:calc(var(--wb-px)*var(--wbwpb-k) + .7em);clip-path:polygon(0 0,calc(100% - .7em) 0,100% 50%,calc(100% - .7em) 100%,0 100%)}
+:is(.wbwpb-tr,.wbwpb-br)>.wbwpb-s-flag .wbwpb-i{padding-right:calc(var(--wb-px)*var(--wbwpb-k));padding-left:calc(var(--wb-px)*var(--wbwpb-k) + .7em);clip-path:polygon(0 0,100% 0,100% 100%,0 100%,.6em 50%)}
+:is(.wbwpb-tr,.wbwpb-br)>.wbwpb-s-arrow .wbwpb-i{padding-right:calc(var(--wb-px)*var(--wbwpb-k));padding-left:calc(var(--wb-px)*var(--wbwpb-k) + .7em);clip-path:polygon(.7em 0,100% 0,100% 100%,.7em 100%,0 50%)}
+.wbwpb-s-ribbon{position:relative;width:calc(var(--wb-d)*var(--wbwpb-k));height:calc(var(--wb-d)*var(--wbwpb-k));overflow:hidden;transform:none}
+.wbwpb-s-ribbon .wbwpb-i{position:absolute;left:34%;top:34%;width:150%;padding-left:0;padding-right:0;translate:-50% -50%;rotate:-45deg}
+:is(.wbwpb-tr,.wbwpb-br)>.wbwpb-s-ribbon .wbwpb-i{left:66%}
+:is(.wbwpb-bl,.wbwpb-br)>.wbwpb-s-ribbon .wbwpb-i{top:66%}
+:is(.wbwpb-tr,.wbwpb-bl)>.wbwpb-s-ribbon .wbwpb-i{rotate:45deg}
+.wbwpb-s-image .wbwpb-i{padding:0;background:none}
+.wbwpb .wbwpb-s-image img{display:block;width:calc(var(--wb-iw)*var(--wbwpb-k))!important;max-width:100%;height:auto!important;margin:0!important;padding:0;border:0;border-radius:0;box-shadow:none;aspect-ratio:auto}
+
+/* Movement */
+@media (prefers-reduced-motion:no-preference){
+.wbwpb-a-fade{animation:wbwpb-fade var(--wb-s) both}
+.wbwpb-a-pulse.wbwpb-on-always .wbwpb-i,:is(li,.product,.wbwpb-pic,.wbwpb-demo):hover .wbwpb-a-pulse .wbwpb-i{animation:wbwpb-pulse var(--wb-s) ease-in-out infinite}
+.wbwpb-a-bounce.wbwpb-on-always .wbwpb-i,:is(li,.product,.wbwpb-pic,.wbwpb-demo):hover .wbwpb-a-bounce .wbwpb-i{animation:wbwpb-bounce var(--wb-s) ease-in-out infinite}
+.wbwpb-a-shake.wbwpb-on-always .wbwpb-i,:is(li,.product,.wbwpb-pic,.wbwpb-demo):hover .wbwpb-a-shake .wbwpb-i{animation:wbwpb-shake var(--wb-s) ease-in-out infinite}
+.wbwpb-a-swing.wbwpb-on-always .wbwpb-i,:is(li,.product,.wbwpb-pic,.wbwpb-demo):hover .wbwpb-a-swing .wbwpb-i{transform-origin:50% 0;animation:wbwpb-swing var(--wb-s) ease-in-out infinite}
+.wbwpb-a-shine .wbwpb-i{overflow:hidden}
+.wbwpb-a-shine .wbwpb-i::after{content:"";position:absolute;inset:0;transform:translateX(-110%);background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.6) 50%,transparent 70%)}
+.wbwpb-a-shine.wbwpb-on-always .wbwpb-i::after,:is(li,.product,.wbwpb-pic,.wbwpb-demo):hover .wbwpb-a-shine .wbwpb-i::after{animation:wbwpb-shine var(--wb-s) ease-in-out infinite}
+}
+@keyframes wbwpb-fade{from{opacity:0}}
+@keyframes wbwpb-pulse{50%{transform:scale(1.1)}}
+@keyframes wbwpb-bounce{0%,60%,100%{transform:none}30%{transform:translateY(-22%)}45%{transform:translateY(-6%)}}
+@keyframes wbwpb-shake{0%,50%,100%{transform:none}10%,30%{transform:translateX(-3px)}20%,40%{transform:translateX(3px)}}
+@keyframes wbwpb-swing{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes wbwpb-shine{60%,100%{transform:translateX(110%)}}
+
+@media (max-width:767px){
+:root{--wbwpb-k:var(--wbwpb-m,1)}
+.wbwpb-m_hide{display:none}
+}
+
+/* The theme's own badges, only on products with ours */
+.wbwpb-nl :is(li,.wc-block-grid__product):has(.wbwpb-over) :is(.onsale,.wc-block-grid__product-onsale,.wc-block-components-product-sale-badge,.ast-onsale-card),
+.wbwpb-ns.single-product:has(.wbwpb-main) :is(.onsale,.wc-block-components-product-sale-badge,.ast-onsale-card):not(li *,.wbwqv-root *),
+.wbwpb-no li:has(.wbwpb-over) .ast-shop-product-out-of-stock{display:none!important}
