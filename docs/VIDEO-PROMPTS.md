@@ -1163,6 +1163,8 @@ All four work with the free WBW Property Manager. Each plugin activates with a f
 
 **Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
 
+**Posted:** YouTube https://www.youtube.com/watch?v=UPG1mbcJNjQ (28 Dec 2026, public, custom thumbnail, in the "Free WordPress Plugins" playlist, linked from the four batch 6 tutorial pages). Uploaded as "Payments, Memberships, Featured Listings, ROI Calculator – 4 FREE Real Estate Plugins for WordPress" because the planned title is over YouTube's 100-character limit.
+
 ---
 
 ## 28. Short / Reel / TikTok – WBW Real Estate batch 7 (29 s, 9:16)
