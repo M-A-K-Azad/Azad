@@ -1,0 +1,71 @@
+/* WBW Pricing Table: dashboard */
+.wbwpt-admin{max-width:1240px}
+.wbwpt-admin hr.wp-header-end{border:0;margin:0}
+.wbwpt-admin [hidden]{display:none!important}
+.wbwpt-hero{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:18px 0 16px;padding:22px 26px;border-radius:16px;color:#fff;background:linear-gradient(110deg,#111827 0 72%,#15803d 72% 100%)}
+.wbwpt-logo{display:grid;place-items:center;width:60px;height:60px;border-radius:14px;background:#fff;color:#111827;font:800 19px/1 system-ui,sans-serif}
+.wbwpt-hero-t{flex:1;min-width:240px}
+.wbwpt-hero h1{margin:0 0 4px;padding:0;color:#fff;font-size:24px;font-weight:700}
+.wbwpt-hero p{margin:0;font-size:14px;color:#e5e7eb}
+.wbwpt-ver{font-size:13px;font-weight:500;color:#d1d5db}
+.wbwpt-pill{padding:7px 14px;border-radius:99px;background:#fff;color:#111827;font-weight:600;text-decoration:none}
+.wbwpt-pill:hover,.wbwpt-pill:focus{color:#15803d}
+.wbwpt-navtabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid #c3c4c7}
+.wbwpt-navtabs a{margin-bottom:-1px;padding:11px 16px;border:1px solid transparent;border-radius:10px 10px 0 0;color:#50575e;font-size:14px;font-weight:600;text-decoration:none}
+.wbwpt-navtabs a:hover{color:#15803d}
+.wbwpt-navtabs a.is-active{border-color:#c3c4c7 #c3c4c7 #fff;background:#fff;color:#15803d}
+.wbwpt-adbody{padding:20px 26px 26px;border:1px solid #c3c4c7;border-top:0;border-radius:0 0 14px 14px;background:#fff}
+.wbwpt-adbody p{max-width:760px;font-size:14px}
+.wbwpt-adbody h2{margin:26px 0 8px;font-size:18px}
+.wbwpt-adbody section>h2:first-child{margin-top:4px}
+.wbwpt-bar2{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:flex-start;justify-content:space-between}
+.wbwpt-switches{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:0 34px;margin:0}
+.wbwpt-switches li{margin:0;border-top:1px solid #e2e4e7}
+.wbwpt-switches label{display:flex;gap:14px;align-items:flex-start;padding:13px 0}
+.wbwpt-switches input{position:absolute;opacity:0}
+.wbwpt-switches i{position:relative;flex:none;width:40px;height:22px;margin-top:1px;border-radius:99px;background:#8c8f94;transition:background .15s}
+.wbwpt-switches i::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .15s}
+.wbwpt-switches :checked+i{background:#15803d}
+.wbwpt-switches :checked+i::after{transform:translateX(18px)}
+.wbwpt-switches :focus-visible+i{outline:2px solid #15803d;outline-offset:2px}
+.wbwpt-switches b{display:block;color:#1d2327;font-size:14px}
+.wbwpt-switches span{color:#50575e;line-height:1.45}
+.wbwpt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:18px}
+.wbwpt-grid button{display:flex;flex-direction:column;padding:0;overflow:hidden;border:1px solid #c3c4c7;border-radius:10px;background:#fff;color:#1d2327;font-size:14px;font-weight:600;text-align:start;cursor:pointer}
+.wbwpt-grid button:hover,.wbwpt-grid button:focus-visible{border-color:#15803d;outline:2px solid #15803d;outline-offset:-1px}
+.wbwpt-grid img{display:block;width:100%;height:auto;aspect-ratio:560/380;object-fit:cover;object-position:top;border-bottom:1px solid #e2e4e7;background:#f6f7f7}
+.wbwpt-grid span{padding:11px 13px}
+.wbwpt-rows{margin:12px 0}
+.wbwpt-rows li{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:flex-end;margin:0;padding:14px 0;border-top:1px solid #e2e4e7}
+.wbwpt-rows label{display:flex;flex-direction:column;gap:5px;flex:1 1 240px;min-width:0;font-weight:600}
+.wbwpt-rows label.is-wide{flex:2 1 320px}
+.wbwpt-rows :is(select,.select2-container){width:100%!important;max-width:none}
+.wbwpt-rowact{display:flex;gap:14px;align-items:center;min-height:32px}
+.wbwpt-admin .is-del{color:#b32d2e}
+.wbwpt-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:6px 30px;margin:8px 0 20px 18px;font-size:14px}
+.wbwpt-steps li::marker{font-weight:700;color:#15803d}
+.wbwpt-adbody .wbwpt-savebar{position:sticky;bottom:0;z-index:5;max-width:none;margin:24px -26px -26px;padding:14px 26px;border-top:1px solid #dcdcde;border-radius:0 0 14px 14px;background:#fff}
+@media (max-width:600px){.wbwpt-adbody{padding:14px}.wbwpt-adbody .wbwpt-savebar{margin:22px -14px -14px;padding:12px 14px}}
+.wbwpt-styles{margin:16px 0}
+.wbwpt-style{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;margin:0;padding:18px 0;border-top:1px solid #e2e4e7}
+.wbwpt-style-f{display:flex;flex:1 1 420px;flex-wrap:wrap;gap:12px 22px;align-items:center;min-width:0}
+.wbwpt-style-f label{display:flex;gap:8px;align-items:center;font-size:13px}
+.wbwpt-style-f .is-name{flex:1 1 100%;font-weight:600}
+.wbwpt-style-f .is-name input{flex:1;max-width:320px}
+.wbwpt-style-f [type=color]{width:40px;height:30px;padding:2px}
+.wbwpt-style-f [type=number]{width:70px}
+.wbwpt-adbody .wbwpt-warn{flex:1 1 100%;margin:0;color:#8a2424;font-size:13px}
+.wbwpt-warn:empty{display:none}
+.wbwpt-sample{display:grid;flex:none;grid-template-columns:1fr 1fr;gap:12px;width:230px;padding:14px;border-radius:12px;background:#e9ebee}
+.wbwpt-sample>span{display:grid;gap:7px;justify-items:start;padding:14px 12px;border:1px solid var(--pt-line);border-radius:min(var(--pt-r),22px);background:var(--pt-bg);color:var(--pt-ink);--k:var(--pt-soft);--a:var(--pt-acc)}
+.wbwpt-sample>.is-top{border-color:var(--pt-acc);background:var(--pt-top);color:var(--pt-topink);--k:var(--pt-topsoft);--a:var(--pt-topacc)}
+.wbwpt-sample span span{display:block}
+.wbwpt-s-n{width:60%;height:6px;border-radius:9px;background:currentColor}
+.wbwpt-s-p{font:800 22px/1 system-ui,sans-serif}
+.wbwpt-s-l{width:90%;height:4px;border-radius:9px;background:var(--k)}
+.wbwpt-s-b{width:100%;height:16px;margin-top:4px;border-radius:min(var(--pt-r),6px);background:var(--a)}
+.wbwpt-ready{display:flex;flex-wrap:wrap;gap:18px;margin:14px 0 26px}
+.wbwpt-ready li{display:grid;gap:8px;margin:0;justify-items:center}
+.wbwpt-add label{margin-inline-end:8px}
+.wbwpt-set{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.wbwpt-set span{width:170px;font-weight:600}
