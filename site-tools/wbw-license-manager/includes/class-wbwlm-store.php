@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '32';
+	const DB_VERSION = '33';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -127,6 +127,7 @@ class WBWLM_Store {
 			'wbw-product-compare'              => array( 'WBW Product Compare for WooCommerce Plugin', 'plugin', '/wbw-product-compare-plugin/', 'woocommerce' ),
 			'wbw-checkout-field-editor' => array( 'WBW Checkout Field Editor for WooCommerce Plugin', 'plugin', '/wbw-checkout-field-editor-plugin/', 'woocommerce' ),
 			'wbw-side-cart' => array( 'WBW Side Cart and Floating Cart for WooCommerce Plugin', 'plugin', '/wbw-side-cart-plugin/', 'woocommerce' ),
+			'wbw-size-chart' => array( 'WBW Product Size Chart for WooCommerce Plugin', 'plugin', '/wbw-size-chart-plugin/', 'woocommerce' ),
 			'wbw-orbit-search'      => array( 'WBW Orbit Search Plugin', 'plugin', '/wbw-orbit-search-plugin/', 'woocommerce' ),
 			'wbw-code-snippet'      => array( 'WBW Code Snippet Plugin', 'plugin', '/wbw-code-snippet-plugin/', 'website-tools' ),
 			'wbw-footer-builder'    => array( 'WBW Footer Builder Plugin', 'plugin', '/wbw-footer-builder-plugin/', 'website-tools' ),

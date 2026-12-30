@@ -64,6 +64,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Product Compare for WooCommerce | 1.0.0 | `plugins/wbw-product-compare/` | `dist/wbw-product-compare.zip` | /wbw-product-compare-plugin/ |
 | WBW Checkout Field Editor for WooCommerce | 1.0.0 | `plugins/wbw-checkout-field-editor/` | `dist/wbw-checkout-field-editor.zip` | /wbw-checkout-field-editor-plugin/ |
 | WBW Side Cart and Floating Cart for WooCommerce | 1.0.0 | `plugins/wbw-side-cart/` | `dist/wbw-side-cart.zip` | /wbw-side-cart-plugin/ |
+| WBW Product Size Chart for WooCommerce | 1.0.0 | `plugins/wbw-size-chart/` | `dist/wbw-size-chart.zip` | /wbw-size-chart-plugin/ |
 
 All real-estate plugins except the Mortgage and EMI Calculator and Contact Buttons need an active Property Manager key.
 Those two work on their own and join in when Property Manager is active.
@@ -71,11 +72,11 @@ Those two work on their own and join in when Property Manager is active.
 Real-estate plan: all 30 plugins are done (01–30). Published 25–26 Dec 2026 with WBW License Manager 1.0.25 and WBW Product Files 1.0.28 (53 ZIPs). Property Map ships Leaflet 1.9.4 and
 Leaflet.markercluster 1.5.3 in `vendor/` (BSD-2 / MIT, licence files included) and uses OpenStreetMap tiles by default.
 
-WooCommerce and Elementor plan (one plugin at a time, each free with all free and pro features): 7 of 16 done, Variation
-Swatches, Wishlist, Quick View, Product Badges, Product Compare, Checkout Field Editor and Side Cart. Side Cart was published on 30 Dec 2026 with WBW
-License Manager 1.0.32 and WBW Product Files 1.0.35 (60 ZIPs). Next: Size Chart. Then for
-Elementor: Header Footer Builder, WooCommerce Widgets, Post Grid, Mega Menu, Advanced Forms, Pricing Table, Interactive Image,
-Advanced Content.
+WooCommerce and Elementor plan (one plugin at a time, each free with all free and pro features): 8 of 16 done. The
+WooCommerce part is complete: Variation Swatches, Wishlist, Quick View, Product Badges, Product Compare, Checkout Field Editor,
+Side Cart and Size Chart. Size Chart was published on 30 Dec 2026 with WBW License Manager 1.0.33 and WBW Product Files 1.0.36
+(61 ZIPs). Next, for Elementor: Header Footer Builder. Then WooCommerce Widgets, Post Grid, Mega Menu, Advanced Forms,
+Pricing Table, Interactive Image, Advanced Content.
 
 ## License rules (every product, now and in future)
 
