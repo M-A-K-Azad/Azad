@@ -1,0 +1,76 @@
+#!/usr/bin/env python3
+"""Makes an automotive plugin from the shared base in src/ and its own files in plugins/<slug>/.
+
+    python3 tools/auto-kit/build.py [slug ...]     (no slug: all)
+
+Each finished plugin stands on its own in /plugins/<slug>/. Change the files here, not there.
+"""
+import json, os, pathlib, re, shutil, subprocess, sys
+K = pathlib.Path(__file__).resolve().parent
+R = K.parent.parent
+MODULES = ['kit', 'records', 'forms', 'browse', 'single', 'portal', 'slots', 'fitment', 'settings']
+CLASS = {'csv': 'CSV'}
+NO_INIT = {'browse', 'slots'}
+
+def build(slug):
+    src = K / 'plugins' / slug
+    c = json.loads((src / 'conf.json').read_text())
+    out = R / 'plugins' / slug
+    low, up = c['prefix'].lower(), c['prefix'].upper()
+    mods = [m for m in MODULES if m in c['modules'] or m in ('kit', 'settings')]
+    req = ["require_once WBWQQ_DIR . 'includes/class-wbwqq-%s.php';" % m for m in ['plugin'] + mods]
+    ini = ["\t// On init, so that translations are ready.", "\tadd_action(", "\t\t'init',", "\t\tstatic function () {"]
+    for m in mods:
+        if m in NO_INIT:
+            continue
+        name = 'WBWQQ_' + m.capitalize()
+        if m == 'settings':
+            ini.append("\t\t\tif ( is_admin() ) {\n\t\t\t\tWBWQQ_Settings::init();\n\t\t\t}")
+        else:
+            ini.append("\t\t\t%s::init();" % name)
+    ini += ["\t\t\tif ( method_exists( 'WBWQQ_Plugin', 'init' ) ) {\n\t\t\t\tWBWQQ_Plugin::init();\n\t\t\t}", "\t\t},", "\t\t0", "\t);"]
+    lst = lambda a: ', '.join("'%s'" % x for x in a)
+    tok = [('WBWQQ', up), ('QQ_TITLE', c['title']), ('QQ_DESC', c['desc']), ('QQ_VERSION', c.get('version', '1.0.0')), ('QQ_NAME', c['name']),
+           ('QQ_REQUIRES', '\n'.join(req)), ('QQ_INITS', '\n'.join(ini)), ('QQ_TAGS', lst(c['tags'])), ('QQ_TYPES', lst(c.get('types', []))),
+           ('QQ_TABLES', lst(c.get('tables', []))), ('QQ_ACCENT', c['accent']),
+           ('wbw-qq-slug', slug), ('WBWQQ', up), ('wbwqq', low)]
+    def put(a, b):
+        t = a.read_text()
+        for x, y in tok:
+            t = t.replace(x, y)
+        t = re.sub(r'\barray\(  \)', 'array()', t)
+        b.parent.mkdir(parents=True, exist_ok=True)
+        b.write_text(t)
+    if out.exists():
+        for old in list(out.rglob('*')):
+            if old.is_file():
+                old.unlink()
+    put(K / 'src/main.php', out / (slug + '.php'))
+    put(K / 'src/uninstall.php', out / 'uninstall.php')
+    put(src / 'readme.txt', out / 'readme.txt')
+    put(src / 'plugin.php', out / ('includes/class-%s-plugin.php' % low))
+    for m in mods:
+        put(K / 'src/inc' / (m + '.php'), out / ('includes/class-%s-%s.php' % (low, m)))
+    for a in ['front.css', 'front.js', 'admin.css', 'admin.js', 'block.js'] + (['edit.js'] if 'records' in mods else []):
+        put(K / 'src/assets' / a, out / 'assets' / a)
+    for a in ['app.css', 'app.js']:
+        if (src / a).exists():
+            put(src / a, out / 'assets' / a)
+    (out / 'inc').mkdir(exist_ok=True)
+    shutil.copy(R / 'plugins/wbw-vehicle-specification-database/inc/class-wbw-license-client.php', out / 'inc/class-wbw-license-client.php')
+    bad = []
+    for f in out.rglob('*'):
+        if f.suffix == '.php':
+            r = subprocess.run(['php', '-l', str(f)], capture_output=True, text=True)
+            if r.returncode: bad.append(r.stdout + r.stderr)
+        if f.suffix == '.js':
+            r = subprocess.run(['node', '--check', str(f)], capture_output=True, text=True)
+            if r.returncode: bad.append(r.stderr)
+        if f.is_file() and re.search('QQ', f.read_text(), re.I) and f.suffix in ('.php', '.js', '.css', '.txt'):
+            bad.append('token left in %s' % f)
+    print(slug, 'OK' if not bad else 'PROBLEMS\n' + '\n'.join(bad))
+    return not bad
+
+if __name__ == '__main__':
+    names = sys.argv[1:] or sorted(p.name for p in (K / 'plugins').iterdir())
+    sys.exit(0 if all([build(n) for n in names]) else 1)

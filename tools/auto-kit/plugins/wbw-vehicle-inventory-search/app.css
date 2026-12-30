@@ -1,0 +1,8 @@
+.wbwqq-head{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;margin:0 0 16px}
+.wbwqq .wbwqq-head p{margin:0}
+.wbwqq .wbwqq-head .wbwqq-price{font-size:32px}
+.wbwqq-price s{margin-left:6px;font-size:.65em;font-weight:500;color:var(--dim)}
+.wbwqq .wbwqq-have{columns:2 240px;column-gap:32px}
+.wbwqq-have li{position:relative;margin:0 0 8px;padding:0 0 0 24px;break-inside:avoid}
+.wbwqq-have li::before{content:"";position:absolute;top:.35em;left:3px;width:7px;height:12px;border:solid var(--wbwqq-a);border-width:0 3px 3px 0;transform:rotate(40deg)}
+.wbwqq .wbwqq-panel>h2{margin:0 0 12px;font-size:22px}
