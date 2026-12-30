@@ -1197,8 +1197,9 @@ gentle zoom, word-by-word captions near the bottom.
 File: `docs/videos/wbw-real-estate-7-tutorial-narrated.mp4` · Thumbnail: `docs/videos/wbw-real-estate-7-tutorial-thumbnail.jpg`
 Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-7-tutorial-voiceover.mp4 and
 https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-7-tutorial-thumbnail.jpg
-Embedded on the four tutorial pages and posted to LinkedIn on 25 Dec 2026. Not yet on YouTube: the free Windsor plan
-allows one upload a day and that day's upload was already used.
+Embedded on the four tutorial pages and posted to LinkedIn on 25 Dec 2026.
+
+**Posted:** YouTube https://www.youtube.com/watch?v=pHHAdLgBwTM (29 Dec 2026, public, custom thumbnail, in the "Free WordPress Plugins" playlist, linked from the four batch 7 tutorial pages).
 
 **Title:** AI Property Assistant, Analytics, SEO and Verification – 4 FREE Real Estate Plugins for WordPress
 

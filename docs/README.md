@@ -129,6 +129,7 @@ Featured images are 1200 × 630 (the shape of the product cards), so nothing is 
 - YouTube tutorial (batch 4, narrated): https://www.youtube.com/watch?v=MZdYedb3ZOw (uploaded 26 Dec 2026). Batch 8 goes up on 30 Dec.
 - YouTube tutorial (batch 5, narrated): https://www.youtube.com/watch?v=TF5asYkuoV0 (uploaded 27 Dec 2026).
 - YouTube tutorial (batch 6, narrated): https://www.youtube.com/watch?v=UPG1mbcJNjQ (uploaded 28 Dec 2026).
+- YouTube tutorial (batch 7, narrated): https://www.youtube.com/watch?v=pHHAdLgBwTM (uploaded 29 Dec 2026).
 - YouTube playlist "Free WordPress Plugins": https://www.youtube.com/playlist?list=PLYmqRyVcQz54 (batches 1–4 added 27 Dec 2026; batches 5–8 are added as each one is uploaded, 27–30 Dec). Each tutorial page links to its YouTube video and the playlist, under its video.
 - TikTok: post `docs/videos/wbw-real-estate-short.mp4` in the TikTok app (the API refuses our domain's URLs).
 
