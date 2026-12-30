@@ -1278,8 +1278,9 @@ gentle zoom, word-by-word captions near the bottom.
 File: `docs/videos/wbw-real-estate-8-tutorial-narrated.mp4` · Thumbnail: `docs/videos/wbw-real-estate-8-tutorial-thumbnail.jpg`
 Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-8-tutorial.mp4 and
 https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-8-tutorial-thumbnail.jpg
-Embedded on both tutorial pages and posted to LinkedIn on 25 Dec 2026. YouTube upload is scheduled for 30 Dec 2026
-(the free Windsor plan allows one upload a day, and 26–29 Dec are used by batches 4–7).
+Embedded on both tutorial pages and posted to LinkedIn on 25 Dec 2026.
+
+**Posted:** YouTube https://www.youtube.com/watch?v=h5N6bbpNVtY (30 Dec 2026, public, custom thumbnail, in the "Free WordPress Plugins" playlist, linked from both batch 8 tutorial pages).
 
 **Title:** Property Locations + Real Estate Core – the last 2 FREE Real Estate Plugins for WordPress (Tutorial)
 
