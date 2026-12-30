@@ -64,6 +64,12 @@ class WBWVI_Kit {
 		return self::$options;
 	}
 
+	/** A saved setting, for the places that build the list of settings itself. */
+	public static function raw( $key, $usual ) {
+		$o = get_option( self::OPTION );
+		return is_array( $o ) && ! empty( $o[ $key ] ) && is_string( $o[ $key ] ) ? $o[ $key ] : $usual;
+	}
+
 	public static function opt( $key ) {
 		$o = self::options();
 		return isset( $o[ $key ] ) ? $o[ $key ] : '';
@@ -394,7 +400,7 @@ class WBWVI_Kit {
 		$note  = $need ? ' <span class="wbwvi-need">' . esc_html__( 'required', 'wbw-vehicle-inventory-search' ) . '</span>' : '';
 		$unit  = 'money' === $f['type'] ? self::opt( 'currency' ) : ( empty( $f['unit'] ) ? '' : $f['unit'] );
 		$out   = '<div class="wbwvi-f' . ( $wide ? ' wbwvi-wide' : '' ) . ' wbwvi-is-' . esc_attr( $f['type'] ) . '" data-field="' . esc_attr( $key ) . '">';
-		$label = '<label for="' . esc_attr( $dom ) . '">' . esc_html( $f['label'] ) . ( '' !== (string) $unit ? ' <span class="wbwvi-unit">(' . esc_html( $unit ) . ')</span>' : '' ) . $note . '</label>';
+		$label = '<label for="' . esc_attr( $dom ) . '">' . esc_html( $f['label'] ) . ( '' !== (string) $unit ? ' <span class="wbwvi-unit">(' . ( 'money' === $f['type'] ? '<span class="wbwvi-cur">' . esc_html( $unit ) . '</span>' . ( empty( $f['per'] ) ? '' : ' ' . esc_html( $f['per'] ) ) : esc_html( $unit ) ) . ')</span>' : '' ) . $note . '</label>';
 		switch ( $f['type'] ) {
 			case 'check':
 				$label = '';
@@ -494,11 +500,14 @@ class WBWVI_Kit {
 	public static function register() {
 		wp_register_style( 'wbwvi', WBWVI_URL . 'assets/front.css', array(), WBWVI_VERSION );
 		wp_register_script( 'wbwvi', WBWVI_URL . 'assets/front.js', array(), WBWVI_VERSION, true );
+		if ( file_exists( WBWVI_DIR . 'assets/calc.js' ) ) {
+			wp_register_script( 'wbwvi-calc', WBWVI_URL . 'assets/calc.js', array( 'wbwvi' ), WBWVI_VERSION, true );
+		}
 		if ( file_exists( WBWVI_DIR . 'assets/app.css' ) ) {
 			wp_register_style( 'wbwvi-app', WBWVI_URL . 'assets/app.css', array( 'wbwvi' ), WBWVI_VERSION );
 		}
 		if ( file_exists( WBWVI_DIR . 'assets/app.js' ) ) {
-			wp_register_script( 'wbwvi-app', WBWVI_URL . 'assets/app.js', array( 'wbwvi' ), WBWVI_VERSION, true );
+			wp_register_script( 'wbwvi-app', WBWVI_URL . 'assets/app.js', file_exists( WBWVI_DIR . 'assets/calc.js' ) ? array( 'wbwvi-calc' ) : array( 'wbwvi' ), WBWVI_VERSION, true );
 		}
 		wp_register_script( 'wbwvi-block', WBWVI_URL . 'assets/block.js', array( 'wp-blocks', 'wp-element', 'wp-components', 'wp-block-editor' ), WBWVI_VERSION, true );
 		foreach ( WBWVI_Plugin::shortcodes() as $tag => $s ) {

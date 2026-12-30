@@ -1,0 +1,5 @@
+{"prefix":"WBWEC","name":"WBW Vehicle Fuel Economy Comparison","title":"WBW Vehicle Fuel Economy Comparison – Compare Fuel Costs",
+"desc":"Visitors compare the yearly fuel use and fuel cost of up to four vehicles, in L/100 km, km/L, mpg or kWh, with a table and charts.",
+"short":"Visitors compare the yearly fuel use and fuel cost of up to four vehicles, in L/100 km, km/L, mpg or kWh.",
+"wptags":"fuel economy, mpg, fuel cost, compare cars, automotive",
+"accent":"#4d7c0f","modules":["calc"],"tags":["wbw_fuel_economy_comparison"],"sent":"what visitors type stays in their browser"}

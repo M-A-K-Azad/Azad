@@ -8,9 +8,9 @@ Each finished plugin stands on its own in /plugins/<slug>/. Change the files her
 import json, os, pathlib, re, shutil, subprocess, sys
 K = pathlib.Path(__file__).resolve().parent
 R = K.parent.parent
-MODULES = ['kit', 'records', 'forms', 'browse', 'single', 'portal', 'slots', 'fitment', 'settings']
+MODULES = ['kit', 'records', 'forms', 'browse', 'single', 'portal', 'slots', 'fitment', 'calc', 'settings']
 CLASS = {'csv': 'CSV'}
-NO_INIT = {'browse', 'slots'}
+NO_INIT = {'browse', 'slots', 'calc'}
 
 def build(slug):
     src = K / 'plugins' / slug
@@ -47,12 +47,21 @@ def build(slug):
                 old.unlink()
     put(K / 'src/main.php', out / (slug + '.php'))
     put(K / 'src/uninstall.php', out / 'uninstall.php')
-    put(src / 'readme.txt', out / 'readme.txt')
+    text = (src / 'readme.txt').read_text()
+    if not text.startswith('==='):
+        about, rest = text.split('\n---\n', 1)
+        text = (K / 'src/readme.txt').read_text().replace('QQ_ABOUT', about.strip()).replace('QQ_REST', rest.strip()).replace('QQ_SHORT', c['short']).replace('QQ_WPTAGS', c['wptags']).replace('QQ_SENT', c.get('sent', 'nothing about your visitors')).replace('QQ_KEEPS', c.get('off', 'the plugin shows nothing on your pages, and everything you saved is kept')).replace('QQ_MORE\n', c['privacy'] + '\n' if 'privacy' in c else '')
+    (out / 'readme.txt').parent.mkdir(parents=True, exist_ok=True)
+    (K / '.readme.tmp').write_text(text)
+    put(K / '.readme.tmp', out / 'readme.txt')
+    (K / '.readme.tmp').unlink()
     put(src / 'plugin.php', out / ('includes/class-%s-plugin.php' % low))
     for m in mods:
         put(K / 'src/inc' / (m + '.php'), out / ('includes/class-%s-%s.php' % (low, m)))
     for a in ['front.css', 'front.js', 'admin.css', 'admin.js', 'block.js'] + (['edit.js'] if 'records' in mods else []):
         put(K / 'src/assets' / a, out / 'assets' / a)
+    if 'calc' in mods:
+        put(K / 'src/assets/calc.js', out / 'assets/calc.js')
     for a in ['app.css', 'app.js']:
         if (src / a).exists():
             put(src / a, out / 'assets' / a)

@@ -67,7 +67,7 @@ class WBWQQ_Settings {
 				$v    = count( array_filter( $list, 'is_email' ) ) === count( $list ) ? implode( ', ', $list ) : new WP_Error( 'wbwqq', __( 'Enter complete e-mail addresses.', 'wbw-qq-slug' ) );
 			}
 			// A number or a choice cannot be empty: the original value comes back.
-			if ( '' === $v && in_array( $f['type'], array( 'number', 'whole', 'money', 'choice', 'time' ), true ) && isset( $f['default'] ) ) {
+			if ( '' === $v && empty( $f['blank'] ) && in_array( $f['type'], array( 'number', 'whole', 'money', 'choice', 'time' ), true ) && isset( $f['default'] ) ) {
 				$v = $f['default'];
 			}
 			if ( is_wp_error( $v ) ) {
@@ -77,7 +77,7 @@ class WBWQQ_Settings {
 				}
 				$v = $now[ $key ];
 			}
-			$out[ $key ] = in_array( $f['type'], array( 'whole' ), true ) ? (int) $v : $v;
+			$out[ $key ] = 'whole' === $f['type'] && '' !== $v ? (int) $v : $v;
 		}
 		foreach ( array( 'accent', 'background', 'text' ) as $key ) {
 			$c           = isset( $in[ $key ] ) && is_string( $in[ $key ] ) ? sanitize_hex_color( $in[ $key ] ) : '';
@@ -262,7 +262,7 @@ class WBWQQ_Settings {
 			default:
 				$small = in_array( $f['type'], array( 'number', 'whole', 'money', 'time' ), true );
 				printf( '<input type="%5$s" id="%1$s" class="%4$s" name="%2$s" value="%3$s">', esc_attr( $id ), esc_attr( $name ), esc_attr( (string) $value ), esc_attr( isset( $f['class'] ) ? $f['class'] : ( $small ? 'small-text' : 'regular-text' ) ), 'time' === $f['type'] ? 'time' : 'text' );
-				echo empty( $f['unit'] ) ? '' : ' ' . esc_html( $f['unit'] );
+				echo 'money' === $f['type'] ? ' ' . esc_html( WBWQQ_Kit::opt( 'currency' ) ) : ( empty( $f['unit'] ) ? '' : ' ' . esc_html( $f['unit'] ) );
 		}
 		echo ( empty( $f['help'] ) ? '' : '<p class="description">' . esc_html( $f['help'] ) . '</p>' ) . '</td></tr>';
 	}
