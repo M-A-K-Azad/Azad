@@ -1,0 +1,7 @@
+{"prefix":"WBWPI","name":"WBW Auto Parts Inquiry and Quotation Form","title":"WBW Auto Parts Inquiry and Quotation Form",
+"desc":"Customers ask for car parts with their vehicle, VIN, part number, quantity and pictures. You answer with a quotation from the dashboard.",
+"short":"Customers ask for car parts with vehicle, VIN, part number and pictures. You answer with a quotation from the dashboard.",
+"wptags":"auto parts, quotation form, spare parts, request a quote, automotive",
+"accent":"#b45309","modules":["records","forms"],"tags":["wbw_auto_parts_inquiry"],"types":["wbwpi_inquiry"],"sent":"nothing about your customers or their inquiries",
+"off":"the form is hidden, and all inquiries are kept",
+"privacy":"Inquiries and files are stored on your own website. Only editors and administrators can open them. The plugin works with the personal data export and erase tools of WordPress and can delete old inquiries automatically. If you add a WhatsApp number, customers who click that link go to wa.me (WhatsApp)."}

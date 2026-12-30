@@ -95,7 +95,8 @@ class WBWBY_Calc {
 	 * @param array  $fields Fields. "more" puts a field into the part that opens, "heading" starts a part.
 	 * @param array  $values Starting values.
 	 * @param array  $args   more (label of the part that opens), note, data, before (HTML), class,
-	 *                       sets (number => name) and shown (numbers) for fields with a "set".
+	 *                       sets (number => name) and shown (numbers) for fields with a "set",
+	 *                       fold (label: the sets are in a part that opens).
 	 */
 	public static function render( $title, $fields, $values, $args = array() ) {
 		$spec  = array();
@@ -121,6 +122,9 @@ class WBWBY_Calc {
 		$groups = '';
 		foreach ( $sets as $n => $html ) {
 			$groups .= '<fieldset class="wbwby-set" data-set="' . esc_attr( $n ) . '"' . ( in_array( $n, $args['shown'], true ) ? '' : ' hidden' ) . '><legend>' . esc_html( $args['sets'][ $n ] ) . '</legend><div class="wbwby-grid">' . $html . '</div></fieldset>';
+		}
+		if ( $groups && isset( $args['fold'] ) ) {
+			$groups = '<details class="wbwby-extra-part"><summary>' . esc_html( $args['fold'] ) . '</summary>' . $groups . '</details>';
 		}
 		$data = array(
 			'fields' => $spec,

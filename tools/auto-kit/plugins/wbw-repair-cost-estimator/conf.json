@@ -1,0 +1,7 @@
+{"prefix":"WBWRC","name":"WBW Car Repair Cost Estimator","title":"WBW Car Repair Cost Estimator – Price Ranges for Garages",
+"desc":"Visitors choose their vehicle type and repairs and see a preliminary price range with labour, parts and time. They can ask your garage for an official quotation.",
+"short":"Visitors choose repairs, see a preliminary price range, and ask your garage for an official quotation.",
+"wptags":"car repair, cost estimator, garage, auto service, automotive",
+"accent":"#c2410c","modules":["records","forms"],"tags":["wbw_repair_cost_estimator"],"types":["wbwrc_service","wbwrc_inquiry"],"sent":"nothing about your customers or their inquiries",
+"off":"the estimator is hidden, and your services and inquiries are kept",
+"privacy":"Inquiries are stored on your own website and only editors and administrators can read them. The plugin works with the personal data export and erase tools of WordPress and can delete old inquiries automatically. If you add a WhatsApp number, customers who click that link go to wa.me (WhatsApp)."}

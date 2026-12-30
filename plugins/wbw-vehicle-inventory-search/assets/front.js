@@ -94,6 +94,14 @@
 				done.textContent = r.message;
 				f.dispatchEvent(new CustomEvent('wbwvi:sent', { bubbles: true, detail: r }));
 				f.replaceWith(done);
+				if (r.html) {
+					/* Made and escaped by the plugin on this website. */
+					var more = document.createElement('div');
+					more.className = 'wbwvi-html';
+					more.innerHTML = r.html;
+					done.after(more);
+					run();
+				}
 				done.focus();
 			}).catch(function () { free(); say(f, W.failed, 'bad').focus(); });
 		});

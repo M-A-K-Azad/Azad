@@ -1,0 +1,5 @@
+{"prefix":"WBWMS","name":"WBW Vehicle Maintenance Schedule","title":"WBW Vehicle Maintenance Schedule – Next Service Date and Mileage",
+"desc":"Visitors enter their car, its mileage and the last service, and see when oil, filters, brakes, coolant and other parts are due next, by date and by mileage.",
+"short":"Visitors enter their car and last service, and see when each part is due next, by date and by mileage.",
+"wptags":"car maintenance, service schedule, oil change, garage, automotive",
+"accent":"#047857","modules":["calc"],"tags":["wbw_vehicle_maintenance_schedule"],"sent":"what visitors type stays in their browser"}

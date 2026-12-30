@@ -25,7 +25,7 @@ class WBWQQ_Forms {
 		add_action( 'admin_post_wbwqq_form', array( __CLASS__, 'plain' ) );
 		add_action( 'admin_post_nopriv_wbwqq_form', array( __CLASS__, 'plain' ) );
 		add_action( 'admin_post_wbwqq_file', array( __CLASS__, 'send_file' ) );
-		add_action( 'admin_post_nopriv_wbwqq_file', array( __CLASS__, 'login_first' ) );
+		add_action( 'admin_post_nopriv_wbwqq_file', array( __CLASS__, 'send_file' ) );
 		add_action( 'wbwqq_cron', array( __CLASS__, 'clean_up' ) );
 		add_action( 'wp_loaded', array( __CLASS__, 'schedule' ) );
 		add_filter( 'wp_privacy_personal_data_exporters', array( __CLASS__, 'exporters' ) );
@@ -63,7 +63,7 @@ class WBWQQ_Forms {
 		$back = self::back( $name );
 		$out  = '';
 		if ( $back && ! empty( $back['message'] ) ) {
-			$out .= '<div class="wbwqq-say is-' . ( $back['ok'] ? 'good' : 'bad' ) . '" role="status" id="wbwqq-say" tabindex="-1">' . nl2br( esc_html( $back['message'] ) ) . '</div>';
+			$out .= '<div class="wbwqq-say is-' . ( $back['ok'] ? 'good' : 'bad' ) . '" role="status" id="wbwqq-say" tabindex="-1">' . nl2br( esc_html( $back['message'] ) ) . '</div>' . ( empty( $back['result'] ) ? '' : '<div class="wbwqq-html">' . $back['result'] . '</div>' );
 			if ( $back['ok'] && empty( $args['stay'] ) ) {
 				return $out;
 			}
@@ -348,25 +348,31 @@ class WBWQQ_Forms {
 		}
 	}
 
-	/** Links to the files of an entry. Only the owner of the entry and editors can open them. */
-	public static function file_links( $id, $key ) {
+	/**
+	 * Links to the files of an entry. Only the owner of the entry and editors can open them.
+	 * With $secret, the secret address of a report opens them too; the plugin checks it in the filter wbwqq_file_ok.
+	 */
+	public static function file_links( $id, $key, $secret = '' ) {
 		$list = WBWQQ_Records::get( $id, $key );
 		$out  = '';
 		foreach ( is_array( $list ) ? $list : array() as $i => $f ) {
-			$url  = wp_nonce_url( admin_url( 'admin-post.php?action=wbwqq_file&id=' . $id . '&field=' . $key . '&n=' . $i ), 'wbwqq_file' );
+			$url  = admin_url( 'admin-post.php?action=wbwqq_file&id=' . $id . '&field=' . $key . '&n=' . $i );
+			$url  = $secret ? add_query_arg( 'k', $secret, $url ) : wp_nonce_url( $url, 'wbwqq_file' );
 			$pic  = 0 === strpos( $f['type'], 'image/' ) ? '<img src="' . esc_url( $url ) . '" alt="" loading="lazy">' : '<span class="wbwqq-doc" aria-hidden="true">PDF</span>';
 			$out .= '<li><a href="' . esc_url( $url ) . '" target="_blank" rel="noopener">' . $pic . '<span>' . esc_html( $f['name'] ) . '</span></a></li>';
 		}
 		return $out ? '<ul class="wbwqq-files">' . $out . '</ul>' : '';
 	}
 
-	public static function login_first() {
-		auth_redirect();
-	}
-
 	public static function send_file() {
-		check_admin_referer( 'wbwqq_file' );
-		$id   = isset( $_GET['id'] ) ? absint( $_GET['id'] ) : 0;
+		$id   = isset( $_GET['id'] ) ? absint( $_GET['id'] ) : 0; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- checked below.
+		$free = (bool) apply_filters( 'wbwqq_file_ok', false, $id );
+		if ( ! $free ) {
+			if ( ! is_user_logged_in() ) {
+				auth_redirect();
+			}
+			check_admin_referer( 'wbwqq_file' );
+		}
 		$key  = isset( $_GET['field'] ) ? sanitize_key( $_GET['field'] ) : '';
 		$n    = isset( $_GET['n'] ) ? absint( $_GET['n'] ) : 0;
 		$post = get_post( $id );
@@ -374,7 +380,7 @@ class WBWQQ_Forms {
 		$list = $t && isset( $t['fields'][ $key ] ) && 'file' === $t['fields'][ $key ]['type'] ? WBWQQ_Records::get( $id, $key ) : array();
 		$own  = $t && ! empty( $t['owned'] ) && (int) $post->post_author === get_current_user_id();
 		$path = isset( $list[ $n ] ) ? self::path( $list[ $n ]['file'] ) : '';
-		if ( ( ! $own && ! current_user_can( 'edit_others_posts' ) ) || ! $path || ! is_file( $path ) ) {
+		if ( ( ! $free && ! $own && ! current_user_can( 'edit_others_posts' ) ) || ! $path || ! is_file( $path ) ) {
 			wp_die( esc_html__( 'This file is not available.', 'wbw-qq-slug' ), 404 );
 		}
 		nocache_headers();
@@ -403,6 +409,39 @@ class WBWQQ_Forms {
 		if ( $email && WBWQQ_Kit::opt( 'send_copy' ) && $copy_subject ) {
 			WBWQQ_Kit::mail( $email, $copy_subject, $copy_text . "\n\n" . WBWQQ_Kit::lines( $rows ) . "\n{site}\n{url}\n" );
 		}
+	}
+
+	/** Fields for an answer that is written in the dashboard. saved() of the plugin calls answer(). */
+	public static function answer_fields() {
+		return array(
+			'reply'      => array( 'type' => 'area', 'label' => __( 'Answer to the customer', 'wbw-qq-slug' ), 'group' => 'answer' ),
+			'send_reply' => array( 'type' => 'check', 'label' => __( 'Send', 'wbw-qq-slug' ), 'text' => __( 'E-mail this answer to the customer when I save', 'wbw-qq-slug' ), 'group' => 'answer' ),
+			'replied'    => array( 'type' => 'date', 'label' => __( 'Answered on', 'wbw-qq-slug' ), 'group' => 'answer', 'help' => __( 'Filled in when the answer is sent.', 'wbw-qq-slug' ) ),
+		);
+	}
+
+	/** Sends the answer once, when the box is ticked. Returns what the dashboard says about it. */
+	public static function answer( $id, $v, $subject, $rows = array() ) {
+		if ( empty( $v['send_reply'] ) ) {
+			return '';
+		}
+		WBWQQ_Records::set( $id, 'send_reply', 0 );
+		if ( empty( $v['reply'] ) || empty( $v['email'] ) ) {
+			return __( 'Nothing was sent: write an answer and check the e-mail address first.', 'wbw-qq-slug' );
+		}
+		$team = WBWQQ_Kit::team();
+		/* translators: %s: name of the customer */
+		$text = sprintf( __( 'Hello %s,', 'wbw-qq-slug' ), $v['name'] ) . "\n\n" . $v['reply'] . "\n\n" . WBWQQ_Kit::lines( $rows ) . "\n" . get_bloginfo( 'name' ) . "\n" . home_url( '/' ) . "\n";
+		if ( ! WBWQQ_Kit::mail( $v['email'], $subject, $text, array(), $team[0] ) ) {
+			return __( 'The answer is saved, but this website could not send the e-mail.', 'wbw-qq-slug' );
+		}
+		WBWQQ_Records::set( $id, 'replied', WBWQQ_Kit::today() );
+		$fields = WBWQQ_Records::type( get_post_type( $id ) )['fields'];
+		if ( isset( $v['status'], $fields['status']['options']['answered'] ) && 'new' === $v['status'] ) {
+			WBWQQ_Records::set( $id, 'status', 'answered' );
+		}
+		/* translators: %s: e-mail address */
+		return sprintf( __( 'Your answer was sent to %s.', 'wbw-qq-slug' ), $v['email'] );
 	}
 
 	private static function private_types() {

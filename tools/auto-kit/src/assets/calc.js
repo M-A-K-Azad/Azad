@@ -48,6 +48,8 @@
 		return u;
 	}
 	W.calcError = function (field, text) {
+		var part = text && field.closest('details');
+		if (part) { part.open = true; }
 		var p = field.querySelector('.wbwqq-err'), c = field.querySelector('input,select');
 		if (p) { p.textContent = text; p.hidden = !text; }
 		if (c) { if (text) { c.setAttribute('aria-invalid', 'true'); } else { c.removeAttribute('aria-invalid'); } }
