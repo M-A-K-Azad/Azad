@@ -1,4 +1,4 @@
-HELD by Product Compare plugin, 2026-12-30 17:27 UTC
+FREE
 
 Only one session publishes to webbuilderwordpress.com at a time. The first line is "FREE" or "HELD by <session title>, <UTC time>".
 
