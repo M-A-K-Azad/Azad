@@ -57,6 +57,19 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Fuel Economy Converter | 1.0.0 | `plugins/wbw-fuel-economy-converter/` | `dist/wbw-fuel-economy-converter.zip` | /wbw-fuel-economy-converter-plugin/ |
 | WBW Vehicle Specification Database | 1.0.0 | `plugins/wbw-vehicle-specification-database/` | `dist/wbw-vehicle-specification-database.zip` | /wbw-vehicle-specification-database-plugin/ |
 | WBW Vehicle Comparison Tool | 1.0.0 | `plugins/wbw-vehicle-comparison-tool/` | `dist/wbw-vehicle-comparison-tool.zip` | /wbw-vehicle-comparison-tool-plugin/ |
+| WBW Vehicle Inventory Search | 1.0.0 | `plugins/wbw-vehicle-inventory-search/` | `dist/wbw-vehicle-inventory-search.zip` | /wbw-vehicle-inventory-search-plugin/ |
+| WBW Car Affordability Calculator | 1.0.0 | `plugins/wbw-car-affordability-calculator/` | `dist/wbw-car-affordability-calculator.zip` | /wbw-car-affordability-calculator-plugin/ |
+| WBW Lease vs Buy Calculator | 1.0.0 | `plugins/wbw-lease-vs-buy-calculator/` | `dist/wbw-lease-vs-buy-calculator.zip` | /wbw-lease-vs-buy-calculator-plugin/ |
+| WBW Vehicle Fuel Economy Comparison | 1.0.0 | `plugins/wbw-fuel-economy-comparison/` | `dist/wbw-fuel-economy-comparison.zip` | /wbw-fuel-economy-comparison-plugin/ |
+| WBW Vehicle Maintenance Schedule | 1.0.0 | `plugins/wbw-vehicle-maintenance-schedule/` | `dist/wbw-vehicle-maintenance-schedule.zip` | /wbw-vehicle-maintenance-schedule-plugin/ |
+| WBW Vehicle Inspection Checklist | 1.0.0 | `plugins/wbw-vehicle-inspection-checklist/` | `dist/wbw-vehicle-inspection-checklist.zip` | /wbw-vehicle-inspection-checklist-plugin/ |
+| WBW Car Repair Cost Estimator | 1.0.0 | `plugins/wbw-repair-cost-estimator/` | `dist/wbw-repair-cost-estimator.zip` | /wbw-repair-cost-estimator-plugin/ |
+| WBW Auto Parts Inquiry and Quotation Form | 1.0.0 | `plugins/wbw-auto-parts-inquiry/` | `dist/wbw-auto-parts-inquiry.zip` | /wbw-auto-parts-inquiry-plugin/ |
+| WBW Vehicle Inquiry and Lead Management | 1.0.0 | `plugins/wbw-vehicle-inquiry/` | `dist/wbw-vehicle-inquiry.zip` | /wbw-vehicle-inquiry-plugin/ |
+| WBW Year Make Model Selector | 1.0.0 | `plugins/wbw-year-make-model-selector/` | `dist/wbw-year-make-model-selector.zip` | /wbw-year-make-model-selector-plugin/ |
+| WBW Auto Parts Finder | 1.0.0 | `plugins/wbw-auto-parts-finder/` | `dist/wbw-auto-parts-finder.zip` | /wbw-auto-parts-finder-plugin/ |
+| WBW Vehicle Compatibility Checker | 1.0.0 | `plugins/wbw-vehicle-compatibility-checker/` | `dist/wbw-vehicle-compatibility-checker.zip` | /wbw-vehicle-compatibility-checker-plugin/ |
+| WBW VIN Decoder Integration | 1.0.0 | `plugins/wbw-vin-decoder/` | `dist/wbw-vin-decoder.zip` | /wbw-vin-decoder-plugin/ |
 | WBW Variation Swatches for WooCommerce | 1.0.0 | `plugins/wbw-variation-swatches/` | `dist/wbw-variation-swatches.zip` | /wbw-variation-swatches-plugin/ |
 | WBW Wishlist for WooCommerce | 1.0.0 | `plugins/wbw-wishlist/` | `dist/wbw-wishlist.zip` | /wbw-wishlist-plugin/ |
 | WBW Quick View for WooCommerce | 1.0.0 | `plugins/wbw-quick-view/` | `dist/wbw-quick-view.zip` | /wbw-quick-view-plugin/ |
@@ -136,7 +149,7 @@ All products ship the same client, `inc/class-wbw-license-client.php` (v1.1.0). 
 Before publishing, check on the live site which versions of the two site tools are installed. If they are newer than the copies
 here, another branch published last: merge that branch first.
 
-Automotive plan: 16 of the 39 plugins are done (Auto Loan and EMI Calculator, Fuel Cost Calculator, EV Charging Cost Calculator, Fuel vs EV Savings Calculator, Car Depreciation Calculator, Total Car Ownership Cost Calculator, Tire Size Calculator, Tire and Wheel Comparison Calculator, Wheel Offset Calculator, Bolt Pattern Finder, Automotive Unit Converter, Vehicle Dimension Converter, Engine Displacement Converter, Fuel Economy Converter, Vehicle Specification Database, Vehicle Comparison Tool).
+Automotive plan: 29 of the 39 plugins are done (Auto Loan and EMI Calculator, Fuel Cost Calculator, EV Charging Cost Calculator, Fuel vs EV Savings Calculator, Car Depreciation Calculator, Total Car Ownership Cost Calculator, Tire Size Calculator, Tire and Wheel Comparison Calculator, Wheel Offset Calculator, Bolt Pattern Finder, Automotive Unit Converter, Vehicle Dimension Converter, Engine Displacement Converter, Fuel Economy Converter, Vehicle Specification Database, Vehicle Comparison Tool, Vehicle Inventory Search, Car Affordability Calculator, Lease vs Buy Calculator, Vehicle Fuel Economy Comparison, Vehicle Maintenance Schedule, Vehicle Inspection Checklist, Car Repair Cost Estimator, Auto Parts Inquiry and Quotation Form, Vehicle Inquiry and Lead Management, Year Make Model Selector, Auto Parts Finder, Vehicle Compatibility Checker, VIN Decoder Integration).
 Featured images are 1200 × 630 (the shape of the product cards), so nothing is cropped.
 
 ## Videos and social

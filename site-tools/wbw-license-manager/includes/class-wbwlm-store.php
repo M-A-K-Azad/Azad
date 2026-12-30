@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '39';
+	const DB_VERSION = '40';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -185,6 +185,19 @@ class WBWLM_Store {
 			'wbw-fuel-economy-converter' => array( 'WBW Fuel Economy Converter Plugin', 'plugin', '/wbw-fuel-economy-converter-plugin/', 'automotive' ),
 			'wbw-vehicle-specification-database' => array( 'WBW Vehicle Specification Database Plugin', 'plugin', '/wbw-vehicle-specification-database-plugin/', 'automotive' ),
 			'wbw-vehicle-comparison-tool' => array( 'WBW Vehicle Comparison Tool Plugin', 'plugin', '/wbw-vehicle-comparison-tool-plugin/', 'automotive' ),
+			'wbw-vehicle-inventory-search' => array( 'WBW Vehicle Inventory Search Plugin', 'plugin', '/wbw-vehicle-inventory-search-plugin/', 'automotive' ),
+			'wbw-car-affordability-calculator' => array( 'WBW Car Affordability Calculator Plugin', 'plugin', '/wbw-car-affordability-calculator-plugin/', 'automotive' ),
+			'wbw-lease-vs-buy-calculator' => array( 'WBW Lease vs Buy Calculator Plugin', 'plugin', '/wbw-lease-vs-buy-calculator-plugin/', 'automotive' ),
+			'wbw-fuel-economy-comparison' => array( 'WBW Vehicle Fuel Economy Comparison Plugin', 'plugin', '/wbw-fuel-economy-comparison-plugin/', 'automotive' ),
+			'wbw-vehicle-maintenance-schedule' => array( 'WBW Vehicle Maintenance Schedule Plugin', 'plugin', '/wbw-vehicle-maintenance-schedule-plugin/', 'automotive' ),
+			'wbw-vehicle-inspection-checklist' => array( 'WBW Vehicle Inspection Checklist Plugin', 'plugin', '/wbw-vehicle-inspection-checklist-plugin/', 'automotive' ),
+			'wbw-repair-cost-estimator' => array( 'WBW Car Repair Cost Estimator Plugin', 'plugin', '/wbw-repair-cost-estimator-plugin/', 'automotive' ),
+			'wbw-auto-parts-inquiry' => array( 'WBW Auto Parts Inquiry and Quotation Form Plugin', 'plugin', '/wbw-auto-parts-inquiry-plugin/', 'automotive' ),
+			'wbw-vehicle-inquiry' => array( 'WBW Vehicle Inquiry and Lead Management Plugin', 'plugin', '/wbw-vehicle-inquiry-plugin/', 'automotive' ),
+			'wbw-year-make-model-selector' => array( 'WBW Year Make Model Selector Plugin', 'plugin', '/wbw-year-make-model-selector-plugin/', 'automotive' ),
+			'wbw-auto-parts-finder' => array( 'WBW Auto Parts Finder Plugin', 'plugin', '/wbw-auto-parts-finder-plugin/', 'automotive' ),
+			'wbw-vehicle-compatibility-checker' => array( 'WBW Vehicle Compatibility Checker Plugin', 'plugin', '/wbw-vehicle-compatibility-checker-plugin/', 'automotive' ),
+			'wbw-vin-decoder' => array( 'WBW VIN Decoder Integration Plugin', 'plugin', '/wbw-vin-decoder-plugin/', 'automotive' ),
 		);
 		$out  = array();
 		foreach ( $list as $slug => $p ) {
