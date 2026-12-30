@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '33';
+	const DB_VERSION = '34';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -109,6 +109,7 @@ class WBWLM_Store {
 			'real-estate'   => __( 'Real Estate', 'wbw-license-manager' ),
 			'automotive'    => __( 'Automotive', 'wbw-license-manager' ),
 			'woocommerce'   => __( 'WooCommerce', 'wbw-license-manager' ),
+			'elementor'     => __( 'Elementor', 'wbw-license-manager' ),
 			'website-tools' => __( 'Website Tools', 'wbw-license-manager' ),
 		);
 	}
@@ -128,6 +129,7 @@ class WBWLM_Store {
 			'wbw-checkout-field-editor' => array( 'WBW Checkout Field Editor for WooCommerce Plugin', 'plugin', '/wbw-checkout-field-editor-plugin/', 'woocommerce' ),
 			'wbw-side-cart' => array( 'WBW Side Cart and Floating Cart for WooCommerce Plugin', 'plugin', '/wbw-side-cart-plugin/', 'woocommerce' ),
 			'wbw-size-chart' => array( 'WBW Product Size Chart for WooCommerce Plugin', 'plugin', '/wbw-size-chart-plugin/', 'woocommerce' ),
+			'wbw-header-footer-builder' => array( 'WBW Header Footer Builder for Elementor Plugin', 'plugin', '/wbw-header-footer-builder-plugin/', 'elementor' ),
 			'wbw-orbit-search'      => array( 'WBW Orbit Search Plugin', 'plugin', '/wbw-orbit-search-plugin/', 'woocommerce' ),
 			'wbw-code-snippet'      => array( 'WBW Code Snippet Plugin', 'plugin', '/wbw-code-snippet-plugin/', 'website-tools' ),
 			'wbw-footer-builder'    => array( 'WBW Footer Builder Plugin', 'plugin', '/wbw-footer-builder-plugin/', 'website-tools' ),

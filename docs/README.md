@@ -65,6 +65,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Checkout Field Editor for WooCommerce | 1.0.0 | `plugins/wbw-checkout-field-editor/` | `dist/wbw-checkout-field-editor.zip` | /wbw-checkout-field-editor-plugin/ |
 | WBW Side Cart and Floating Cart for WooCommerce | 1.0.0 | `plugins/wbw-side-cart/` | `dist/wbw-side-cart.zip` | /wbw-side-cart-plugin/ |
 | WBW Product Size Chart for WooCommerce | 1.0.0 | `plugins/wbw-size-chart/` | `dist/wbw-size-chart.zip` | /wbw-size-chart-plugin/ |
+| WBW Header Footer Builder for Elementor | 1.0.0 | `plugins/wbw-header-footer-builder/` | `dist/wbw-header-footer-builder.zip` | /wbw-header-footer-builder-plugin/ |
 
 All real-estate plugins except the Mortgage and EMI Calculator and Contact Buttons need an active Property Manager key.
 Those two work on their own and join in when Property Manager is active.
@@ -72,10 +73,10 @@ Those two work on their own and join in when Property Manager is active.
 Real-estate plan: all 30 plugins are done (01–30). Published 25–26 Dec 2026 with WBW License Manager 1.0.25 and WBW Product Files 1.0.28 (53 ZIPs). Property Map ships Leaflet 1.9.4 and
 Leaflet.markercluster 1.5.3 in `vendor/` (BSD-2 / MIT, licence files included) and uses OpenStreetMap tiles by default.
 
-WooCommerce and Elementor plan (one plugin at a time, each free with all free and pro features): 8 of 16 done. The
+WooCommerce and Elementor plan (one plugin at a time, each free with all free and pro features): 9 of 16 done. The
 WooCommerce part is complete: Variation Swatches, Wishlist, Quick View, Product Badges, Product Compare, Checkout Field Editor,
-Side Cart and Size Chart. Size Chart was published on 30 Dec 2026 with WBW License Manager 1.0.33 and WBW Product Files 1.0.36
-(61 ZIPs). Next, for Elementor: Header Footer Builder. Then WooCommerce Widgets, Post Grid, Mega Menu, Advanced Forms,
+Side Cart and Size Chart. The Elementor part began with Header Footer Builder, published on 30 Dec 2026 with WBW License
+Manager 1.0.34 and WBW Product Files 1.0.37 (62 ZIPs). Next: WooCommerce Widgets. Then Post Grid, Mega Menu, Advanced Forms,
 Pricing Table, Interactive Image, Advanced Content.
 
 ## License rules (every product, now and in future)
@@ -104,13 +105,15 @@ All products ship the same client, `inc/class-wbw-license-client.php` (v1.1.0). 
 
 ### Plugin categories and site search
 
-- Every plugin has a category in **WBW Keys → Products**: Real Estate, Automotive, WooCommerce or Website Tools. The list is
+- Every plugin has a category in **WBW Keys → Products**: Real Estate, Automotive, WooCommerce, Elementor or Website Tools. The list is
   `WBWLM_Store::categories()`. Each category has a page at `/free-plugins/{key}/` with
   `[wbw_product_grid category="{key}"]` and a 1200×630 featured image.
 - Website Tools is the common category. A plugin without a category, or alone in its category, is shown there. Once a second
   plugin joins that category, both move to their own category by themselves.
 - `/free-plugins/` lists all categories (`[wbw_category_grid]`) and every plugin with a search box and category buttons
   (`[wbw_product_finder]`).
+- Elementor has one plugin so far, so it is shown under Website Tools. Publish the page `/free-plugins/elementor/` together with the
+  second Elementor plugin.
 - WBW Orbit Search is installed on webbuilderwordpress.com and shows below the header on every page. WBW Site Design gives it
   results from `/wp-json/wbwsd/v1/search` (categories, plugins, then tutorials and pages) and renews this website's own
   key when 6 days are left. Revoking that key in WBW Keys turns the bar off. Texts, icons and colours: Settings → WBW Orbit Search.
