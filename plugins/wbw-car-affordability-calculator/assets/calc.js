@@ -1,7 +1,7 @@
 /* Reads the fields of a calculator, checks them and shows the result. Nothing is sent anywhere. */
 (function () {
 	'use strict';
-	var W = window.WBWAF;
+	var W = window.WBWBY;
 	function h(tag, cls, kids) {
 		var e = document.createElement(tag);
 		if (cls) { e.className = cls; }
@@ -15,30 +15,30 @@
 			h: h, fill: fill, format: W.format,
 			money: function (n, places) {
 				var was = W.currency;
-				W.currency = box.wbwafCur;
+				W.currency = box.wbwbyCur;
 				var s = W.money(n, places);
 				W.currency = was;
 				return s;
 			},
-			big: function (label, value, note) { return h('div', 'wbwaf-big', [h('p', '', label), h('strong', '', value), note ? h('p', '', note) : null]); },
+			big: function (label, value, note) { return h('div', 'wbwby-big', [h('p', '', label), h('strong', '', value), note ? h('p', '', note) : null]); },
 			lines: function (rows) {
-				return h('ul', 'wbwaf-lines', rows.filter(Boolean).map(function (r) { return h('li', r[2] ? 'is-sum' : '', [h('span', '', r[0]), h('span', '', r[1])]); }));
+				return h('ul', 'wbwby-lines', rows.filter(Boolean).map(function (r) { return h('li', r[2] ? 'is-sum' : '', [h('span', '', r[0]), h('span', '', r[1])]); }));
 			},
-			say: function (text, tone) { return h('p', 'wbwaf-say' + (tone ? ' is-' + tone : ''), text); },
+			say: function (text, tone) { return h('p', 'wbwby-say' + (tone ? ' is-' + tone : ''), text); },
 			/* Bars with their value beside them; the length is the share of the largest. */
 			bars: function (title, rows) {
 				var top = Math.max.apply(null, rows.map(function (r) { return Math.abs(r[1]); })) || 1;
-				return h('div', 'wbwaf-bars', [h('h3', '', title)].concat(rows.map(function (r) {
+				return h('div', 'wbwby-bars', [h('h3', '', title)].concat(rows.map(function (r) {
 					var bar = h('i', ''), wide = Math.max(0, r[1]) / top * 100;
 					bar.style.width = wide.toFixed(2) + '%';
 					bar.setAttribute('aria-hidden', 'true');
-					return h('div', 'wbwaf-bar-row' + (r[3] ? ' is-best' : ''), [h('span', '', r[0]), h('span', 'wbwaf-track', bar), h('b', '', r[2])]);
+					return h('div', 'wbwby-bar-row' + (r[3] ? ' is-best' : ''), [h('span', '', r[0]), h('span', 'wbwby-track', bar), h('b', '', r[2])]);
 				})));
 			},
 			table: function (heads, rows) {
 				var tr = function (cells, tag) { return h('tr', '', cells.map(function (c, i) { var e = h(i ? tag : 'th', '', c); e.scope = tag === 'th' ? 'col' : 'row'; if (tag === 'td' && i) { e.removeAttribute('scope'); e.setAttribute('data-label', heads[i]); } return e; })); };
 				var t = h('table', '', [h('thead', '', tr(heads, 'th')), h('tbody', '', rows.map(function (r) { return tr(r, 'td'); }))]);
-				var s = h('div', 'wbwaf-scroll', t);
+				var s = h('div', 'wbwby-scroll', t);
 				s.tabIndex = 0;
 				s.setAttribute('role', 'region');
 				s.setAttribute('aria-label', heads[0]);
@@ -48,7 +48,7 @@
 		return u;
 	}
 	W.calcError = function (field, text) {
-		var p = field.querySelector('.wbwaf-err'), c = field.querySelector('input,select');
+		var p = field.querySelector('.wbwby-err'), c = field.querySelector('input,select');
 		if (p) { p.textContent = text; p.hidden = !text; }
 		if (c) { if (text) { c.setAttribute('aria-invalid', 'true'); } else { c.removeAttribute('aria-invalid'); } }
 	};
@@ -65,9 +65,9 @@
 	};
 	/* sum(values, parts, box, data) returns { nodes: [...], text: 'for screen readers', wrong: { key: text } } */
 	W.calc = function (sum) {
-		W.on('.wbwaf-calc', function (box) {
-			var data = JSON.parse(box.getAttribute('data-calc')), out = box.querySelector('[data-out]'), live = box.querySelector('.wbwaf-result [role=status]'), form = box.querySelector('form'), cur = box.querySelector('[data-currency]'), timer;
-			box.wbwafCur = cur ? cur.value : W.currency;
+		W.on('.wbwby-calc', function (box) {
+			var data = JSON.parse(box.getAttribute('data-calc')), out = box.querySelector('[data-out]'), live = box.querySelector('.wbwby-result [role=status]'), form = box.querySelector('form'), cur = box.querySelector('[data-currency]'), timer;
+			box.wbwbyCur = cur ? cur.value : W.currency;
 			var u = kit(box);
 			function run() {
 				var v = { has: {} }, bad = false;
@@ -90,18 +90,18 @@
 				clearTimeout(timer);
 				timer = setTimeout(function () { live.textContent = r ? r.text : data.text.fix; }, 900);
 			}
-			box.wbwafRun = run;
+			box.wbwbyRun = run;
 			if (cur) {
 				cur.addEventListener('change', function () {
-					box.wbwafCur = cur.value;
-					[].forEach.call(box.querySelectorAll('.wbwaf-cur'), function (s) { s.textContent = cur.value; });
+					box.wbwbyCur = cur.value;
+					[].forEach.call(box.querySelectorAll('.wbwby-cur'), function (s) { s.textContent = cur.value; });
 					run();
 				});
 			}
 			form.addEventListener('input', run);
 			form.addEventListener('change', run);
 			form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
-			form.addEventListener('reset', function () { setTimeout(function () { box.dispatchEvent(new CustomEvent('wbwaf:reset')); run(); }, 0); });
+			form.addEventListener('reset', function () { setTimeout(function () { box.dispatchEvent(new CustomEvent('wbwby:reset')); run(); }, 0); });
 			run();
 			setTimeout(function () { live.textContent = ''; clearTimeout(timer); }, 0);
 		});

@@ -2,14 +2,14 @@
 /**
  * The settings screen: tabs, colours with a preview, reset, data and How to Use.
  *
- * @package WBWAF
+ * @package WBWBY
  */
 
 defined( 'ABSPATH' ) || exit;
 
-class WBWAF_Settings {
+class WBWBY_Settings {
 
-	const PAGE = 'wbwaf-settings';
+	const PAGE = 'wbwby-settings';
 
 	private static $hook = '';
 
@@ -17,12 +17,12 @@ class WBWAF_Settings {
 		add_action( 'admin_menu', array( __CLASS__, 'menu' ), 30 );
 		add_action( 'admin_init', array( __CLASS__, 'register' ) );
 		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'assets' ) );
-		add_action( 'admin_post_wbwaf_reset', array( __CLASS__, 'reset' ) );
-		add_filter( 'plugin_action_links_' . plugin_basename( WBWAF_FILE ), array( __CLASS__, 'action_links' ) );
+		add_action( 'admin_post_wbwby_reset', array( __CLASS__, 'reset' ) );
+		add_filter( 'plugin_action_links_' . plugin_basename( WBWBY_FILE ), array( __CLASS__, 'action_links' ) );
 	}
 
 	private static function parent() {
-		return method_exists( 'WBWAF_Plugin', 'types' ) && WBWAF_Plugin::types() ? 'edit.php?post_type=' . key( WBWAF_Plugin::types() ) : '';
+		return method_exists( 'WBWBY_Plugin', 'types' ) && WBWBY_Plugin::types() ? 'edit.php?post_type=' . key( WBWBY_Plugin::types() ) : '';
 	}
 
 	public static function url( $args = array() ) {
@@ -35,7 +35,7 @@ class WBWAF_Settings {
 		if ( $base ) {
 			self::$hook = add_submenu_page( $base, 'WBW Car Affordability Calculator', __( 'Settings', 'wbw-car-affordability-calculator' ), 'manage_options', self::PAGE, array( __CLASS__, 'page' ) );
 		} else {
-			self::$hook = add_menu_page( 'WBW Car Affordability Calculator', WBWAF_Plugin::menu(), 'manage_options', self::PAGE, array( __CLASS__, 'page' ), WBWAF_Plugin::icon(), 58 );
+			self::$hook = add_menu_page( 'WBW Car Affordability Calculator', WBWBY_Plugin::menu(), 'manage_options', self::PAGE, array( __CLASS__, 'page' ), WBWBY_Plugin::icon(), 58 );
 		}
 	}
 
@@ -46,8 +46,8 @@ class WBWAF_Settings {
 
 	public static function register() {
 		register_setting(
-			'wbwaf_group',
-			WBWAF_Kit::OPTION,
+			'wbwby_group',
+			WBWBY_Kit::OPTION,
 			array(
 				'type'              => 'array',
 				'sanitize_callback' => array( __CLASS__, 'sanitize' ),
@@ -57,14 +57,14 @@ class WBWAF_Settings {
 
 	public static function sanitize( $in ) {
 		$in  = is_array( $in ) ? $in : array();
-		$now = WBWAF_Kit::options();
+		$now = WBWBY_Kit::options();
 		$out = array( 'delete_data' => empty( $in['delete_data'] ) ? 0 : 1 );
-		foreach ( WBWAF_Kit::setting_fields() as $key => $f ) {
+		foreach ( WBWBY_Kit::setting_fields() as $key => $f ) {
 			$raw = isset( $in[ $key ] ) ? $in[ $key ] : '';
-			$v   = WBWAF_Kit::clean( $f, $raw );
+			$v   = WBWBY_Kit::clean( $f, $raw );
 			if ( ! empty( $f['emails'] ) && ! is_wp_error( $v ) && '' !== $v ) {
 				$list = array_map( 'trim', explode( ',', $v ) );
-				$v    = count( array_filter( $list, 'is_email' ) ) === count( $list ) ? implode( ', ', $list ) : new WP_Error( 'wbwaf', __( 'Enter complete e-mail addresses.', 'wbw-car-affordability-calculator' ) );
+				$v    = count( array_filter( $list, 'is_email' ) ) === count( $list ) ? implode( ', ', $list ) : new WP_Error( 'wbwby', __( 'Enter complete e-mail addresses.', 'wbw-car-affordability-calculator' ) );
 			}
 			// A number or a choice cannot be empty: the original value comes back.
 			if ( '' === $v && empty( $f['blank'] ) && in_array( $f['type'], array( 'number', 'whole', 'money', 'choice', 'time' ), true ) && isset( $f['default'] ) ) {
@@ -73,7 +73,7 @@ class WBWAF_Settings {
 			if ( is_wp_error( $v ) ) {
 				if ( function_exists( 'add_settings_error' ) ) {
 					/* translators: 1: name of the setting, 2: what is wrong */
-					add_settings_error( WBWAF_Kit::OPTION, 'wbwaf_' . $key, sprintf( __( '%1$s: %2$s The earlier value was kept.', 'wbw-car-affordability-calculator' ), $f['label'], $v->get_error_message() ) );
+					add_settings_error( WBWBY_Kit::OPTION, 'wbwby_' . $key, sprintf( __( '%1$s: %2$s The earlier value was kept.', 'wbw-car-affordability-calculator' ), $f['label'], $v->get_error_message() ) );
 				}
 				$v = $now[ $key ];
 			}
@@ -83,11 +83,11 @@ class WBWAF_Settings {
 			$c           = isset( $in[ $key ] ) && is_string( $in[ $key ] ) ? sanitize_hex_color( $in[ $key ] ) : '';
 			$out[ $key ] = $c ? $c : $now[ $key ];
 		}
-		if ( method_exists( 'WBWAF_Plugin', 'check_settings' ) ) {
-			$out = WBWAF_Plugin::check_settings( $out, $now );
+		if ( method_exists( 'WBWBY_Plugin', 'check_settings' ) ) {
+			$out = WBWBY_Plugin::check_settings( $out, $now );
 		}
-		if ( method_exists( 'WBWAF_Plugin', 'types' ) ) {
-			delete_option( 'wbwaf_rules' );
+		if ( method_exists( 'WBWBY_Plugin', 'types' ) ) {
+			delete_option( 'wbwby_rules' );
 		}
 		return $out;
 	}
@@ -97,10 +97,10 @@ class WBWAF_Settings {
 		if ( ! current_user_can( 'manage_options' ) ) {
 			wp_die( esc_html__( 'You are not allowed to do this.', 'wbw-car-affordability-calculator' ), 403 );
 		}
-		check_admin_referer( 'wbwaf_reset' );
-		delete_option( WBWAF_Kit::OPTION );
-		delete_option( 'wbwaf_rules' );
-		wp_safe_redirect( self::url( array( 'wbwaf_reset' => 1 ) ) );
+		check_admin_referer( 'wbwby_reset' );
+		delete_option( WBWBY_Kit::OPTION );
+		delete_option( 'wbwby_rules' );
+		wp_safe_redirect( self::url( array( 'wbwby_reset' => 1 ) ) );
 		exit;
 	}
 
@@ -109,14 +109,14 @@ class WBWAF_Settings {
 			return;
 		}
 		wp_enqueue_style( 'wp-color-picker' );
-		wp_enqueue_style( 'wbwaf-admin', WBWAF_URL . 'assets/admin.css', array(), WBWAF_VERSION );
-		wp_enqueue_script( 'wbwaf-admin', WBWAF_URL . 'assets/admin.js', array( 'jquery', 'wp-color-picker' ), WBWAF_VERSION, true );
-		wp_localize_script( 'wbwaf-admin', 'WBWAF_ADMIN', array( 'reset' => __( 'Put every setting back to its original value? Your entries and your license key are kept.', 'wbw-car-affordability-calculator' ) ) );
+		wp_enqueue_style( 'wbwby-admin', WBWBY_URL . 'assets/admin.css', array(), WBWBY_VERSION );
+		wp_enqueue_script( 'wbwby-admin', WBWBY_URL . 'assets/admin.js', array( 'jquery', 'wp-color-picker' ), WBWBY_VERSION, true );
+		wp_localize_script( 'wbwby-admin', 'WBWBY_ADMIN', array( 'reset' => __( 'Put every setting back to its original value? Your entries and your license key are kept.', 'wbw-car-affordability-calculator' ) ) );
 	}
 
 	/** Colour presets: main colour, background, text. */
 	private static function presets() {
-		$c = WBWAF_Plugin::colours();
+		$c = WBWBY_Plugin::colours();
 		return array(
 			$c[1]                                  => array( $c[0], '#ffffff', '#111827' ),
 			__( 'Showroom Blue', 'wbw-car-affordability-calculator' )   => array( '#1d4ed8', '#ffffff', '#111827' ),
@@ -130,25 +130,25 @@ class WBWAF_Settings {
 		if ( ! current_user_can( 'manage_options' ) ) {
 			return;
 		}
-		$o    = WBWAF_Kit::options();
-		$tabs = WBWAF_Plugin::settings();
+		$o    = WBWBY_Kit::options();
+		$tabs = WBWBY_Plugin::settings();
 		?>
-		<div class="wrap wbwaf-admin">
+		<div class="wrap wbwby-admin">
 			<hr class="wp-header-end">
-			<div class="wbwaf-hero">
-				<div class="wbwaf-logo">WBW</div>
-				<div class="wbwaf-hero-t">
-					<h1>WBW Car Affordability Calculator <span class="wbwaf-ver">v<?php echo esc_html( WBWAF_VERSION ); ?></span></h1>
-					<p><?php echo esc_html( WBWAF_Plugin::about() ); ?></p>
+			<div class="wbwby-hero">
+				<div class="wbwby-logo">WBW</div>
+				<div class="wbwby-hero-t">
+					<h1>WBW Car Affordability Calculator <span class="wbwby-ver">v<?php echo esc_html( WBWBY_VERSION ); ?></span></h1>
+					<p><?php echo esc_html( WBWBY_Plugin::about() ); ?></p>
 				</div>
-				<a class="wbwaf-pill" href="<?php echo esc_url( admin_url( 'options-general.php?page=wbw-licenses' ) ); ?>"><?php esc_html_e( 'License key active', 'wbw-car-affordability-calculator' ); ?></a>
+				<a class="wbwby-pill" href="<?php echo esc_url( admin_url( 'options-general.php?page=wbw-licenses' ) ); ?>"><?php esc_html_e( 'License key active', 'wbw-car-affordability-calculator' ); ?></a>
 			</div>
 			<?php settings_errors(); ?>
-			<?php if ( isset( $_GET['wbwaf_reset'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended ?>
+			<?php if ( isset( $_GET['wbwby_reset'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended ?>
 				<div class="notice notice-success inline"><p><?php esc_html_e( 'All settings are back to their original values.', 'wbw-car-affordability-calculator' ); ?></p></div>
 			<?php endif; ?>
 
-			<nav class="wbwaf-tabs" aria-label="<?php esc_attr_e( 'Settings sections', 'wbw-car-affordability-calculator' ); ?>">
+			<nav class="wbwby-tabs" aria-label="<?php esc_attr_e( 'Settings sections', 'wbw-car-affordability-calculator' ); ?>">
 				<?php foreach ( $tabs as $tab => $t ) : ?>
 				<a href="#<?php echo esc_attr( $tab ); ?>"><?php echo esc_html( $t['label'] ); ?></a>
 				<?php endforeach; ?>
@@ -157,10 +157,10 @@ class WBWAF_Settings {
 				<a href="#how-to"><?php esc_html_e( 'How to Use', 'wbw-car-affordability-calculator' ); ?></a>
 			</nav>
 
-			<div class="wbwaf-body">
-				<div class="wbwaf-col">
-				<form method="post" action="options.php" id="wbwaf-form">
-					<?php settings_fields( 'wbwaf_group' ); ?>
+			<div class="wbwby-body">
+				<div class="wbwby-col">
+				<form method="post" action="options.php" id="wbwby-form">
+					<?php settings_fields( 'wbwby_group' ); ?>
 					<?php foreach ( $tabs as $tab => $t ) : ?>
 					<section data-panel="<?php echo esc_attr( $tab ); ?>">
 						<?php echo empty( $t['intro'] ) ? '' : '<p>' . esc_html( $t['intro'] ) . '</p>'; ?>
@@ -175,7 +175,7 @@ class WBWAF_Settings {
 					<?php endforeach; ?>
 
 					<section data-panel="colours">
-						<p class="wbwaf-presets"><strong><?php esc_html_e( 'Presets', 'wbw-car-affordability-calculator' ); ?></strong>
+						<p class="wbwby-presets"><strong><?php esc_html_e( 'Presets', 'wbw-car-affordability-calculator' ); ?></strong>
 							<?php foreach ( self::presets() as $label => $colours ) : ?>
 							<button type="button" class="button" data-preset="<?php echo esc_attr( implode( ',', $colours ) ); ?>"><i style="background:linear-gradient(90deg,<?php echo esc_attr( $colours[0] ); ?> 60%,<?php echo esc_attr( $colours[1] ); ?> 60%);box-shadow:0 0 0 1px #c3c4c7"></i><?php echo esc_html( $label ); ?></button>
 							<?php endforeach; ?>
@@ -183,40 +183,40 @@ class WBWAF_Settings {
 						<table class="form-table" role="presentation">
 							<?php
 							$colours = array(
-								'accent'     => array( __( 'Main colour', 'wbw-car-affordability-calculator' ), '--wbwaf-a' ),
-								'background' => array( __( 'Background', 'wbw-car-affordability-calculator' ), '--wbwaf-bg' ),
-								'text'       => array( __( 'Text', 'wbw-car-affordability-calculator' ), '--wbwaf-t' ),
+								'accent'     => array( __( 'Main colour', 'wbw-car-affordability-calculator' ), '--wbwby-a' ),
+								'background' => array( __( 'Background', 'wbw-car-affordability-calculator' ), '--wbwby-bg' ),
+								'text'       => array( __( 'Text', 'wbw-car-affordability-calculator' ), '--wbwby-t' ),
 							);
 							foreach ( $colours as $key => $c ) {
-								printf( '<tr><th scope="row"><label for="wbwaf_%1$s">%6$s</label></th><td><input type="text" class="wbwaf-color" id="wbwaf_%1$s" name="%2$s" value="%3$s" data-default-color="%4$s" data-var="%5$s"></td></tr>', esc_attr( $key ), esc_attr( WBWAF_Kit::OPTION . '[' . $key . ']' ), esc_attr( $o[ $key ] ), esc_attr( WBWAF_Kit::defaults()[ $key ] ), esc_attr( $c[1] ), esc_html( $c[0] ) );
+								printf( '<tr><th scope="row"><label for="wbwby_%1$s">%6$s</label></th><td><input type="text" class="wbwby-color" id="wbwby_%1$s" name="%2$s" value="%3$s" data-default-color="%4$s" data-var="%5$s"></td></tr>', esc_attr( $key ), esc_attr( WBWBY_Kit::OPTION . '[' . $key . ']' ), esc_attr( $o[ $key ] ), esc_attr( WBWBY_Kit::defaults()[ $key ] ), esc_attr( $c[1] ), esc_html( $c[0] ) );
 							}
 							?>
 						</table>
-						<p class="wbwaf-contrast notice notice-warning inline" hidden><?php esc_html_e( 'The text and background colours are too similar to read easily. Choose a darker or lighter text colour.', 'wbw-car-affordability-calculator' ); ?></p>
+						<p class="wbwby-contrast notice notice-warning inline" hidden><?php esc_html_e( 'The text and background colours are too similar to read easily. Choose a darker or lighter text colour.', 'wbw-car-affordability-calculator' ); ?></p>
 					</section>
 
 					<section data-panel="data">
 						<h2><?php esc_html_e( 'When the plugin is deleted', 'wbw-car-affordability-calculator' ); ?></h2>
-						<label><input type="checkbox" name="<?php echo esc_attr( WBWAF_Kit::OPTION ); ?>[delete_data]" value="1" <?php checked( ! empty( $o['delete_data'] ) ); ?>> <?php esc_html_e( 'Also delete everything this plugin saved, the settings and the license key', 'wbw-car-affordability-calculator' ); ?></label>
+						<label><input type="checkbox" name="<?php echo esc_attr( WBWBY_Kit::OPTION ); ?>[delete_data]" value="1" <?php checked( ! empty( $o['delete_data'] ) ); ?>> <?php esc_html_e( 'Also delete everything this plugin saved, the settings and the license key', 'wbw-car-affordability-calculator' ); ?></label>
 						<p class="description"><?php esc_html_e( 'Off: everything is kept, so you can install the plugin again and carry on. Pictures always stay in your Media Library.', 'wbw-car-affordability-calculator' ); ?></p>
 						<h2><?php esc_html_e( 'Reset', 'wbw-car-affordability-calculator' ); ?></h2>
-						<p><button type="submit" form="wbwaf-reset" class="button"><?php esc_html_e( 'Reset all settings', 'wbw-car-affordability-calculator' ); ?></button></p>
+						<p><button type="submit" form="wbwby-reset" class="button"><?php esc_html_e( 'Reset all settings', 'wbw-car-affordability-calculator' ); ?></button></p>
 						<p class="description"><?php esc_html_e( 'Only the settings change. Your entries stay.', 'wbw-car-affordability-calculator' ); ?></p>
 					</section>
 
-					<div class="wbwaf-save"><?php submit_button( __( 'Save changes', 'wbw-car-affordability-calculator' ), 'primary large', 'submit', false ); ?></div>
+					<div class="wbwby-save"><?php submit_button( __( 'Save changes', 'wbw-car-affordability-calculator' ), 'primary large', 'submit', false ); ?></div>
 				</form>
-				<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" id="wbwaf-reset">
-					<input type="hidden" name="action" value="wbwaf_reset">
-					<?php wp_nonce_field( 'wbwaf_reset' ); ?>
+				<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" id="wbwby-reset">
+					<input type="hidden" name="action" value="wbwby_reset">
+					<?php wp_nonce_field( 'wbwby_reset' ); ?>
 				</form>
 				<section data-panel="how-to"><?php self::how_to(); ?></section>
 				</div>
 
-				<aside class="wbwaf-preview" aria-label="<?php esc_attr_e( 'Preview', 'wbw-car-affordability-calculator' ); ?>">
+				<aside class="wbwby-preview" aria-label="<?php esc_attr_e( 'Preview', 'wbw-car-affordability-calculator' ); ?>">
 					<h2><?php esc_html_e( 'Preview', 'wbw-car-affordability-calculator' ); ?></h2>
 					<p class="description"><?php esc_html_e( 'Colours change at once. Save to see other changes.', 'wbw-car-affordability-calculator' ); ?></p>
-					<?php echo WBWAF_Plugin::preview(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped where it is made. ?>
+					<?php echo WBWBY_Plugin::preview(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped where it is made. ?>
 				</aside>
 			</div>
 		</div>
@@ -224,8 +224,8 @@ class WBWAF_Settings {
 	}
 
 	private static function row( $key, $f, $value ) {
-		$id   = 'wbwaf_' . $key;
-		$name = WBWAF_Kit::OPTION . '[' . $key . ']';
+		$id   = 'wbwby_' . $key;
+		$name = WBWBY_Kit::OPTION . '[' . $key . ']';
 		$solo = in_array( $f['type'], array( 'check', 'checks' ), true );
 		echo '<tr><th scope="row">' . ( $solo ? esc_html( $f['label'] ) : '<label for="' . esc_attr( $id ) . '">' . esc_html( $f['label'] ) . '</label>' ) . '</th><td>';
 		switch ( $f['type'] ) {
@@ -262,20 +262,20 @@ class WBWAF_Settings {
 			default:
 				$small = in_array( $f['type'], array( 'number', 'whole', 'money', 'time' ), true );
 				printf( '<input type="%5$s" id="%1$s" class="%4$s" name="%2$s" value="%3$s">', esc_attr( $id ), esc_attr( $name ), esc_attr( (string) $value ), esc_attr( isset( $f['class'] ) ? $f['class'] : ( $small ? 'small-text' : 'regular-text' ) ), 'time' === $f['type'] ? 'time' : 'text' );
-				echo 'money' === $f['type'] ? ' ' . esc_html( WBWAF_Kit::opt( 'currency' ) ) : ( empty( $f['unit'] ) ? '' : ' ' . esc_html( $f['unit'] ) );
+				echo 'money' === $f['type'] ? ' ' . esc_html( WBWBY_Kit::opt( 'currency' ) ) : ( empty( $f['unit'] ) ? '' : ' ' . esc_html( $f['unit'] ) );
 		}
 		echo ( empty( $f['help'] ) ? '' : '<p class="description">' . esc_html( $f['help'] ) . '</p>' ) . '</td></tr>';
 	}
 
 	private static function how_to() {
-		$steps   = WBWAF_Plugin::steps();
+		$steps   = WBWBY_Plugin::steps();
 		$steps[] = array( __( 'Renew your key', 'wbw-car-affordability-calculator' ), __( 'Your dashboard reminds you 5 days before the key ends. Without a new key the plugin is switched off on your pages; everything you saved is kept.', 'wbw-car-affordability-calculator' ) );
-		echo '<ol class="wbwaf-steps">';
+		echo '<ol class="wbwby-steps">';
 		foreach ( $steps as $s ) {
 			echo '<li><h3>' . esc_html( $s[0] ) . '</h3><p>' . esc_html( $s[1] ) . '</p></li>';
 		}
 		echo '</ol>';
-		foreach ( WBWAF_Plugin::shortcodes() as $tag => $s ) {
+		foreach ( WBWBY_Plugin::shortcodes() as $tag => $s ) {
 			echo '<h2>' . esc_html( $s['title'] ) . '</h2><p>' . esc_html( $s['about'] ) . '</p><pre>[' . esc_html( $tag ) . ']</pre>';
 			foreach ( isset( $s['examples'] ) ? $s['examples'] : array() as $code ) {
 				echo '<pre>' . esc_html( $code ) . '</pre>';

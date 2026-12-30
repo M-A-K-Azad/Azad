@@ -2,12 +2,12 @@
 /**
  * A calculator on the page. The sums are done in the browser: nothing that visitors type is sent or stored.
  *
- * @package WBWAF
+ * @package WBWBY
  */
 
 defined( 'ABSPATH' ) || exit;
 
-class WBWAF_Calc {
+class WBWBY_Calc {
 
 	/** The starting values as settings. The key gets "v_" in front. */
 	public static function setting_fields( $fields ) {
@@ -22,7 +22,7 @@ class WBWAF_Calc {
 
 	/** Currency settings, with a list that visitors can choose from. */
 	public static function currency_fields() {
-		return WBWAF_Kit::currency_fields() + array(
+		return WBWBY_Kit::currency_fields() + array(
 			'pick_currency' => array(
 				'type'    => 'check',
 				'label'   => __( 'Currency list', 'wbw-car-affordability-calculator' ),
@@ -49,9 +49,9 @@ class WBWAF_Calc {
 	public static function values( $fields, $atts ) {
 		$out = array();
 		foreach ( $fields as $key => $f ) {
-			$out[ $key ] = WBWAF_Kit::opt( 'v_' . $key );
+			$out[ $key ] = WBWBY_Kit::opt( 'v_' . $key );
 			if ( isset( $atts[ $key ] ) && '' !== trim( (string) $atts[ $key ] ) ) {
-				$v = WBWAF_Kit::clean( $f, (string) $atts[ $key ] );
+				$v = WBWBY_Kit::clean( $f, (string) $atts[ $key ] );
 				if ( ! is_wp_error( $v ) ) {
 					$out[ $key ] = $v;
 				}
@@ -84,7 +84,7 @@ class WBWAF_Calc {
 			'CHF' => __( 'Swiss franc', 'wbw-car-affordability-calculator' ),
 			'kr'  => __( 'Krone / krona', 'wbw-car-affordability-calculator' ),
 		);
-		$own  = (string) WBWAF_Kit::opt( 'currency' );
+		$own  = (string) WBWBY_Kit::opt( 'currency' );
 		return isset( $list[ $own ] ) || '' === $own ? $list : array( $own => $own ) + $list;
 	}
 
@@ -109,18 +109,18 @@ class WBWAF_Calc {
 				'need' => ! empty( $f['required'] ),
 			);
 			if ( isset( $f['set'] ) ) {
-				$html                = WBWAF_Kit::field( $key, array( 'auto' => 'off' ) + $f, isset( $values[ $key ] ) ? $values[ $key ] : '', 'wbwaf-c' );
+				$html                = WBWBY_Kit::field( $key, array( 'auto' => 'off' ) + $f, isset( $values[ $key ] ) ? $values[ $key ] : '', 'wbwby-c' );
 				$sets[ $f['set'] ] = ( isset( $sets[ $f['set'] ] ) ? $sets[ $f['set'] ] : '' ) . $html;
 				continue;
 			}
 			$i            = empty( $f['more'] ) ? 0 : 1;
-			$parts[ $i ] .= isset( $f['heading'] ) ? '<h3 class="wbwaf-wide wbwaf-part">' . esc_html( $f['heading'] ) . '</h3>' : '';
+			$parts[ $i ] .= isset( $f['heading'] ) ? '<h3 class="wbwby-wide wbwby-part">' . esc_html( $f['heading'] ) . '</h3>' : '';
 			$f['auto']    = 'off';
-			$parts[ $i ] .= WBWAF_Kit::field( $key, $f, isset( $values[ $key ] ) ? $values[ $key ] : '', 'wbwaf-c' );
+			$parts[ $i ] .= WBWBY_Kit::field( $key, $f, isset( $values[ $key ] ) ? $values[ $key ] : '', 'wbwby-c' );
 		}
 		$groups = '';
 		foreach ( $sets as $n => $html ) {
-			$groups .= '<fieldset class="wbwaf-set" data-set="' . esc_attr( $n ) . '"' . ( in_array( $n, $args['shown'], true ) ? '' : ' hidden' ) . '><legend>' . esc_html( $args['sets'][ $n ] ) . '</legend><div class="wbwaf-grid">' . $html . '</div></fieldset>';
+			$groups .= '<fieldset class="wbwby-set" data-set="' . esc_attr( $n ) . '"' . ( in_array( $n, $args['shown'], true ) ? '' : ' hidden' ) . '><legend>' . esc_html( $args['sets'][ $n ] ) . '</legend><div class="wbwby-grid">' . $html . '</div></fieldset>';
 		}
 		$data = array(
 			'fields' => $spec,
@@ -132,23 +132,23 @@ class WBWAF_Calc {
 				'fix'    => __( 'Correct the marked fields to see the result.', 'wbw-car-affordability-calculator' ),
 			),
 		) + ( isset( $args['data'] ) ? $args['data'] : array() );
-		$out  = WBWAF_Kit::open( 'wbwaf-calc ' . ( isset( $args['class'] ) ? $args['class'] : '' ), array( 'calc' => $data ) );
-		$out .= '<div class="wbwaf-top">' . $title;
-		if ( WBWAF_Kit::opt( 'pick_currency' ) ) {
-			$id   = wp_unique_id( 'wbwaf-cur-' );
-			$out .= '<p class="wbwaf-pick wbwaf-noprint"><label for="' . $id . '">' . esc_html__( 'Currency', 'wbw-car-affordability-calculator' ) . '</label> <select id="' . $id . '" data-currency autocomplete="off">';
+		$out  = WBWBY_Kit::open( 'wbwby-calc ' . ( isset( $args['class'] ) ? $args['class'] : '' ), array( 'calc' => $data ) );
+		$out .= '<div class="wbwby-top">' . $title;
+		if ( WBWBY_Kit::opt( 'pick_currency' ) ) {
+			$id   = wp_unique_id( 'wbwby-cur-' );
+			$out .= '<p class="wbwby-pick wbwby-noprint"><label for="' . $id . '">' . esc_html__( 'Currency', 'wbw-car-affordability-calculator' ) . '</label> <select id="' . $id . '" data-currency autocomplete="off">';
 			foreach ( self::currencies() as $sign => $label ) {
-				$out .= '<option value="' . esc_attr( $sign ) . '"' . selected( $sign, WBWAF_Kit::opt( 'currency' ), false ) . '>' . esc_html( $sign === $label ? $label : $sign . ' – ' . $label ) . '</option>';
+				$out .= '<option value="' . esc_attr( $sign ) . '"' . selected( $sign, WBWBY_Kit::opt( 'currency' ), false ) . '>' . esc_html( $sign === $label ? $label : $sign . ' – ' . $label ) . '</option>';
 			}
 			$out .= '</select></p>';
 		}
-		$out .= '</div><noscript><p class="wbwaf-say is-bad">' . esc_html__( 'This calculator needs JavaScript. Please switch it on in your browser.', 'wbw-car-affordability-calculator' ) . '</p></noscript>';
-		$out .= '<div class="wbwaf-cols"><form class="wbwaf-inputs" autocomplete="off" novalidate>' . ( isset( $args['before'] ) ? $args['before'] : '' ) . ( $parts[0] ? '<div class="wbwaf-grid">' . $parts[0] . '</div>' : '' ) . $groups;
+		$out .= '</div><noscript><p class="wbwby-say is-bad">' . esc_html__( 'This calculator needs JavaScript. Please switch it on in your browser.', 'wbw-car-affordability-calculator' ) . '</p></noscript>';
+		$out .= '<div class="wbwby-cols"><form class="wbwby-inputs" autocomplete="off" novalidate>' . ( isset( $args['before'] ) ? $args['before'] : '' ) . ( $parts[0] ? '<div class="wbwby-grid">' . $parts[0] . '</div>' : '' ) . $groups;
 		if ( $parts[1] ) {
-			$out .= '<details class="wbwaf-extra-part" open><summary>' . esc_html( isset( $args['more'] ) ? $args['more'] : __( 'More details', 'wbw-car-affordability-calculator' ) ) . '</summary><div class="wbwaf-grid">' . $parts[1] . '</div></details>';
+			$out .= '<details class="wbwby-extra-part" open><summary>' . esc_html( isset( $args['more'] ) ? $args['more'] : __( 'More details', 'wbw-car-affordability-calculator' ) ) . '</summary><div class="wbwby-grid">' . $parts[1] . '</div></details>';
 		}
-		$out .= '<div class="wbwaf-acts"><button type="reset" class="wbwaf-btn is-quiet">' . esc_html__( 'Reset', 'wbw-car-affordability-calculator' ) . '</button>' . WBWAF_Kit::print_button() . '</div></form>';
-		$out .= '<div class="wbwaf-result"><div data-out></div><p class="wbwaf-sr" role="status"></p></div></div>';
-		return $out . ( ! empty( $args['note'] ) ? '<p class="wbwaf-note">' . esc_html( $args['note'] ) . '</p>' : '' ) . WBWAF_Kit::close();
+		$out .= '<div class="wbwby-acts"><button type="reset" class="wbwby-btn is-quiet">' . esc_html__( 'Reset', 'wbw-car-affordability-calculator' ) . '</button>' . WBWBY_Kit::print_button() . '</div></form>';
+		$out .= '<div class="wbwby-result"><div data-out></div><p class="wbwby-sr" role="status"></p></div></div>';
+		return $out . ( ! empty( $args['note'] ) ? '<p class="wbwby-note">' . esc_html( $args['note'] ) . '</p>' : '' ) . WBWBY_Kit::close();
 	}
 }

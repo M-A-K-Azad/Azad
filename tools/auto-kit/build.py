@@ -17,6 +17,10 @@ def build(slug):
     c = json.loads((src / 'conf.json').read_text())
     out = R / 'plugins' / slug
     low, up = c['prefix'].lower(), c['prefix'].upper()
+    # Two plugins with one prefix cannot be active together.
+    for other in sorted((R / 'plugins').iterdir()):
+        if other.is_dir() and other.name != slug and any(re.search(r'\b%s_' % up, f.read_text(errors='ignore')) for f in other.rglob('*.php')):
+            sys.exit('%s: the prefix %s is used by %s' % (slug, up, other.name))
     mods = [m for m in MODULES if m in c['modules'] or m in ('kit', 'settings')]
     req = ["require_once WBWQQ_DIR . 'includes/class-wbwqq-%s.php';" % m for m in ['plugin'] + mods]
     ini = ["\t// On init, so that translations are ready.", "\tadd_action(", "\t\t'init',", "\t\tstatic function () {"]

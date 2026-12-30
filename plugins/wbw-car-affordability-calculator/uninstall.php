@@ -4,52 +4,52 @@
  * Entries, settings and the license key are kept unless the owner chose to delete them.
  * Pictures in the Media Library always stay.
  *
- * @package WBWAF
+ * @package WBWBY
  */
 
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 
-wp_clear_scheduled_hook( 'wbwaf_cron' );
-delete_option( 'wbwaf_rules' );
-$wbwaf_options = get_option( 'wbwaf_options', array() );
-if ( ! is_array( $wbwaf_options ) || empty( $wbwaf_options['delete_data'] ) ) {
+wp_clear_scheduled_hook( 'wbwby_cron' );
+delete_option( 'wbwby_rules' );
+$wbwby_options = get_option( 'wbwby_options', array() );
+if ( ! is_array( $wbwby_options ) || empty( $wbwby_options['delete_data'] ) ) {
 	return;
 }
 
 global $wpdb;
-foreach ( array() as $wbwaf_type ) {
-	if ( ! post_type_exists( $wbwaf_type ) ) {
-		register_post_type( $wbwaf_type );
+foreach ( array() as $wbwby_type ) {
+	if ( ! post_type_exists( $wbwby_type ) ) {
+		register_post_type( $wbwby_type );
 	}
 	do {
 		// phpcs:ignore WordPress.DB.DirectDatabaseQuery -- every status, in small groups.
-		$wbwaf_ids     = $wpdb->get_col( $wpdb->prepare( "SELECT ID FROM {$wpdb->posts} WHERE post_type = %s LIMIT 100", $wbwaf_type ) );
-		$wbwaf_deleted = 0;
-		foreach ( $wbwaf_ids as $wbwaf_id ) {
-			$wbwaf_deleted += wp_delete_post( (int) $wbwaf_id, true ) ? 1 : 0;
+		$wbwby_ids     = $wpdb->get_col( $wpdb->prepare( "SELECT ID FROM {$wpdb->posts} WHERE post_type = %s LIMIT 100", $wbwby_type ) );
+		$wbwby_deleted = 0;
+		foreach ( $wbwby_ids as $wbwby_id ) {
+			$wbwby_deleted += wp_delete_post( (int) $wbwby_id, true ) ? 1 : 0;
 		}
-	} while ( $wbwaf_deleted );
+	} while ( $wbwby_deleted );
 }
-foreach ( array() as $wbwaf_table ) {
-	$wpdb->query( 'DROP TABLE IF EXISTS `' . esc_sql( $wpdb->prefix . $wbwaf_table ) . '`' ); // phpcs:ignore WordPress.DB
+foreach ( array() as $wbwby_table ) {
+	$wpdb->query( 'DROP TABLE IF EXISTS `' . esc_sql( $wpdb->prefix . $wbwby_table ) . '`' ); // phpcs:ignore WordPress.DB
 }
 
 // Files that customers sent.
-$wbwaf_folder = get_option( 'wbwaf_folder' );
-if ( is_string( $wbwaf_folder ) && preg_match( '/^wbwaf-[a-z0-9]{16,}$/iD', $wbwaf_folder ) ) {
-	$wbwaf_up  = wp_upload_dir( null, false );
-	$wbwaf_dir = trailingslashit( $wbwaf_up['basedir'] ) . $wbwaf_folder;
-	if ( is_dir( $wbwaf_dir ) && ! is_link( $wbwaf_dir ) ) {
-		foreach ( (array) scandir( $wbwaf_dir ) as $wbwaf_name ) {
-			if ( is_file( $wbwaf_dir . '/' . $wbwaf_name ) ) {
-				wp_delete_file( $wbwaf_dir . '/' . $wbwaf_name );
+$wbwby_folder = get_option( 'wbwby_folder' );
+if ( is_string( $wbwby_folder ) && preg_match( '/^wbwby-[a-z0-9]{16,}$/iD', $wbwby_folder ) ) {
+	$wbwby_up  = wp_upload_dir( null, false );
+	$wbwby_dir = trailingslashit( $wbwby_up['basedir'] ) . $wbwby_folder;
+	if ( is_dir( $wbwby_dir ) && ! is_link( $wbwby_dir ) ) {
+		foreach ( (array) scandir( $wbwby_dir ) as $wbwby_name ) {
+			if ( is_file( $wbwby_dir . '/' . $wbwby_name ) ) {
+				wp_delete_file( $wbwby_dir . '/' . $wbwby_name );
 			}
 		}
-		@rmdir( $wbwaf_dir ); // phpcs:ignore
+		@rmdir( $wbwby_dir ); // phpcs:ignore
 	}
 }
-foreach ( array( 'wbwaf_options', 'wbwaf_folder', 'wbwaf_db', 'wbwaf_store', 'wbw_license_wbw-car-affordability-calculator' ) as $wbwaf_name ) {
-	delete_option( $wbwaf_name );
+foreach ( array( 'wbwby_options', 'wbwby_folder', 'wbwby_db', 'wbwby_store', 'wbw_license_wbw-car-affordability-calculator' ) as $wbwby_name ) {
+	delete_option( $wbwby_name );
 }
-delete_metadata( 'post', 0, '_wbwaf_fit', '', true );
+delete_metadata( 'post', 0, '_wbwby_fit', '', true );
 flush_rewrite_rules();

@@ -1,7 +1,7 @@
 /* The blocks of this plugin. Their names and options come from PHP. */
 (function (blocks, el, comp, editor) {
 	'use strict';
-	var B = window.WBWAF_BLOCK, h = el.createElement;
+	var B = window.WBWBY_BLOCK, h = el.createElement;
 	(B ? B.blocks : []).forEach(function (b) {
 		blocks.registerBlockType(b.name, {
 			title: b.title, description: b.about, icon: b.icon, category: 'widgets', keywords: ['wbw', 'car', 'vehicle'],

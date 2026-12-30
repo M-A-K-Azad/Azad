@@ -2,12 +2,12 @@
 /**
  * What the affordability calculator asks and says. The sums are in assets/app.js.
  *
- * @package WBWAF
+ * @package WBWBY
  */
 
 defined( 'ABSPATH' ) || exit;
 
-class WBWAF_Plugin {
+class WBWBY_Plugin {
 
 	public static function menu() {
 		return __( 'Car Affordability', 'wbw-car-affordability-calculator' );
@@ -54,12 +54,12 @@ class WBWAF_Plugin {
 				'fields' => array(
 					'title' => array( 'type' => 'text', 'label' => __( 'Title', 'wbw-car-affordability-calculator' ), 'default' => __( 'How much car can I afford?', 'wbw-car-affordability-calculator' ), 'help' => __( 'Leave empty to hide it.', 'wbw-car-affordability-calculator' ) ),
 					'note'  => array( 'type' => 'area', 'label' => __( 'Note under the calculator', 'wbw-car-affordability-calculator' ), 'default' => __( 'This is an estimate from the numbers you enter. It is not a loan offer, financial approval or lending advice.', 'wbw-car-affordability-calculator' ) ),
-				) + WBWAF_Calc::currency_fields(),
+				) + WBWBY_Calc::currency_fields(),
 			),
 			'values'  => array(
 				'label'  => __( 'Starting values', 'wbw-car-affordability-calculator' ),
 				'intro'  => __( 'Visitors see these examples first and type their own numbers over them. Empty is allowed.', 'wbw-car-affordability-calculator' ),
-				'fields' => WBWAF_Calc::setting_fields( self::fields() ),
+				'fields' => WBWBY_Calc::setting_fields( self::fields() ),
 			),
 		);
 	}
@@ -73,7 +73,7 @@ class WBWAF_Plugin {
 					'about'    => __( 'The car price that fits a monthly budget.', 'wbw-car-affordability-calculator' ),
 					'call'     => array( __CLASS__, 'calculator' ),
 					'examples' => array( '[wbw_car_affordability rate="5.9" months="48" title="none"]' ),
-					'atts'     => WBWAF_Calc::atts( self::fields() ),
+					'atts'     => WBWBY_Calc::atts( self::fields() ),
 				),
 			);
 		}
@@ -82,7 +82,7 @@ class WBWAF_Plugin {
 
 	public static function calculator( $atts ) {
 		$atts = (array) $atts;
-		return WBWAF_Calc::render( WBWAF_Kit::title( isset( $atts['title'] ) ? $atts['title'] : '', WBWAF_Kit::opt( 'title' ) ), self::fields(), WBWAF_Calc::values( self::fields(), $atts ), array( 'more' => __( 'Running costs and assumptions', 'wbw-car-affordability-calculator' ), 'note' => WBWAF_Kit::opt( 'note' ) ) );
+		return WBWBY_Calc::render( WBWBY_Kit::title( isset( $atts['title'] ) ? $atts['title'] : '', WBWBY_Kit::opt( 'title' ) ), self::fields(), WBWBY_Calc::values( self::fields(), $atts ), array( 'more' => __( 'Running costs and assumptions', 'wbw-car-affordability-calculator' ), 'note' => WBWBY_Kit::opt( 'note' ) ) );
 	}
 
 	public static function js_text() {

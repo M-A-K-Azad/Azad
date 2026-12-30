@@ -2,7 +2,7 @@
    Without JavaScript the forms, the search and the pictures still work. */
 (function () {
 	'use strict';
-	var W = window.WBWAF = window.WBWAF || {};
+	var W = window.WBWBY = window.WBWBY || {};
 	var each = function (list, f) { [].forEach.call(list, f); };
 
 	/* ---- numbers, the same way as in PHP ---- */
@@ -28,7 +28,7 @@
 	function mark(form, wrong) {
 		var first = null;
 		each(form.querySelectorAll('[data-field]'), function (box) {
-			var key = box.getAttribute('data-field'), p = box.querySelector('.wbwaf-err'), text = wrong[key] || '';
+			var key = box.getAttribute('data-field'), p = box.querySelector('.wbwby-err'), text = wrong[key] || '';
 			var c = box.querySelector('input:not([type=hidden]),select,textarea');
 			if (!p) { return; }
 			p.textContent = text;
@@ -38,8 +38,8 @@
 		return first;
 	}
 	function say(form, text, tone) {
-		var box = form.querySelector('.wbwaf-say:last-child');
-		box.className = 'wbwaf-say is-' + tone;
+		var box = form.querySelector('.wbwby-say:last-child');
+		box.className = 'wbwby-say is-' + tone;
 		box.textContent = text;
 		box.style.whiteSpace = 'pre-line';
 		box.hidden = !text;
@@ -66,12 +66,12 @@
 			b.textContent = W.sending;
 			var free = function () { f.removeAttribute('data-busy'); b.disabled = false; b.textContent = old; };
 			/* A page from a cache can hold an old code, so a fresh one is asked for first. */
-			fetch(W.ajax + '?action=wbwaf_token&t=' + Date.now(), { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (t) {
+			fetch(W.ajax + '?action=wbwby_token&t=' + Date.now(), { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (t) {
 				var d = new FormData(f);
 				if (b.name) { d.set(b.name, b.value); }
-				d.set('wbwaf_nonce', t.nonce);
-				d.set('wbwaf_time', t.time);
-				return fetch(W.ajax + '?action=wbwaf_form', { method: 'POST', body: d, credentials: 'same-origin' });
+				d.set('wbwby_nonce', t.nonce);
+				d.set('wbwby_time', t.time);
+				return fetch(W.ajax + '?action=wbwby_form', { method: 'POST', body: d, credentials: 'same-origin' });
 			}).then(function (r) { return r.json(); }).then(function (r) {
 				if (!r.ok) {
 					free();
@@ -87,12 +87,12 @@
 				}
 				free();
 				var done = document.createElement('div');
-				done.className = 'wbwaf-say is-good';
+				done.className = 'wbwby-say is-good';
 				done.setAttribute('role', 'status');
 				done.tabIndex = -1;
 				done.style.whiteSpace = 'pre-line';
 				done.textContent = r.message;
-				f.dispatchEvent(new CustomEvent('wbwaf:sent', { bubbles: true, detail: r }));
+				f.dispatchEvent(new CustomEvent('wbwby:sent', { bubbles: true, detail: r }));
 				f.replaceWith(done);
 				done.focus();
 			}).catch(function () { free(); say(f, W.failed, 'bad').focus(); });
@@ -102,14 +102,14 @@
 	/* ---- search: leave empty parts out of the address ---- */
 	function search(f) {
 		f.addEventListener('submit', function () {
-			var off = [].filter.call(f.elements, function (c) { return c.name && c.name.indexOf('wbwaf_') === 0 && (!c.value.trim() || c.value === c.getAttribute('data-usual')); });
+			var off = [].filter.call(f.elements, function (c) { return c.name && c.name.indexOf('wbwby_') === 0 && (!c.value.trim() || c.value === c.getAttribute('data-usual')); });
 			off.forEach(function (c) { c.disabled = true; });
 			setTimeout(function () { off.forEach(function (c) { c.disabled = false; }); }, 500);
 		});
 	}
 
 	function gallery(box) {
-		var img = box.querySelector('.wbwaf-main img'), links = box.querySelectorAll('.wbwaf-thumbs a');
+		var img = box.querySelector('.wbwby-main img'), links = box.querySelectorAll('.wbwby-thumbs a');
 		each(links, function (a) {
 			a.addEventListener('click', function (e) {
 				if (e.ctrlKey || e.metaKey || e.shiftKey) { return; }
@@ -125,25 +125,25 @@
 
 	/* ---- print only this area ---- */
 	W.print = function (area) {
-		document.body.classList.add('wbwaf-printing');
-		area.classList.add('wbwaf-paper');
-		var end = function () { document.body.classList.remove('wbwaf-printing'); area.classList.remove('wbwaf-paper'); window.removeEventListener('afterprint', end); };
+		document.body.classList.add('wbwby-printing');
+		area.classList.add('wbwby-paper');
+		var end = function () { document.body.classList.remove('wbwby-printing'); area.classList.remove('wbwby-paper'); window.removeEventListener('afterprint', end); };
 		window.addEventListener('afterprint', end);
 		window.print();
 	};
 	document.addEventListener('click', function (e) {
-		var b = e.target.closest ? e.target.closest('.wbwaf [data-wbwaf-print]') : null;
-		if (b) { W.print(b.closest('.wbwaf')); }
+		var b = e.target.closest ? e.target.closest('.wbwby [data-wbwby-print]') : null;
+		if (b) { W.print(b.closest('.wbwby')); }
 	});
 
-	var parts = [['form[data-wbwaf-form]', form], ['form[data-wbwaf-search]', search], ['.wbwaf-gallery', gallery]];
-	/* A plugin adds its own parts: WBWAF.on(selector, function (element) {}) */
+	var parts = [['form[data-wbwby-form]', form], ['form[data-wbwby-search]', search], ['.wbwby-gallery', gallery]];
+	/* A plugin adds its own parts: WBWBY.on(selector, function (element) {}) */
 	W.on = function (selector, f) { parts.push([selector, f]); run(); };
 	function run() {
 		if (document.readyState === 'loading') { return; }
 		parts.forEach(function (p, i) {
 			each(document.querySelectorAll(p[0]), function (el) {
-				var key = 'wbwafOn' + i;
+				var key = 'wbwbyOn' + i;
 				if (!el[key]) { el[key] = true; p[1](el); }
 			});
 		});

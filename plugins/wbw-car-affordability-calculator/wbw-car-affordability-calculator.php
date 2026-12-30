@@ -12,63 +12,63 @@
  * Requires at least: 6.0
  * Requires PHP:      7.4
  *
- * @package WBWAF
+ * @package WBWBY
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWAF_VERSION', '1.0.0' );
-define( 'WBWAF_SLUG', 'wbw-car-affordability-calculator' );
-define( 'WBWAF_FILE', __FILE__ );
-define( 'WBWAF_DIR', plugin_dir_path( __FILE__ ) );
-define( 'WBWAF_URL', plugin_dir_url( __FILE__ ) );
+define( 'WBWBY_VERSION', '1.0.0' );
+define( 'WBWBY_SLUG', 'wbw-car-affordability-calculator' );
+define( 'WBWBY_FILE', __FILE__ );
+define( 'WBWBY_DIR', plugin_dir_path( __FILE__ ) );
+define( 'WBWBY_URL', plugin_dir_url( __FILE__ ) );
 
-require_once WBWAF_DIR . 'inc/class-wbw-license-client.php';
-require_once WBWAF_DIR . 'includes/class-wbwaf-plugin.php';
-require_once WBWAF_DIR . 'includes/class-wbwaf-kit.php';
-require_once WBWAF_DIR . 'includes/class-wbwaf-calc.php';
-require_once WBWAF_DIR . 'includes/class-wbwaf-settings.php';
+require_once WBWBY_DIR . 'inc/class-wbw-license-client.php';
+require_once WBWBY_DIR . 'includes/class-wbwby-plugin.php';
+require_once WBWBY_DIR . 'includes/class-wbwby-kit.php';
+require_once WBWBY_DIR . 'includes/class-wbwby-calc.php';
+require_once WBWBY_DIR . 'includes/class-wbwby-settings.php';
 
 WBW_License_Client::register(
 	array(
-		'slug' => WBWAF_SLUG,
+		'slug' => WBWBY_SLUG,
 		'name' => 'WBW Car Affordability Calculator',
 		'type' => 'plugin',
 	)
 );
 
 /** True while this plugin's WBW license key is valid. Without it the plugin is switched off; nothing is deleted. */
-function wbwaf_licensed() {
-	return WBW_License_Client::is_active( WBWAF_SLUG );
+function wbwby_licensed() {
+	return WBW_License_Client::is_active( WBWBY_SLUG );
 }
 
-if ( wbwaf_licensed() ) {
+if ( wbwby_licensed() ) {
 	// On init, so that translations are ready.
 	add_action(
 		'init',
 		static function () {
-			WBWAF_Kit::init();
+			WBWBY_Kit::init();
 			if ( is_admin() ) {
-				WBWAF_Settings::init();
+				WBWBY_Settings::init();
 			}
-			if ( method_exists( 'WBWAF_Plugin', 'init' ) ) {
-				WBWAF_Plugin::init();
+			if ( method_exists( 'WBWBY_Plugin', 'init' ) ) {
+				WBWBY_Plugin::init();
 			}
 		},
 		0
 	);
 } else {
 	if ( method_exists( 'WBW_License_Client', 'lock_down' ) ) {
-		WBW_License_Client::lock_down( WBWAF_SLUG, array( 'shortcodes' => array( 'wbw_car_affordability' ) ) );
+		WBW_License_Client::lock_down( WBWBY_SLUG, array( 'shortcodes' => array( 'wbw_car_affordability' ) ) );
 	} else {
 		// Another WBW plugin loaded an older license client first: still hide the raw shortcodes.
-		foreach ( array( 'wbw_car_affordability' ) as $wbwaf_tag ) {
-			add_shortcode( $wbwaf_tag, '__return_empty_string' );
+		foreach ( array( 'wbw_car_affordability' ) as $wbwby_tag ) {
+			add_shortcode( $wbwby_tag, '__return_empty_string' );
 		}
 	}
-	if ( get_option( 'wbwaf_rules' ) ) {
+	if ( get_option( 'wbwby_rules' ) ) {
 		// The addresses of this plugin's pages come back with a new key.
-		delete_option( 'wbwaf_rules' );
+		delete_option( 'wbwby_rules' );
 		add_action( 'wp_loaded', 'flush_rewrite_rules' );
 	}
 }
@@ -76,8 +76,8 @@ if ( wbwaf_licensed() ) {
 register_deactivation_hook(
 	__FILE__,
 	static function () {
-		delete_option( 'wbwaf_rules' );
-		wp_clear_scheduled_hook( 'wbwaf_cron' );
+		delete_option( 'wbwby_rules' );
+		wp_clear_scheduled_hook( 'wbwby_cron' );
 		flush_rewrite_rules();
 	}
 );

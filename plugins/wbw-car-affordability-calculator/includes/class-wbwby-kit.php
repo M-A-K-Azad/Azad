@@ -2,14 +2,14 @@
 /**
  * Shared helpers of this plugin: settings, fields, money, dates, e-mail and the coloured area on the page.
  *
- * @package WBWAF
+ * @package WBWBY
  */
 
 defined( 'ABSPATH' ) || exit;
 
-class WBWAF_Kit {
+class WBWBY_Kit {
 
-	const OPTION = 'wbwaf_options';
+	const OPTION = 'wbwby_options';
 
 	private static $options = null;
 	private static $ids     = 0;
@@ -20,7 +20,7 @@ class WBWAF_Kit {
 		foreach ( array( 'add', 'update', 'delete' ) as $what ) {
 			add_action( $what . '_option_' . self::OPTION, array( __CLASS__, 'forget' ) );
 		}
-		foreach ( WBWAF_Plugin::shortcodes() as $tag => $s ) {
+		foreach ( WBWBY_Plugin::shortcodes() as $tag => $s ) {
 			add_shortcode( $tag, $s['call'] );
 		}
 	}
@@ -34,14 +34,14 @@ class WBWAF_Kit {
 	/** Every setting with its field: key => field. */
 	public static function setting_fields() {
 		$out = array();
-		foreach ( WBWAF_Plugin::settings() as $tab ) {
+		foreach ( WBWBY_Plugin::settings() as $tab ) {
 			$out += $tab['fields'];
 		}
 		return $out;
 	}
 
 	public static function defaults() {
-		$c   = WBWAF_Plugin::colours();
+		$c   = WBWBY_Plugin::colours();
 		$out = array(
 			'accent'      => $c[0],
 			'background'  => '#ffffff',
@@ -236,7 +236,7 @@ class WBWAF_Kit {
 		}
 		$v   = trim( sanitize_text_field( $v ) );
 		$bad = static function ( $text ) {
-			return new WP_Error( 'wbwaf', $text );
+			return new WP_Error( 'wbwby', $text );
 		};
 		if ( '' === $v ) {
 			return '';
@@ -384,7 +384,7 @@ class WBWAF_Kit {
 	/* ------------------------------------------------------------ fields */
 
 	/** Label, control, help and room for a message. Used in the dashboard and on the page. */
-	public static function field( $key, $f, $value = '', $group = 'wbwaf', $wrong = '' ) {
+	public static function field( $key, $f, $value = '', $group = 'wbwby', $wrong = '' ) {
 		$dom  = $group . '-' . $key . '-' . ( ++self::$ids );
 		$name = $group . '[' . $key . ']';
 		$need = ! empty( $f['required'] );
@@ -397,20 +397,20 @@ class WBWAF_Kit {
 		$attr .= empty( $f['data'] ) ? '' : ' data-k="' . esc_attr( $f['data'] ) . '"';
 		$n     = ' name="' . esc_attr( $name ) . '"';
 		$wide  = in_array( $f['type'], array( 'area', 'lines', 'checks', 'file' ), true ) || ! empty( $f['wide'] );
-		$note  = $need ? ' <span class="wbwaf-need">' . esc_html__( 'required', 'wbw-car-affordability-calculator' ) . '</span>' : '';
+		$note  = $need ? ' <span class="wbwby-need">' . esc_html__( 'required', 'wbw-car-affordability-calculator' ) . '</span>' : '';
 		$unit  = 'money' === $f['type'] ? self::opt( 'currency' ) : ( empty( $f['unit'] ) ? '' : $f['unit'] );
-		$out   = '<div class="wbwaf-f' . ( $wide ? ' wbwaf-wide' : '' ) . ' wbwaf-is-' . esc_attr( $f['type'] ) . '" data-field="' . esc_attr( $key ) . '">';
-		$label = '<label for="' . esc_attr( $dom ) . '">' . esc_html( $f['label'] ) . ( '' !== (string) $unit ? ' <span class="wbwaf-unit">(' . ( 'money' === $f['type'] ? '<span class="wbwaf-cur">' . esc_html( $unit ) . '</span>' . ( empty( $f['per'] ) ? '' : ' ' . esc_html( $f['per'] ) ) : esc_html( $unit ) ) . ')</span>' : '' ) . $note . '</label>';
+		$out   = '<div class="wbwby-f' . ( $wide ? ' wbwby-wide' : '' ) . ' wbwby-is-' . esc_attr( $f['type'] ) . '" data-field="' . esc_attr( $key ) . '">';
+		$label = '<label for="' . esc_attr( $dom ) . '">' . esc_html( $f['label'] ) . ( '' !== (string) $unit ? ' <span class="wbwby-unit">(' . ( 'money' === $f['type'] ? '<span class="wbwby-cur">' . esc_html( $unit ) . '</span>' . ( empty( $f['per'] ) ? '' : ' ' . esc_html( $f['per'] ) ) : esc_html( $unit ) ) . ')</span>' : '' ) . $note . '</label>';
 		switch ( $f['type'] ) {
 			case 'check':
 				$label = '';
-				$out  .= '<label class="wbwaf-tick"><input type="checkbox"' . $attr . $n . ' value="1"' . checked( ! empty( $value ), true, false ) . '> <span>' . esc_html( isset( $f['text'] ) ? $f['text'] : $f['label'] ) . $note . '</span></label>';
+				$out  .= '<label class="wbwby-tick"><input type="checkbox"' . $attr . $n . ' value="1"' . checked( ! empty( $value ), true, false ) . '> <span>' . esc_html( isset( $f['text'] ) ? $f['text'] : $f['label'] ) . $note . '</span></label>';
 				break;
 			case 'checks':
 				$label = '';
-				$out  .= '<fieldset><legend>' . esc_html( $f['label'] ) . '</legend><div class="wbwaf-ticks">';
+				$out  .= '<fieldset><legend>' . esc_html( $f['label'] ) . '</legend><div class="wbwby-ticks">';
 				foreach ( $f['options'] as $v => $text ) {
-					$out .= '<label class="wbwaf-tick"><input type="checkbox" name="' . esc_attr( $name ) . '[]" value="' . esc_attr( $v ) . '"' . checked( in_array( (string) $v, array_map( 'strval', (array) $value ), true ), true, false ) . '> <span>' . esc_html( $text ) . '</span></label>';
+					$out .= '<label class="wbwby-tick"><input type="checkbox" name="' . esc_attr( $name ) . '[]" value="' . esc_attr( $v ) . '"' . checked( in_array( (string) $v, array_map( 'strval', (array) $value ), true ), true, false ) . '> <span>' . esc_html( $text ) . '</span></label>';
 				}
 				$out .= '</div></fieldset>';
 				break;
@@ -468,9 +468,9 @@ class WBWAF_Kit {
 		}
 		$out .= $label . ( isset( $control ) ? $control : '' );
 		if ( ! empty( $f['help'] ) ) {
-			$out .= '<p class="wbwaf-help" id="' . esc_attr( $dom ) . '-h">' . esc_html( $f['help'] ) . '</p>';
+			$out .= '<p class="wbwby-help" id="' . esc_attr( $dom ) . '-h">' . esc_html( $f['help'] ) . '</p>';
 		}
-		return $out . '<p class="wbwaf-err" id="' . esc_attr( $dom ) . '-e"' . ( $wrong ? '' : ' hidden' ) . '>' . esc_html( $wrong ) . '</p></div>';
+		return $out . '<p class="wbwby-err" id="' . esc_attr( $dom ) . '-e"' . ( $wrong ? '' : ' hidden' ) . '>' . esc_html( $wrong ) . '</p></div>';
 	}
 
 	public static function file_types( $f ) {
@@ -498,26 +498,26 @@ class WBWAF_Kit {
 	/* ------------------------------------------------------------ on the page */
 
 	public static function register() {
-		wp_register_style( 'wbwaf', WBWAF_URL . 'assets/front.css', array(), WBWAF_VERSION );
-		wp_register_script( 'wbwaf', WBWAF_URL . 'assets/front.js', array(), WBWAF_VERSION, true );
-		if ( file_exists( WBWAF_DIR . 'assets/calc.js' ) ) {
-			wp_register_script( 'wbwaf-calc', WBWAF_URL . 'assets/calc.js', array( 'wbwaf' ), WBWAF_VERSION, true );
+		wp_register_style( 'wbwby', WBWBY_URL . 'assets/front.css', array(), WBWBY_VERSION );
+		wp_register_script( 'wbwby', WBWBY_URL . 'assets/front.js', array(), WBWBY_VERSION, true );
+		if ( file_exists( WBWBY_DIR . 'assets/calc.js' ) ) {
+			wp_register_script( 'wbwby-calc', WBWBY_URL . 'assets/calc.js', array( 'wbwby' ), WBWBY_VERSION, true );
 		}
-		if ( file_exists( WBWAF_DIR . 'assets/app.css' ) ) {
-			wp_register_style( 'wbwaf-app', WBWAF_URL . 'assets/app.css', array( 'wbwaf' ), WBWAF_VERSION );
+		if ( file_exists( WBWBY_DIR . 'assets/app.css' ) ) {
+			wp_register_style( 'wbwby-app', WBWBY_URL . 'assets/app.css', array( 'wbwby' ), WBWBY_VERSION );
 		}
-		if ( file_exists( WBWAF_DIR . 'assets/app.js' ) ) {
-			wp_register_script( 'wbwaf-app', WBWAF_URL . 'assets/app.js', file_exists( WBWAF_DIR . 'assets/calc.js' ) ? array( 'wbwaf-calc' ) : array( 'wbwaf' ), WBWAF_VERSION, true );
+		if ( file_exists( WBWBY_DIR . 'assets/app.js' ) ) {
+			wp_register_script( 'wbwby-app', WBWBY_URL . 'assets/app.js', file_exists( WBWBY_DIR . 'assets/calc.js' ) ? array( 'wbwby-calc' ) : array( 'wbwby' ), WBWBY_VERSION, true );
 		}
-		wp_register_script( 'wbwaf-block', WBWAF_URL . 'assets/block.js', array( 'wp-blocks', 'wp-element', 'wp-components', 'wp-block-editor' ), WBWAF_VERSION, true );
-		foreach ( WBWAF_Plugin::shortcodes() as $tag => $s ) {
+		wp_register_script( 'wbwby-block', WBWBY_URL . 'assets/block.js', array( 'wp-blocks', 'wp-element', 'wp-components', 'wp-block-editor' ), WBWBY_VERSION, true );
+		foreach ( WBWBY_Plugin::shortcodes() as $tag => $s ) {
 			register_block_type(
 				self::block_name( $tag ),
 				array(
 					'api_version'     => 3,
 					'title'           => $s['title'],
 					'category'        => 'widgets',
-					'editor_script'   => 'wbwaf-block',
+					'editor_script'   => 'wbwby-block',
 					'attributes'      => array_fill_keys( array_keys( $s['atts'] ), array( 'type' => 'string', 'default' => '' ) ),
 					'supports'        => array(
 						'html'  => false,
@@ -538,7 +538,7 @@ class WBWAF_Kit {
 
 	public static function editor() {
 		$out = array();
-		foreach ( WBWAF_Plugin::shortcodes() as $tag => $s ) {
+		foreach ( WBWBY_Plugin::shortcodes() as $tag => $s ) {
 			$atts = array();
 			foreach ( $s['atts'] as $key => $a ) {
 				$options = array();
@@ -550,8 +550,8 @@ class WBWAF_Kit {
 			$out[] = array( 'name' => self::block_name( $tag ), 'title' => $s['title'], 'about' => $s['about'], 'icon' => isset( $s['icon'] ) ? $s['icon'] : 'car', 'atts' => $atts );
 		}
 		wp_localize_script(
-			'wbwaf-block',
-			'WBWAF_BLOCK',
+			'wbwby-block',
+			'WBWBY_BLOCK',
 			array(
 				'blocks' => $out,
 				'panel'  => __( 'Options', 'wbw-car-affordability-calculator' ),
@@ -573,17 +573,17 @@ class WBWAF_Kit {
 
 	/** Opens the plugin's own area, with the chosen colours. */
 	public static function open( $class = '', $data = array() ) {
-		wp_enqueue_style( 'wbwaf' );
-		wp_enqueue_script( 'wbwaf' );
+		wp_enqueue_style( 'wbwby' );
+		wp_enqueue_script( 'wbwby' );
 		foreach ( array( 'style', 'script' ) as $kind ) {
-			if ( call_user_func( 'wp_' . $kind . '_is', 'wbwaf-app', 'registered' ) ) {
-				call_user_func( 'wp_enqueue_' . $kind, 'wbwaf-app' );
+			if ( call_user_func( 'wp_' . $kind . '_is', 'wbwby-app', 'registered' ) ) {
+				call_user_func( 'wp_enqueue_' . $kind, 'wbwby-app' );
 			}
 		}
-		if ( ! wp_scripts()->get_data( 'wbwaf', 'data' ) ) {
+		if ( ! wp_scripts()->get_data( 'wbwby', 'data' ) ) {
 			wp_localize_script(
-				'wbwaf',
-				'WBWAF',
+				'wbwby',
+				'WBWBY',
 				array(
 					'ajax'     => admin_url( 'admin-ajax.php' ),
 					'failed'   => __( 'This could not be sent. Check your connection and try again.', 'wbw-car-affordability-calculator' ),
@@ -594,17 +594,17 @@ class WBWAF_Kit {
 					'place'    => (string) self::opt( 'currency_pos' ),
 					'decimals' => (int) self::opt( 'decimals' ),
 					'locale'   => str_replace( '_', '-', get_locale() ),
-					'text'     => method_exists( 'WBWAF_Plugin', 'js_text' ) ? WBWAF_Plugin::js_text() : new stdClass(),
+					'text'     => method_exists( 'WBWBY_Plugin', 'js_text' ) ? WBWBY_Plugin::js_text() : new stdClass(),
 				)
 			);
 		}
 		$o     = self::options();
-		$style = sprintf( '--wbwaf-a:%s;--wbwaf-ai:%s;--wbwaf-bg:%s;--wbwaf-t:%s', $o['accent'], self::light( $o['accent'] ) > 0.179 ? '#000000' : '#ffffff', $o['background'], $o['text'] ) . ( self::light( $o['background'] ) < 0.18 ? ';--wbwaf-bad:#ff9d94;--wbwaf-good:#86efac' : '' );
+		$style = sprintf( '--wbwby-a:%s;--wbwby-ai:%s;--wbwby-bg:%s;--wbwby-t:%s', $o['accent'], self::light( $o['accent'] ) > 0.179 ? '#000000' : '#ffffff', $o['background'], $o['text'] ) . ( self::light( $o['background'] ) < 0.18 ? ';--wbwby-bad:#ff9d94;--wbwby-good:#86efac' : '' );
 		$more  = '';
 		foreach ( $data as $key => $v ) {
 			$more .= ' data-' . $key . '="' . esc_attr( is_scalar( $v ) ? $v : wp_json_encode( $v ) ) . '"';
 		}
-		return '<div class="wbwaf ' . esc_attr( $class ) . '" style="' . esc_attr( $style ) . '"' . $more . '><div class="wbwaf-in">';
+		return '<div class="wbwby ' . esc_attr( $class ) . '" style="' . esc_attr( $style ) . '"' . $more . '><div class="wbwby-in">';
 	}
 
 	public static function close() {
@@ -615,7 +615,7 @@ class WBWAF_Kit {
 	public static function title( $own, $usual ) {
 		$own = trim( (string) $own );
 		$t   = 'none' === strtolower( $own ) ? '' : ( '' !== $own ? $own : (string) $usual );
-		return '' === $t ? '' : '<h2 class="wbwaf-title">' . esc_html( $t ) . '</h2>';
+		return '' === $t ? '' : '<h2 class="wbwby-title">' . esc_html( $t ) . '</h2>';
 	}
 
 	/** A message that only people who can edit see. */
@@ -623,8 +623,8 @@ class WBWAF_Kit {
 		if ( ! current_user_can( 'edit_posts' ) ) {
 			return '';
 		}
-		wp_enqueue_style( 'wbwaf' );
-		return '<p class="wbwaf-hint">' . esc_html( $text ) . ' <small>' . esc_html__( '(Visitors do not see this message.)', 'wbw-car-affordability-calculator' ) . '</small></p>';
+		wp_enqueue_style( 'wbwby' );
+		return '<p class="wbwby-hint">' . esc_html( $text ) . ' <small>' . esc_html__( '(Visitors do not see this message.)', 'wbw-car-affordability-calculator' ) . '</small></p>';
 	}
 
 	public static function yes( $value, $default = false ) {
@@ -648,7 +648,7 @@ class WBWAF_Kit {
 		}
 		$keys = array();
 		foreach ( array_keys( $_GET ) as $key ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-			if ( 0 === strpos( (string) $key, 'wbwaf' ) ) {
+			if ( 0 === strpos( (string) $key, 'wbwby' ) ) {
 				$keys[] = $key;
 			}
 		}
@@ -676,7 +676,7 @@ class WBWAF_Kit {
 				$out .= '<div><dt>' . esc_html( $label ) . '</dt><dd>' . nl2br( esc_html( $text ) ) . '</dd></div>';
 			}
 		}
-		return $out ? '<dl class="wbwaf-facts ' . esc_attr( $class ) . '">' . $out . '</dl>' : '';
+		return $out ? '<dl class="wbwby-facts ' . esc_attr( $class ) . '">' . $out . '</dl>' : '';
 	}
 
 	/** A table. $rows: lists of cells; a cell is text, or array( 'html' => … ) that is already escaped. */
@@ -685,7 +685,7 @@ class WBWAF_Kit {
 			$html = is_array( $c ) ? $c['html'] : esc_html( $c );
 			return '<' . $tag . ( $head ? ' data-label="' . esc_attr( $head ) . '"' : '' ) . '>' . $html . '</' . strtok( $tag, ' ' ) . '>';
 		};
-		$out  = '<div class="wbwaf-scroll"><table>' . ( $caption ? '<caption>' . esc_html( $caption ) . '</caption>' : '' ) . '<thead><tr>';
+		$out  = '<div class="wbwby-scroll"><table>' . ( $caption ? '<caption>' . esc_html( $caption ) . '</caption>' : '' ) . '<thead><tr>';
 		foreach ( $heads as $h ) {
 			$out .= '<th scope="col">' . esc_html( $h ) . '</th>';
 		}
@@ -709,21 +709,21 @@ class WBWAF_Kit {
 	}
 
 	public static function badge( $text, $tone = '' ) {
-		return '<span class="wbwaf-badge' . ( $tone ? ' is-' . esc_attr( $tone ) : '' ) . '">' . esc_html( $text ) . '</span>';
+		return '<span class="wbwby-badge' . ( $tone ? ' is-' . esc_attr( $tone ) : '' ) . '">' . esc_html( $text ) . '</span>';
 	}
 
 	public static function print_button( $label = '' ) {
-		return '<button type="button" class="wbwaf-btn is-quiet" data-wbwaf-print>' . esc_html( $label ? $label : __( 'Print', 'wbw-car-affordability-calculator' ) ) . '</button>';
+		return '<button type="button" class="wbwby-btn is-quiet" data-wbwby-print>' . esc_html( $label ? $label : __( 'Print', 'wbw-car-affordability-calculator' ) ) . '</button>';
 	}
 
 	/** A plain drawing for a vehicle without a picture. */
 	public static function car() {
-		return '<svg class="wbwaf-car" viewBox="0 0 120 60" aria-hidden="true" focusable="false"><path d="M10 40v-9c0-3 2-5 5-6l15-3 12-10c2-2 4-3 7-3h22c4 0 6 1 9 4l9 9 14 3c5 1 7 4 7 8v7" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M10 40h11m18 0h42m18 0h11M36 22h50M61 10v12" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="30" cy="41" r="8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="90" cy="41" r="8" fill="none" stroke="currentColor" stroke-width="3"/></svg>';
+		return '<svg class="wbwby-car" viewBox="0 0 120 60" aria-hidden="true" focusable="false"><path d="M10 40v-9c0-3 2-5 5-6l15-3 12-10c2-2 4-3 7-3h22c4 0 6 1 9 4l9 9 14 3c5 1 7 4 7 8v7" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M10 40h11m18 0h42m18 0h11M36 22h50M61 10v12" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="30" cy="41" r="8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="90" cy="41" r="8" fill="none" stroke="currentColor" stroke-width="3"/></svg>';
 	}
 
 	public static function whatsapp( $text ) {
 		$n = preg_replace( '/\D/', '', (string) self::opt( 'whatsapp' ) );
-		return $n ? '<a class="wbwaf-btn is-quiet" target="_blank" rel="noopener nofollow" href="' . esc_url( 'https://wa.me/' . $n . '?text=' . rawurlencode( $text ) ) . '">' . esc_html__( 'Ask on WhatsApp', 'wbw-car-affordability-calculator' ) . '</a>' : '';
+		return $n ? '<a class="wbwby-btn is-quiet" target="_blank" rel="noopener nofollow" href="' . esc_url( 'https://wa.me/' . $n . '?text=' . rawurlencode( $text ) ) . '">' . esc_html__( 'Ask on WhatsApp', 'wbw-car-affordability-calculator' ) . '</a>' : '';
 	}
 
 	/* ------------------------------------------------------------ e-mail */
@@ -768,7 +768,7 @@ class WBWAF_Kit {
 	/** Takes a lock so that two people cannot take the same place at the same moment. */
 	public static function lock( $name ) {
 		global $wpdb;
-		$key = 'wbwaf_lock_' . md5( $name );
+		$key = 'wbwby_lock_' . md5( $name );
 		for ( $i = 0; $i < 40; $i++ ) {
 			// phpcs:disable WordPress.DB.DirectDatabaseQuery -- option_name is unique, so only one INSERT succeeds.
 			$old = (int) $wpdb->get_var( $wpdb->prepare( "SELECT option_value FROM {$wpdb->options} WHERE option_name = %s", $key ) );
