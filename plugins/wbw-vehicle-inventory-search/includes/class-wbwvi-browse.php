@@ -4,6 +4,7 @@
  *
  * WBWVI_Plugin::browse() returns: type, choices (field keys), ranges (field keys), sorts (key => label),
  * noun (callable: number => text), card (callable: id, heading level => HTML), search (placeholder), fixed (field keys for shortcode options).
+ * Optional: where (meta query), only (ids), exact (callable: words => ids that match exactly), form (more HTML in the search form), keep (more parts of the address).
  *
  * @package WBWVI
  */
@@ -36,6 +37,13 @@ class WBWVI_Browse {
 	}
 
 	public static function query( $b, $q ) {
+		if ( isset( $b['exact'] ) && '' !== $q['s'] ) {
+			$ids = call_user_func( $b['exact'], $q['s'] );
+			if ( $ids ) {
+				$b['only'] = isset( $b['only'] ) ? array_values( array_intersect( $b['only'], $ids ) ) : $ids;
+				$q['s']    = '';
+			}
+		}
 		$meta = isset( $b['where'] ) ? $b['where'] : array();
 		foreach ( $q['is'] as $key => $v ) {
 			$meta[] = array( 'key' => '_wbwvi_' . $key, 'value' => $v );
@@ -56,6 +64,9 @@ class WBWVI_Browse {
 			'wbwvi_deep'       => 1,
 			'suppress_filters' => false,
 		);
+		if ( isset( $b['only'] ) ) {
+			$args['post__in'] = $b['only'] ? $b['only'] : array( 0 );
+		}
 		$order = array( 'date' => 'DESC', 'ID' => 'DESC' );
 		$parts = explode( '_', $q['sort'] );
 		$down  = 'desc' === end( $parts );
@@ -129,7 +140,8 @@ class WBWVI_Browse {
 				}
 				$q['range'][ $key ] = $r;
 			}
-			$used = (bool) $keep;
+			$keep += isset( $b['keep'] ) ? $b['keep'] : array();
+			$used  = (bool) $keep;
 			$sort = WBWVI_Kit::get( 'wbwvi_sort' );
 			if ( isset( $b['sorts'][ $sort ] ) && $sort !== $usual ) {
 				$q['sort']          = $sort;
@@ -196,6 +208,7 @@ class WBWVI_Browse {
 			$out .= '<input type="hidden" name="wbwvi_view" value="' . esc_attr( $view ) . '">';
 		}
 		$out .= $box( 's', __( 'Search', 'wbw-vehicle-inventory-search' ), '<input type="search" id="' . esc_attr( $id . 's' ) . '" name="wbwvi_s" value="' . esc_attr( $q['s'] ) . '" maxlength="100" placeholder="' . esc_attr( $b['search'] ) . '">', 'wbwvi-wide' );
+		$out .= isset( $b['form'] ) ? $b['form'] : '';
 		$open = false;
 		$more = '';
 		$i    = 0;

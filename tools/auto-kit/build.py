@@ -66,6 +66,9 @@ def build(slug):
         put(K / 'src/assets' / a, out / 'assets' / a)
     if 'calc' in mods:
         put(K / 'src/assets/calc.js', out / 'assets/calc.js')
+    if 'fitment' in mods:
+        put(K / 'src/assets/fitment.js', out / 'assets/fitment.js')
+        put(K / 'src/assets/fitment.css', out / 'assets/fitment.css')
     for a in ['app.css', 'app.js']:
         if (src / a).exists():
             put(src / a, out / 'assets' / a)

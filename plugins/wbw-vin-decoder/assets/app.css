@@ -1,0 +1,7 @@
+.wbwvn .wbwvn-vin input,.wbwvn.wbwvn-vin [data-field=vin] input{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:20px;letter-spacing:.06em;text-transform:uppercase}
+.wbwvn-html{margin-top:18px}
+.wbwvn-say.is-warn{border-left-color:#d97706}
+.wbwvn .wbwvn-decoded>h3{margin:0 0 12px;font-size:24px}
+.wbwvn .wbwvn-gaps{margin:16px 0;padding:12px 16px;border:1px dashed var(--edge);border-radius:8px}
+.wbwvn .wbwvn-gaps h4{margin:0 0 4px;font-size:16px}
+.wbwvn .wbwvn-gaps p{margin:0}

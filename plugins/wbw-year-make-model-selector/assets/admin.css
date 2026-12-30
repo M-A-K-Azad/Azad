@@ -1,0 +1,68 @@
+/* Settings, lists, edit screens and import */
+.wbwym-admin{max-width:1240px}
+.wbwym-admin hr.wp-header-end{border:0;margin:0}
+.wbwym-admin [hidden]{display:none!important}
+.wbwym-hero{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:18px 0 16px;padding:22px 26px;border-radius:16px;color:#fff;background:linear-gradient(110deg,#111827 0 72%,#7c2d12 72% 100%)}
+.wbwym-logo{display:grid;place-items:center;width:60px;height:60px;border-radius:14px;background:#fff;color:#111827;font:800 19px/1 system-ui,sans-serif}
+.wbwym-hero-t{flex:1;min-width:240px}
+.wbwym-hero h1{margin:0 0 4px;padding:0;color:#fff;font-size:24px;font-weight:700}
+.wbwym-hero p{margin:0;font-size:14px;color:#e5e7eb}
+.wbwym-ver{font-size:13px;font-weight:500;color:#d1d5db}
+.wbwym-pill{padding:7px 14px;border-radius:99px;background:#fff;color:#111827;font-weight:600;text-decoration:none}
+.wbwym-pill:hover,.wbwym-pill:focus{color:#7c2d12}
+.wbwym-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid #c3c4c7}
+.wbwym-tabs a{margin-bottom:-1px;padding:11px 16px;border:1px solid transparent;border-radius:10px 10px 0 0;color:#50575e;font-size:14px;font-weight:600;text-decoration:none}
+.wbwym-tabs a:hover{color:#7c2d12}
+.wbwym-tabs a.is-active{border-color:#c3c4c7 #c3c4c7 #fff;background:#fff;color:#7c2d12}
+.wbwym-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start;padding:20px 26px 26px;border:1px solid #c3c4c7;border-top:0;border-radius:0 0 14px 14px;background:#fff}
+.wbwym-save{margin-top:18px;padding-top:16px;border-top:1px solid #dcdcde}
+.wbwym-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwym-presets i{display:inline-block;width:26px;height:14px;margin-right:8px;border-radius:4px;vertical-align:-2px}
+.wbwym-admin .wbwym-contrast{padding:10px 12px}
+.wbwym-preview{position:sticky;top:48px}
+.wbwym-preview h2{margin:6px 0 0}
+.wbwym-preview .description{margin:4px 0 14px}
+.wbwym-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 26px;margin:8px 0 20px 18px}
+.wbwym-steps li::marker{font-weight:700;color:#7c2d12}
+.wbwym-steps h3{margin:0 0 4px;font-size:14px}
+.wbwym-steps p{margin:0 0 10px}
+.wbwym-col pre{margin:0 0 10px;padding:12px 14px;border-radius:8px;background:#f0f0f1;white-space:pre-wrap;overflow-wrap:anywhere}
+@media (max-width:1100px){.wbwym-body{grid-template-columns:minmax(0,1fr);padding:14px}.wbwym-preview{position:static}}
+.wbwym-name{margin:14px 0;font-size:22px;font-weight:600;line-height:1.3}
+#poststuff .wbwym-desc{margin:0;padding:0 0 4px;font-size:14px}
+.wbwym-set{margin:0 0 18px;padding:14px 16px 16px;border:1px solid #dcdcde;border-radius:8px}
+.wbwym-set legend{padding:0 8px;font-size:14px;font-weight:600}
+.wbwym-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px 18px}
+.wbwym-f label,.wbwym-f legend{display:block;margin:0 0 4px;font-weight:600}
+.wbwym-f .wbwym-unit{font-weight:400;color:#50575e}
+.wbwym-f .wbwym-need{font-weight:400;color:#b32d2e}
+.wbwym-f input:not([type=checkbox]),.wbwym-f select,.wbwym-f textarea{width:100%;max-width:none}
+.wbwym-f .wbwym-tick{font-weight:400}
+.wbwym-f.wbwym-is-check{align-self:end;padding-bottom:6px}
+.wbwym-help{margin:4px 0 0;color:#50575e}
+.wbwym-ticks{display:flex;flex-wrap:wrap;gap:4px 18px}
+.wbwym-wide{grid-column:1/-1}
+#wbwym-gallery .wbwym-thumbs{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+#wbwym-gallery .wbwym-thumbs li{position:relative;width:110px;margin:0;cursor:move}
+#wbwym-gallery .wbwym-thumbs img{display:block;width:110px;height:82px;object-fit:cover;border-radius:6px}
+#wbwym-gallery .wbwym-thumbs button{min-width:30px;margin:4px 4px 0 0;padding:0 8px}
+.wbwym-files{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 0}
+.wbwym-files a{display:block;width:120px;font-size:12px;overflow-wrap:anywhere}
+.wbwym-files img,.wbwym-doc{display:grid;place-items:center;width:120px;height:90px;object-fit:cover;border-radius:6px;background:#f0f0f1;font-weight:700}
+.column-wbwym_picture{width:92px}
+.column-wbwym_picture img{width:80px;height:60px;object-fit:cover;border-radius:6px}
+.column-wbwym_picture .dashicons{width:80px;height:60px;border-radius:6px;background:#f0f0f1;color:#787c82;font-size:30px;line-height:60px;text-align:center}
+.wbwym-state{display:inline-block;padding:2px 9px;border-radius:99px;background:#f0f0f1;color:#3c434a;font-size:12px;font-weight:600}
+.wbwym-state.is-new,.wbwym-state.is-pending{background:#fff3cd;color:#664d03}
+.wbwym-state.is-approved,.wbwym-state.is-available,.wbwym-state.is-won,.wbwym-state.is-done{background:#d1e7dd;color:#0a3622}
+.wbwym-state.is-rejected,.wbwym-state.is-cancelled,.wbwym-state.is-sold,.wbwym-state.is-lost{background:#f8d7da;color:#58151c}
+.wbwym-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:18px;margin:16px 0 24px}
+.wbwym-panel{padding:6px 22px 18px;border:1px solid #c3c4c7;border-radius:10px;background:#fff}
+.wbwym-report ul{margin:0 0 10px 18px;max-height:260px;overflow:auto;list-style:disc}
+.wbwym-calendar{width:100%;border-collapse:collapse;background:#fff}
+.wbwym-calendar th,.wbwym-calendar td{padding:6px;border:1px solid #dcdcde;vertical-align:top;text-align:left}
+.wbwym-calendar td{width:14.28%;height:84px;font-size:12px}
+.wbwym-calendar td.is-off{background:#f6f7f7;color:#646970}
+.wbwym-calendar td a{display:block;margin:3px 0;padding:2px 6px;border-radius:4px;background:#f0f6fc;text-decoration:none;overflow-wrap:anywhere}
+.wbwym-calendar .is-today{box-shadow:inset 0 0 0 2px #7c2d12}
+.wbwym-days{border-collapse:collapse}.wbwym-days td,.wbwym-days th{padding:4px 10px 4px 0;text-align:left}

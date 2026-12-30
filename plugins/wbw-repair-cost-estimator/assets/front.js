@@ -86,6 +86,18 @@
 					return;
 				}
 				free();
+				if (r.stay) {
+					/* Made and escaped by the plugin on this website. */
+					var before = f.nextElementSibling, res = document.createElement('div');
+					if (before && before.classList.contains('wbwrc-html')) { before.remove(); }
+					say(f, r.message, 'good');
+					res.className = 'wbwrc-html';
+					res.innerHTML = r.html;
+					f.after(res);
+					run();
+					f.querySelector('.wbwrc-say:last-child').focus();
+					return;
+				}
 				var done = document.createElement('div');
 				done.className = 'wbwrc-say is-good';
 				done.setAttribute('role', 'status');

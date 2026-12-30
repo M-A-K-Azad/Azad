@@ -699,7 +699,7 @@ class WBWRC_Records {
 					} else {
 						$f     = $t['fields'][ $key ];
 						$v     = self::get( $id, $key );
-						$row[] = in_array( $f['type'], array( 'choice', 'post', 'user', 'check' ), true ) ? WBWRC_Kit::show( $f, $v ) : $v;
+						$row[] = in_array( $f['type'], array( 'choice', 'post', 'user', 'check' ), true ) || isset( $f['say'] ) ? WBWRC_Kit::show( $f, $v ) : $v;
 					}
 				}
 				if ( empty( $t['public'] ) ) {

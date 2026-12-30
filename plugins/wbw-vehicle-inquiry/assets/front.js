@@ -86,6 +86,18 @@
 					return;
 				}
 				free();
+				if (r.stay) {
+					/* Made and escaped by the plugin on this website. */
+					var before = f.nextElementSibling, res = document.createElement('div');
+					if (before && before.classList.contains('wbwld-html')) { before.remove(); }
+					say(f, r.message, 'good');
+					res.className = 'wbwld-html';
+					res.innerHTML = r.html;
+					f.after(res);
+					run();
+					f.querySelector('.wbwld-say:last-child').focus();
+					return;
+				}
 				var done = document.createElement('div');
 				done.className = 'wbwld-say is-good';
 				done.setAttribute('role', 'status');

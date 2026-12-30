@@ -1,0 +1,7 @@
+.wbwap-head{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin:0 0 16px}
+.wbwap .wbwap-head p{margin:0}
+.wbwap .wbwap-head .wbwap-price{font-size:30px}
+.wbwap .wbwap-head .wbwap-btn{margin:0}
+.wbwap .wbwap-by{margin:0;padding:12px 14px 14px;border:1px solid var(--line);border-radius:8px}
+.wbwap .wbwap-by legend{padding:0 6px;font-weight:600}
+.wbwap .wbwap-panel{margin-bottom:24px}

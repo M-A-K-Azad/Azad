@@ -1,0 +1,7 @@
+{"prefix":"WBWYM","name":"WBW Year Make Model Selector","title":"WBW Year Make Model Selector – Vehicle Filter for Parts Shops",
+"desc":"Visitors choose year, make, model, trim and engine and see the products that you listed for that vehicle. Works with WooCommerce, posts or pages.",
+"short":"Year, make, model, trim and engine drop-downs that show the products you listed for that vehicle.",
+"wptags":"year make model, auto parts, vehicle filter, woocommerce, automotive",
+"accent":"#7c2d12","modules":["records","fitment"],"tags":["wbw_ymm_selector"],"types":["wbwym_fit","wbwym_vehicle"],"sent":"nothing about your visitors",
+"off":"the selector and the vehicle question on product pages are hidden, and all vehicles and records are kept",
+"privacy":"The chosen vehicle is remembered only in the browser of the visitor (local storage, key wbw_vehicle) and is never saved on your website. To load the next drop-down and the answers, the browser asks your own website."}

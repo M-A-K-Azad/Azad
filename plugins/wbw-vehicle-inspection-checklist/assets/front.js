@@ -86,6 +86,18 @@
 					return;
 				}
 				free();
+				if (r.stay) {
+					/* Made and escaped by the plugin on this website. */
+					var before = f.nextElementSibling, res = document.createElement('div');
+					if (before && before.classList.contains('wbwip-html')) { before.remove(); }
+					say(f, r.message, 'good');
+					res.className = 'wbwip-html';
+					res.innerHTML = r.html;
+					f.after(res);
+					run();
+					f.querySelector('.wbwip-say:last-child').focus();
+					return;
+				}
 				var done = document.createElement('div');
 				done.className = 'wbwip-say is-good';
 				done.setAttribute('role', 'status');

@@ -77,12 +77,12 @@ class WBWMS_Kit {
 
 	/* ------------------------------------------------------------ settings that several plugins share */
 
-	public static function currency_fields( $symbol = '$' ) {
+	public static function currency_fields( $decimals = '0' ) {
 		return array(
 			'currency'     => array(
 				'type'    => 'text',
 				'label'   => __( 'Currency sign', 'wbw-vehicle-maintenance-schedule' ),
-				'default' => $symbol,
+				'default' => '$',
 				'max'     => 8,
 				'class'   => 'small-text',
 				'help'    => __( 'For example $, €, £, ৳ or AED.', 'wbw-vehicle-maintenance-schedule' ),
@@ -101,7 +101,7 @@ class WBWMS_Kit {
 			'decimals'     => array(
 				'type'    => 'choice',
 				'label'   => __( 'Decimals in prices', 'wbw-vehicle-maintenance-schedule' ),
-				'default' => '0',
+				'default' => $decimals,
 				'options' => array(
 					'0' => '0',
 					'2' => '2',
@@ -283,6 +283,9 @@ class WBWMS_Kit {
 				$c = sanitize_hex_color( $v );
 				return $c ? $c : $bad( __( 'Choose a colour.', 'wbw-vehicle-maintenance-schedule' ) );
 		}
+		if ( isset( $f['resolve'] ) ) {
+			return call_user_func( $f['resolve'], $v );
+		}
 		if ( ! empty( $f['upper'] ) ) {
 			$v = strtoupper( $v );
 		}
@@ -311,6 +314,9 @@ class WBWMS_Kit {
 		}
 		if ( '' === (string) $v ) {
 			return '';
+		}
+		if ( isset( $f['say'] ) ) {
+			return (string) call_user_func( $f['say'], $v );
 		}
 		switch ( $f['type'] ) {
 			case 'money':
@@ -385,7 +391,8 @@ class WBWMS_Kit {
 
 	/** Label, control, help and room for a message. Used in the dashboard and on the page. */
 	public static function field( $key, $f, $value = '', $group = 'wbwms', $wrong = '' ) {
-		$dom  = $group . '-' . $key . '-' . ( ++self::$ids );
+		$value = isset( $f['say'] ) && '' !== $value ? self::show( $f, $value ) : $value;
+		$dom   = $group . '-' . $key . '-' . ( ++self::$ids );
 		$name = $group . '[' . $key . ']';
 		$need = ! empty( $f['required'] );
 		$by   = array();
@@ -440,7 +447,7 @@ class WBWMS_Kit {
 			default:
 				$types   = array( 'date' => 'date', 'time' => 'time', 'email' => 'email', 'tel' => 'tel', 'url' => 'url' );
 				$auto    = array( 'email' => 'email', 'tel' => 'tel' );
-				$control = '<input type="' . ( isset( $types[ $f['type'] ] ) ? $types[ $f['type'] ] : 'text' ) . '"' . $attr . $n . ' value="' . esc_attr( $value ) . '"';
+				$control = '<input type="' . ( isset( $types[ $f['type'] ] ) ? $types[ $f['type'] ] : ( empty( $f['secret'] ) ? 'text' : 'password' ) ) . '"' . $attr . $n . ' value="' . esc_attr( $value ) . '"';
 				if ( in_array( $f['type'], array( 'number', 'money' ), true ) ) {
 					$control .= ' inputmode="decimal"';
 				} elseif ( in_array( $f['type'], array( 'whole', 'year' ), true ) ) {
@@ -453,7 +460,7 @@ class WBWMS_Kit {
 						$control .= ' ' . $edge . '="' . esc_attr( $f[ $edge ] ) . '"';
 					}
 				}
-				$control .= ' autocomplete="' . esc_attr( isset( $f['auto'] ) ? $f['auto'] : ( isset( $auto[ $f['type'] ] ) && ! is_admin() ? $auto[ $f['type'] ] : 'off' ) ) . '"';
+				$control .= ' autocomplete="' . esc_attr( isset( $f['auto'] ) ? $f['auto'] : ( isset( $auto[ $f['type'] ] ) && ! is_admin() ? $auto[ $f['type'] ] : ( empty( $f['secret'] ) ? 'off' : 'new-password' ) ) ) . '"';
 				if ( ! empty( $f['suggest'] ) ) {
 					$control .= ' list="' . esc_attr( $dom ) . '-l"';
 				}

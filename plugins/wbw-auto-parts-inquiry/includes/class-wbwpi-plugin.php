@@ -90,7 +90,7 @@ class WBWPI_Plugin {
 					'intro' => array( 'type' => 'area', 'label' => __( 'Text above the form', 'wbw-auto-parts-inquiry' ), 'default' => __( 'Tell us which part you need. We check price and availability and send you a quotation.', 'wbw-auto-parts-inquiry' ) ),
 					'hide'  => array( 'type' => 'checks', 'label' => __( 'Fields to leave out', 'wbw-auto-parts-inquiry' ), 'options' => array( 'oem' => __( 'OEM part number', 'wbw-auto-parts-inquiry' ), 'vin' => __( 'VIN', 'wbw-auto-parts-inquiry' ), 'message' => __( 'Additional requirements', 'wbw-auto-parts-inquiry' ), 'files' => __( 'Files', 'wbw-auto-parts-inquiry' ) ) ),
 					'phone' => array( 'type' => 'check', 'label' => __( 'Phone', 'wbw-auto-parts-inquiry' ), 'text' => __( 'Customers must enter a phone number', 'wbw-auto-parts-inquiry' ), 'default' => 0 ),
-				) + WBWPI_Kit::currency_fields(),
+				) + WBWPI_Kit::currency_fields( '2' ),
 			),
 			'mail'  => array(
 				'label'  => __( 'E-mail and privacy', 'wbw-auto-parts-inquiry' ),

@@ -90,7 +90,7 @@ class WBWQQ_Plugin {
 					'intro' => array( 'type' => 'area', 'label' => __( 'Text above the form', 'wbw-qq-slug' ), 'default' => __( 'Tell us which part you need. We check price and availability and send you a quotation.', 'wbw-qq-slug' ) ),
 					'hide'  => array( 'type' => 'checks', 'label' => __( 'Fields to leave out', 'wbw-qq-slug' ), 'options' => array( 'oem' => __( 'OEM part number', 'wbw-qq-slug' ), 'vin' => __( 'VIN', 'wbw-qq-slug' ), 'message' => __( 'Additional requirements', 'wbw-qq-slug' ), 'files' => __( 'Files', 'wbw-qq-slug' ) ) ),
 					'phone' => array( 'type' => 'check', 'label' => __( 'Phone', 'wbw-qq-slug' ), 'text' => __( 'Customers must enter a phone number', 'wbw-qq-slug' ), 'default' => 0 ),
-				) + WBWQQ_Kit::currency_fields(),
+				) + WBWQQ_Kit::currency_fields( '2' ),
 			),
 			'mail'  => array(
 				'label'  => __( 'E-mail and privacy', 'wbw-qq-slug' ),
