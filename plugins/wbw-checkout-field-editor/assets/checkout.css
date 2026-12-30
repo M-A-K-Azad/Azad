@@ -1,0 +1,57 @@
+/* Fields of WBW Checkout Field Editor. The theme styles inputs; this adds only what themes do not know. */
+.wbwcf-hide,.wbwcf-off{display:none!important}
+.wbwcf-row{box-sizing:border-box;margin-bottom:1.2em}
+.wbwcf-row *{box-sizing:border-box}
+.wbwcf-row.form-row-wide{clear:both;float:none;width:100%}
+.wbwcf-row .woocommerce-input-wrapper{display:block;width:100%}
+.wbwcf-row input.input-text,.wbwcf-row select,.wbwcf-row textarea{width:100%;max-width:100%}
+.wbwcf-row select{min-height:42px;padding:8px 10px}
+.wbwcf-row>label,.wbwcf-row .wbwcf-legend{display:block;margin-bottom:.4em}
+.wbwcf-classic{max-width:100%;margin-inline:auto!important}
+.wbwcf-row input[type=time],.wbwcf-row input[type=date]{min-height:40px}
+:where(.wbwcf-row input[type=time]){box-sizing:border-box;width:100%;padding:.6em .75em;border:1px solid #d1d5db;border-radius:3px;background:#fff;color:inherit;font:inherit}
+.wbwcf-file[data-token] i{display:none}
+.wbwcf-row .required{color:#b81c23;border:0;text-decoration:none}
+.wbwcf-row .optional{opacity:.75}
+.wbwcf-help{display:block;margin:.4em 0 0;font-size:.875em;opacity:.8}
+.wbwcf-price{font-weight:600;white-space:nowrap}
+.wbwcf-opts{display:flex;flex-direction:column;gap:8px}
+.woocommerce form .wbwcf-row .wbwcf-opt{display:flex;align-items:flex-start;gap:9px;margin:0;padding:0;font-weight:400;line-height:1.45;cursor:pointer}
+.woocommerce form .wbwcf-row .wbwcf-opt input{flex:none;width:18px;height:18px;margin:.12em 0 0;accent-color:var(--wbwcf-a)}
+.wbwcf-opts.is-pills{flex-flow:row wrap}
+.woocommerce form .wbwcf-row .is-pills .wbwcf-opt{position:relative;align-items:center;min-height:44px;padding:9px 16px;border:1px solid var(--wbwcf-l);border-radius:var(--wbwcf-r)}
+.woocommerce form .wbwcf-row .is-pills .wbwcf-opt input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.woocommerce form .wbwcf-row .is-pills .wbwcf-opt:has(input:checked){border-color:var(--wbwcf-a);box-shadow:inset 0 0 0 1px var(--wbwcf-a);background:color-mix(in srgb,var(--wbwcf-a) 9%,transparent)}
+.woocommerce form .wbwcf-row .is-pills .wbwcf-opt:has(input:focus-visible){outline:2px solid var(--wbwcf-a);outline-offset:2px}
+.wbwcf-row input[type=color]{display:block;width:72px;height:44px;padding:4px;border:1px solid var(--wbwcf-l);border-radius:var(--wbwcf-r);background:#fff;cursor:pointer}
+.wbwcf-files{display:block}
+.wbwcf-drop{position:relative;display:block;padding:20px 16px;border:2px dashed var(--wbwcf-l);border-radius:var(--wbwcf-r);text-align:center}
+.wbwcf-drop.is-over,.wbwcf-drop:hover{border-color:var(--wbwcf-a);background:color-mix(in srgb,var(--wbwcf-a) 7%,transparent)}
+.wbwcf-drop:focus-within{outline:2px solid var(--wbwcf-a);outline-offset:2px}
+.wbwcf-drop.is-full{display:none}
+.wbwcf-drop input[type=file]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.wbwcf-drop-t{display:block;font-weight:600}
+.wbwcf-drop small{display:block;margin-top:4px;font-size:.8125em;overflow-wrap:anywhere}
+.wbwcf-list{display:block}
+.wbwcf-file{position:relative;display:flex;align-items:center;gap:10px;margin-top:8px;padding:6px 6px 6px 14px;overflow:hidden;border:1px solid var(--wbwcf-l);border-radius:var(--wbwcf-r)}
+.wbwcf-file>span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wbwcf-file i{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--wbwcf-a);transition:width .2s}
+.wbwcf-row .wbwcf-x{flex:none;width:32px;height:32px;min-height:0;margin:0;padding:0;border:0;border-radius:6px;background:transparent;color:inherit;font-size:20px;line-height:1;cursor:pointer;box-shadow:none}
+.wbwcf-row .wbwcf-x:hover,.wbwcf-row .wbwcf-x:focus-visible{background:#b81c23;color:#fff}
+.wbwcf-err{display:block;margin-top:6px;color:#b81c23;font-size:.875em;font-weight:600}
+.wbwcf-bad input.input-text,.wbwcf-bad select,.wbwcf-bad textarea,.wbwcf-bad .wbwcf-drop{border-color:#b81c23!important}
+.wbwcf-heading{margin:.6em 0 0}
+.wbwcf-note>:last-child{margin-bottom:0}
+.wbwcf-section{clear:both;margin:0 0 2em}
+.wbwcf-fields:after,.woocommerce-billing-fields__field-wrapper:after,.woocommerce-shipping-fields__field-wrapper:after{content:"";display:table;clear:both}
+.wbwcf-fields .form-row-first,.wbwcf-fields .form-row-last{margin-left:0;margin-right:0}
+.wbwcf-fields .form-row-first{float:left;width:48%;clear:both}
+.wbwcf-fields .form-row-last{float:right;width:48%;clear:none}
+.rtl .wbwcf-fields .form-row-first{float:right}
+.rtl .wbwcf-fields .form-row-last{float:left}
+#order_review .wbwcf-section{padding-top:1.5em}
+.wbwcf-table th{width:40%;text-align:start}
+.wbwcf-table td{overflow-wrap:anywhere}
+@media (max-width:600px){.wbwcf-fields .form-row-first,.wbwcf-fields .form-row-last{float:none;width:100%}}
+.wbwcf-row:has(.checkout-inline-error-message) .wbwcf-err{display:none}
+.wbwcf-row .checkout-inline-error-message{margin:6px 0 0;color:#b81c23;font-size:.875em}
