@@ -84,6 +84,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Restaurant Opening Hours | 1.0.0 | `plugins/wbw-restaurant-opening-hours/` | `dist/wbw-restaurant-opening-hours.zip` | /wbw-restaurant-opening-hours-plugin/ |
 | WBW Restaurant Table Reservation | 1.0.0 | `plugins/wbw-restaurant-table-reservation/` | `dist/wbw-restaurant-table-reservation.zip` | /wbw-restaurant-table-reservation-plugin/ |
 | WBW Restaurant Food Ordering | 1.0.0 | `plugins/wbw-restaurant-food-ordering/` | `dist/wbw-restaurant-food-ordering.zip` | /wbw-restaurant-food-ordering-plugin/ |
+| WBW Restaurant QR Code Menu | 1.0.0 | `plugins/wbw-restaurant-qr-code-menu/` | `dist/wbw-restaurant-qr-code-menu.zip` | /wbw-restaurant-qr-code-menu-plugin/ |
 | WBW Variation Swatches for WooCommerce | 1.0.0 | `plugins/wbw-variation-swatches/` | `dist/wbw-variation-swatches.zip` | /wbw-variation-swatches-plugin/ |
 | WBW Wishlist for WooCommerce | 1.0.0 | `plugins/wbw-wishlist/` | `dist/wbw-wishlist.zip` | /wbw-wishlist-plugin/ |
 | WBW Quick View for WooCommerce | 1.0.0 | `plugins/wbw-quick-view/` | `dist/wbw-quick-view.zip` | /wbw-quick-view-plugin/ |
@@ -174,7 +175,7 @@ Built from the shared kit in `tools/auto-kit/` (`"category": "restaurant"` in co
 - [x] Restaurant Opening Hours: week, holidays, live "Open now" label
 - [x] Restaurant Table Reservation: tables, times, requests, reminders
 - [x] Restaurant Food Ordering: pickup and delivery orders, paid on the spot
-- [ ] Restaurant QR Code Menu: printed codes for each table (being built by session sharp-einstein-46wgal since 31 Dec 2026 07:41 UTC; next free item: Daily Specials)
+- [x] Restaurant QR Code Menu: printed codes for each table
 - [ ] Restaurant Daily Specials: dish of the day and weekly lunch plan
 - [ ] Restaurant Allergen Table: all dishes against all allergens, for printing
 - [ ] Restaurant Catering Inquiry: event, guests, budget, menu wishes
