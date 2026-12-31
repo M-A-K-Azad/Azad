@@ -1,0 +1,17 @@
+/* WBW Agent and Agency Manager – edit screens */
+.wbwag-intro{margin:4px 0 14px;color:#50575e}
+.wbwag-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px}
+.wbwag-field>label:first-child{display:block;font-weight:600;margin:0 0 5px}
+.wbwag-field .description{margin:4px 0 0}
+.wbwag-f-bool,.wbwag-f-user,.wbwag-f-agency{grid-column:span 1}
+.wbwag-field select{max-width:100%}
+.wbwag-switch{display:inline-flex;gap:6px;align-items:center}
+.wbwag-mini-list{margin:0}
+.wbwag-mini-list li{display:flex;justify-content:space-between;gap:8px;padding:4px 0;border-bottom:1px solid #f0f0f1}
+.wbwag-mini-list span{color:#787c82}
+.column-wbwag_photo{width:56px}
+.wbwag-col-photo{width:44px;height:44px;border-radius:12px;object-fit:cover;display:grid;place-items:center;background:#0e7c66;color:#fff;font-weight:700}
+.wbwag-yes{color:#12b76a;font-weight:800}
+.wbwag-muted{color:#a7aaad}
+.wbwag-quick{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 0}
+@media (max-width:782px){.wbwag-fields{grid-template-columns:1fr}}

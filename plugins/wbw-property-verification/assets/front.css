@@ -1,0 +1,48 @@
+/* WBW Property Verification – front */
+.wbwpv{--g:#0e7c66;max-width:860px}
+.wbwpv h3{margin:18px 0 10px}
+.wbwpv-card{border:1px solid #e5e9ef;border-radius:16px;padding:18px 20px;margin:0 0 16px;background:#fff;box-shadow:0 10px 30px -24px rgba(15,42,61,.5)}
+.wbwpv-card h3{margin-top:0}
+.wbwpv-msg{border-radius:12px;padding:12px 16px;margin:0 0 16px}.wbwpv-msg p{margin:0}.wbwpv-msg ul{margin:6px 0 0 18px}
+.wbwpv-msg.ok{background:#e8f7f1;color:#05603a}.wbwpv-msg.err{background:#fdecec;color:#912018}
+.wbwpv-btn{display:inline-block;border:0;border-radius:10px;padding:11px 20px;background:var(--g);color:#fff!important;font-weight:600;cursor:pointer;text-decoration:none}
+.wbwpv-btn:hover{filter:brightness(1.08)}
+.wbwpv-link{background:none;border:0;padding:0;color:#b42318;cursor:pointer;text-decoration:underline;font-size:13px}
+.wbwpv-inline{display:inline}
+.wbwpv-form label{display:block;margin:0 0 12px}
+.wbwpv-form label>span{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
+.wbwpv-form input[type=text],.wbwpv-form input[type=tel],.wbwpv-form select,.wbwpv-form textarea,.wbwpv-more textarea{width:100%;box-sizing:border-box;border:1px solid #d0d5dd;border-radius:10px;padding:10px 12px;font:inherit}
+.wbwpv-form small,.wbwpv-more small{display:block;color:#667085;font-size:12px;margin-top:4px}
+.wbwpv-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.wbwpv-types{border:0;padding:0;margin:0 0 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.wbwpv-types legend{font-weight:700;margin-bottom:8px}
+.wbwpv-type{display:flex!important;gap:10px;align-items:flex-start;border:1px solid #e5e9ef;border-radius:12px;padding:12px;cursor:pointer;margin:0!important}
+.wbwpv-type:has(input:checked){border-color:var(--g);background:#f1faf7}
+.wbwpv-type b{display:block}.wbwpv-type small{margin:2px 0 0}
+.wbwpv-consent{display:flex!important;gap:8px;align-items:flex-start;font-size:13px;color:#475467}
+.wbwpv-consent span{font-weight:400!important;display:inline!important}
+.wbwpv-row{margin-top:8px}
+.wbwpv-muted{color:#667085;font-size:13px}
+.wbwpv-app-h{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.wbwpv-app-h small{display:block;color:#667085;font-size:12px}
+.wbwpv-chip{display:inline-block;white-space:nowrap;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:#f2f4f7;color:#344054}
+.wbwpv-chip.s-pending{background:#fff4e5;color:#b54708}.wbwpv-chip.s-more{background:#eef4ff;color:#1849a9}
+.wbwpv-chip.s-approved{background:#e8f7f1;color:#05603a}.wbwpv-chip.s-rejected,.wbwpv-chip.s-revoked{background:#fdecec;color:#912018}
+.wbwpv-note{background:#f8fafc;border-left:3px solid var(--g);border-radius:8px;padding:10px 14px;margin:12px 0}.wbwpv-note p{margin:4px 0 0}
+.wbwpv-docs{list-style:none;margin:10px 0;padding:0}.wbwpv-docs li{padding:6px 0;border-bottom:1px dashed #eaecf0}
+.wbwpv-docs small{color:#667085}
+.wbwpv-more{margin-top:12px;padding-top:12px;border-top:1px solid #eaecf0}
+.wbwpv-more label{display:block;font-weight:600;margin-bottom:6px}
+.wbwpv-checks{list-style:none;margin:6px 0;padding:0}
+.wbwpv-checks li{position:relative;padding-left:22px;margin:0 0 5px}
+.wbwpv-checks li::before{content:"✓";position:absolute;left:0;color:var(--g);font-weight:800}
+.wbwpv-badge{display:inline-block;position:relative;vertical-align:middle}
+.wbwpv-badge summary{list-style:none;display:inline-flex;align-items:center;gap:5px;cursor:pointer;padding:4px 10px;border-radius:99px;background:#e8f7f1;color:#05603a;font-size:13px;font-weight:700}
+.wbwpv-badge summary::-webkit-details-marker{display:none}
+.wbwpv-pop{position:absolute;z-index:30;left:0;top:calc(100% + 6px);width:300px;background:#fff;border:1px solid #e5e9ef;border-radius:12px;padding:12px 14px;box-shadow:0 18px 40px -18px rgba(0,0,0,.35);font-size:13px}
+.wbwpv-pop-t{font-weight:700;margin:0 0 4px}
+.wbwpv-disc{font-size:12px;color:#667085;margin:10px 0 0;line-height:1.5}
+.wbwpv-box{border:1px solid #cfe9df;background:linear-gradient(180deg,#f5fbf8,#fff);border-radius:16px;padding:16px 18px;margin:22px 0}
+.wbwpv-box h3{display:flex;align-items:center;gap:8px;margin:0 0 10px;color:#05603a;font-size:17px}
+.wbwpv-box-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+@media (max-width:640px){.wbwpv-grid{grid-template-columns:1fr}.wbwpv-pop{width:260px}}

@@ -1,0 +1,23 @@
+.wbwlm{max-width:620px;margin:0 auto 2rem;font-size:1rem}
+.wbwlm-form{display:flex;flex-direction:column;gap:.45rem;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:1.5rem;box-shadow:0 10px 30px rgba(15,23,42,.06)}
+.wbwlm-form label{font-weight:600;color:#0f172a;margin-top:.6rem}
+.wbwlm-form label.wbwlm-check{font-weight:400;display:flex;gap:.5rem;align-items:flex-start;color:#334155}
+.wbwlm-form input[type=url],.wbwlm-form input[type=email],.wbwlm-form input[type=search],.wbwlm-form select{width:100%;box-sizing:border-box;padding:.7rem .85rem;border:1px solid #cbd5e1;border-radius:10px;font:inherit;background:#fff;color:#0f172a}
+.wbwlm-form input:focus,.wbwlm-form select:focus{outline:2px solid #2563eb;outline-offset:1px;border-color:#2563eb}
+.wbwlm-picker{display:flex;flex-direction:column;gap:.4rem}
+.wbwlm-search{padding-left:2.4rem!important;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' viewBox='0 0 24 24'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat .8rem center!important}
+.wbwlm-picker.is-open select{padding:.3rem;border-color:#2563eb}
+.wbwlm-picker.is-open select option{padding:.35rem .5rem;border-radius:6px}
+.wbwlm-noresults{margin:0;color:#b91c1c;font-size:.9rem}
+.wbwlm-form button[type=submit]{margin-top:1rem;padding:.85rem 1.2rem;border:0;border-radius:10px;background:linear-gradient(135deg,#2563eb,#1e40af);color:#fff;font-weight:700;font-size:1.05rem;cursor:pointer}
+.wbwlm-form button[type=submit]:hover{filter:brightness(1.08)}
+.wbwlm-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.wbwlm-small{font-size:.85rem;color:#64748b;margin-top:.8rem}
+.wbwlm-msg{border-radius:14px;padding:1rem 1.25rem;margin-bottom:1rem}
+.wbwlm-msg--error{background:#fef2f2;border:1px solid #fecaca;color:#991b1b}
+.wbwlm-msg--ok{background:#f0fdf4;border:1px solid #bbf7d0;color:#14532d}
+.wbwlm-ok-title{font-weight:700;font-size:1.15rem;margin:0 0 .5rem}
+.wbwlm-key{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.25rem 0 .5rem}
+.wbwlm-key code{font-size:1.1rem;background:#fff;border:1px dashed #16a34a;border-radius:8px;padding:.5rem .75rem;letter-spacing:.04em;word-break:break-all}
+.wbwlm-copy{border:0;border-radius:8px;background:#16a34a;color:#fff;padding:.5rem .9rem;font-weight:600;cursor:pointer}
+@media (max-width:600px){.wbwlm-form{padding:1.1rem}}

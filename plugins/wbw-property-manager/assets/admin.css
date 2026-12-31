@@ -1,0 +1,33 @@
+/* WBW Property Manager – editor box and list table. */
+.wbwpm-box{display:flex;margin:-6px -12px -12px;min-height:320px}
+.wbwpm-box-tabs{flex:none;width:190px;background:#f6f8f7;border-right:1px solid #e3e7ec;padding:8px 0}
+.wbwpm-box-tabs a{display:flex;align-items:center;gap:8px;padding:11px 16px;color:#3c434a;text-decoration:none;font-weight:600;border-left:3px solid transparent}
+.wbwpm-box-tabs a .dashicons{color:#8a9099}
+.wbwpm-box-tabs a:hover{color:#0e7c66}
+.wbwpm-box-tabs a.is-active{background:#fff;color:#0e7c66;border-left-color:#0e7c66}
+.wbwpm-box-tabs a.is-active .dashicons{color:#0e7c66}
+.wbwpm-box-tabs a:focus{box-shadow:none}
+.wbwpm-box-body{flex:1;padding:16px 20px;min-width:0}
+.wbwpm-box-panel{display:none}.wbwpm-box-panel.is-active{display:block}
+.wbwpm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px 18px}
+.wbwpm-full{grid-column:1/-1}
+.wbwpm-field label{display:block;font-weight:600;margin:0 0 5px}
+.wbwpm-field input[type=text],.wbwpm-field input[type=number],.wbwpm-field input[type=url],.wbwpm-field input[type=email],.wbwpm-field input[type=date],.wbwpm-field select,.wbwpm-field textarea{width:100%;max-width:100%;border-radius:8px;border-color:#c9d1d9}
+.wbwpm-field .description{margin:4px 0 0;font-size:12px}
+.wbwpm-switch{display:flex!important;align-items:center;gap:8px;padding:10px 12px;border:1px solid #e3e7ec;border-radius:10px;background:#fbfdfc;font-weight:600}
+.wbwpm-thumbs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;padding:0;list-style:none}
+.wbwpm-thumbs li{position:relative;width:84px;height:84px;border-radius:10px;overflow:hidden;background:#eef1f4;cursor:move;margin:0}
+.wbwpm-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.wbwpm-single .wbwpm-thumbs li{cursor:default}
+.wbwpm-file{position:absolute;inset:auto 0 0 0;background:rgba(0,0,0,.6);color:#fff;font-size:10px;padding:2px 4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wbwpm-x{position:absolute;top:4px;right:4px;width:22px;height:22px;border:0;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;cursor:pointer;line-height:20px;font-size:15px;padding:0}
+.wbwpm-x:hover{background:#d63638}
+.column-wbwpm_thumb{width:64px}.column-wbwpm_thumb img{border-radius:8px;width:56px;height:56px;object-fit:cover}
+.wbwpm-noimg{font-size:30px;width:56px;height:56px;line-height:56px;text-align:center;color:#c3c4c7;background:#f0f0f1;border-radius:8px}
+.column-wbwpm_featured{width:34px}.column-wbwpm_views{width:60px}.column-wbwpm_code{width:90px}
+.wbwpm-star{color:#c3c4c7;text-decoration:none}.wbwpm-star.is-on{color:#f0b429}
+.wbwpm-tag{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;background:#eef7f4;color:#0e7c66}
+.wbwpm-tag-sold,.wbwpm-tag-rented{background:#fde8e8;color:#b42318}
+.wbwpm-tag-pending{background:#fff4e5;color:#b25e09}
+.wbwpm-tag-under-construction{background:#eef2ff;color:#3538cd}
+@media (max-width:782px){.wbwpm-box{flex-direction:column}.wbwpm-box-tabs{width:auto;display:flex;flex-wrap:wrap;border-right:0;border-bottom:1px solid #e3e7ec}}

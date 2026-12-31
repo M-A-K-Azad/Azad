@@ -1,0 +1,48 @@
+/* WBW Real Estate Core – admin */
+.wbwcore-lead{font-size:14px;max-width:820px;color:#3c434a}
+.wbwcore-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 18px}
+.wbwcore-tiles>div{position:relative;background:#fff;border:1px solid #dcdcde;border-radius:14px;padding:16px 18px;overflow:hidden}
+.wbwcore-tiles strong{display:block;font-size:30px;line-height:1.15}
+.wbwcore-tiles small{font-size:16px;color:#8c8f94;font-weight:500}
+.wbwcore-tiles span{color:#50575e}
+.wbwcore-tiles i{position:absolute;left:0;bottom:0;height:4px;width:var(--p);background:linear-gradient(90deg,#0e7c66,#34c38f)}
+.wbwcore-tiles .is-warn{border-color:#f0c33c;background:#fffbea}
+.wbwcore-tiles .is-ok{border-color:#7ad03a;background:#f3fbec}
+.wbwcore-problems{margin:0 0 18px;padding:0;list-style:none}
+.wbwcore-problems li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 14px;margin:0 0 6px;border-radius:10px;border-left:4px solid #dba617;background:#fff8e5}
+.wbwcore-problems li.is-error{border-color:#d63638;background:#fcf0f1}
+.wbwcore-problems a{white-space:nowrap;font-weight:600}
+.wbwcore-filter{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.wbwcore-filter input[type=search]{min-width:280px;border-radius:99px;padding:6px 14px}
+.wbwcore-group{margin:22px 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#50575e}
+.wbwcore-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.wbwcore-card{display:flex;flex-direction:column;background:#fff;border:1px solid #dcdcde;border-radius:14px;padding:14px 16px;border-top:4px solid #c3c4c7}
+.wbwcore-card.is-on{border-top-color:#0e7c66}
+.wbwcore-card.is-nokey{border-top-color:#d63638}
+.wbwcore-card.is-off{border-top-color:#dba617}
+.wbwcore-card.is-none{background:#fafafa;border-style:dashed;border-top-style:solid}
+.wbwcore-card-h{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.wbwcore-card-h strong{font-size:14px;line-height:1.35}
+.wbwcore-state{flex:none;font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;background:#f0f0f1;color:#50575e;white-space:nowrap}
+.is-on .wbwcore-state{background:#e7f6ef;color:#0e7c66}
+.is-nokey .wbwcore-state{background:#fcf0f1;color:#b32d2e}
+.is-off .wbwcore-state{background:#fcf3dc;color:#8a6100}
+.wbwcore-card p{margin:6px 0 8px;color:#50575e;flex:1}
+.wbwcore-meta{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.wbwcore-meta span{font-size:12px;padding:1px 8px;border-radius:6px;background:#f6f7f7;color:#3c434a}
+.wbwcore-meta .is-soon{background:#fcf3dc;color:#8a6100}
+.wbwcore-links{display:flex;gap:14px}
+.wbwcore-links a{font-weight:600;text-decoration:none}
+.wbwcore-clear{margin-left:6px;color:#b32d2e}
+.wbwcore-test{margin:6px 0 20px;padding:12px 14px;background:#f6f7f7;border-radius:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.wbwcore-ok{color:#008a20;font-weight:600}
+.wbwcore-fail{color:#d63638;font-weight:600}
+.wbwcore-preview{display:flex;gap:16px;align-items:center;margin:10px 0}
+.wbwcore-preview>span{color:#8c8f94;writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+.wbwcore-pcard{width:240px;background:#fff;border:1px solid #dcdcde;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;gap:4px;padding-bottom:14px}
+.wbwcore-pimg{height:120px;background:linear-gradient(135deg,var(--c),#0f2a3d)}
+.wbwcore-pcard b{color:var(--c);font-size:17px;padding:6px 14px 0}
+.wbwcore-pcard em{font-style:normal;padding:0 14px;font-weight:600}
+.wbwcore-pcard button{margin:8px 14px 0;border:0;border-radius:var(--r);background:var(--c);color:#fff;padding:9px;font-weight:600;cursor:pointer}
+#wbwcore-report{font-size:12px}
+@media (max-width:960px){.wbwcore-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -1,0 +1,23 @@
+/* WBW Property Locations – admin */
+.wbwloc-imgfield{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.wbwloc-imgprev img{display:block;width:160px;height:96px;object-fit:cover;border-radius:8px;border:1px solid #dcdcde}
+.wbwloc-ll input[type=text]{width:12em;max-width:45%}
+.column-wbwloc_img{width:62px}
+.wbwloc-thumb{display:block;width:48px;height:36px;object-fit:cover;border-radius:6px;background:#e7f2ef}
+.wbwloc-thumb.none{background:repeating-linear-gradient(45deg,#f0f0f1,#f0f0f1 6px,#e5e5e5 6px,#e5e5e5 12px)}
+.column-wbwloc_level,.column-wbwloc_total{width:120px}
+.wbwloc-sep h2{margin:24px 0 4px}
+.wbwloc-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 18px}
+.wbwloc-tiles>div{background:#fff;border:1px solid #dcdcde;border-radius:12px;padding:14px 16px}
+.wbwloc-tiles strong{display:block;font-size:26px;line-height:1.2}
+.wbwloc-tiles span{color:#50575e}
+.wbwloc-tiles .warn-1{border-color:#f0c33c;background:#fffbea}
+.wbwloc-tree-t td{vertical-align:middle}
+.wbwloc-branch{color:#a7aaad}
+.wbwloc-yes{color:#008a20;font-weight:700}
+.wbwloc-no{color:#a7aaad}
+.wbwloc-labels label{display:flex;align-items:center;gap:8px;margin:0 0 6px}
+.wbwloc-labels label span{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#e7f2ef;color:#0e7c66;font-weight:700}
+.wbwloc-labels input{width:22em;max-width:100%}
+.wbwloc-created{max-height:220px;overflow:auto;columns:2}
+.wbwloc-err{color:#b32d2e}

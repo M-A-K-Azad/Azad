@@ -1,0 +1,26 @@
+Tutorial
+
+The last two plugins of the free WBW real estate suite are here: Property Locations and Real Estate Core.
+First, get a free key for each plugin on Web Builder WordPress dot com, and paste it under Settings, WBW Licenses.
+Property Locations gives every area its own page, with a photo, an introduction, its properties and a map.
+Add a whole city in one go, one location per line. Twenty popular areas of Dhaka come ready, with map positions.
+The Overview tab counts the properties in each area, and shows what is missing, like a photo or a map position.
+Create a Locations page in one click, with popular areas and a directory that searches as you type.
+Edit any location to add a photo, a short tagline and its map position, and show it in popular locations.
+On phones, location cards show two to a row, so every area is easy to find.
+Real Estate Core is one dashboard for all thirty plugins: what is active, key days left, versions and tutorials.
+Connect once: sender email and SMTP, SMS, WhatsApp, map keys, payments, Google Analytics, Meta Pixel and AI.
+Give every WBW plugin one brand colour, corner roundness and font, with a live preview.
+Send email and SMS alerts, test them, and read a log of the last fifty messages.
+Give staff the Real Estate Manager role, and copy the system report when you need support.
+Developers get functions, hooks and an add-on registry, and keys are never sent to the browser.
+All thirty real estate plugins are free. Download them, with step-by-step tutorials, at Web Builder WordPress dot com.
+
+Short
+
+Every area of your city can have its own page. And it's free.
+Property Locations adds photos, homes and a map for each area.
+Add a whole city in one click.
+Real Estate Core puts all thirty plugins on one dashboard.
+One brand colour, plus email, SMS and WhatsApp, set up once.
+All free at Web Builder WordPress dot com. Link in bio.

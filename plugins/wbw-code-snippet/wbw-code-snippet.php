@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Code Snippet – Syntax Highlighter with Copy Button
  * Plugin URI:        https://webbuilderwordpress.com/wbw-code-snippet-plugin/
  * Description:       Beautiful syntax-highlighted code for WordPress. Gutenberg block, Elementor widget and shortcode with 9 themes, 25 languages, line numbers, line highlighting, window style and a one-click copy button. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWCS_VERSION', '1.0.0' );
+define( 'WBWCS_VERSION', '1.1.0' );
 define( 'WBWCS_SLUG', 'wbw-code-snippet' );
 define( 'WBWCS_FILE', __FILE__ );
 define( 'WBWCS_DIR', plugin_dir_path( __FILE__ ) );
@@ -41,7 +41,7 @@ WBW_License_Client::register(
 );
 
 /**
- * True while the free WBW key is active (or inside its grace period).
+ * True while the WBW license key is valid.
  * Without it, snippets still show on the site as plain, readable code;
  * the themes, highlighting, line numbers and copy button pause.
  */

@@ -1,0 +1,84 @@
+/* WBW Car Depreciation Calculator. Everything is scoped to .wbwcd; the layout follows the space it gets, not the screen. */
+.wbwcd{container-type:inline-size;margin:0 0 28px;color:var(--wbwcd-t)}
+.wbwcd,.wbwcd *,.wbwcd *::before{box-sizing:border-box}
+.wbwcd [hidden]{display:none!important}
+.wbwcd-card{--line:color-mix(in srgb,var(--wbwcd-t) 16%,var(--wbwcd-bg));--soft:color-mix(in srgb,var(--wbwcd-t) 72%,var(--wbwcd-bg));--field:color-mix(in srgb,var(--wbwcd-t) 45%,var(--wbwcd-bg));padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--wbwcd-bg);font-size:16px;line-height:1.45}
+.wbwcd-head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin:0 0 20px}
+.wbwcd .wbwcd-title{margin:0;padding:0;font-size:22px;line-height:1.2;font-weight:700;color:inherit}
+.wbwcd-currency{display:flex;min-width:0;max-width:100%;align-items:center;gap:8px;font-size:14px}
+.wbwcd .wbwcd-currency label{margin:0;color:var(--soft);font-weight:500}
+.wbwcd .wbwcd-currency select{flex:0 1 190px;width:auto;min-width:0;appearance:auto;max-width:190px;height:44px;margin:0;padding:0 8px;border:1px solid var(--field);border-radius:10px;background:var(--wbwcd-bg);color:inherit;font:inherit}
+.wbwcd-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wbwcd-field{margin:0 0 16px}
+.wbwcd .wbwcd-field>label{display:block;margin:0 0 6px;color:inherit;font-size:15px;font-weight:600}
+.wbwcd-input{display:flex;align-items:stretch;height:48px;border:1px solid var(--field);border-radius:10px;background:var(--wbwcd-bg);overflow:hidden}
+.wbwcd-input:focus-within{border-color:var(--wbwcd-a);box-shadow:0 0 0 2px var(--wbwcd-a)}
+.wbwcd-input:has([aria-invalid]){border-color:#b42318}
+.wbwcd .wbwcd-input input{flex:1;min-width:0;width:auto;height:100%;margin:0;padding:0 12px;border:0;border-radius:0;outline:0;box-shadow:none;background:transparent;color:inherit;font:inherit;font-size:17px;font-variant-numeric:tabular-nums}
+.wbwcd-unit{display:grid;place-items:center;padding:0 0 0 12px;color:var(--soft)}
+.wbwcd .wbwcd-input input+.wbwcd-unit{padding:0 14px 0 0}
+.wbwcd .wbwcd-input select{flex:none;appearance:auto;width:auto;height:100%;margin:0;padding:0 8px;border:0;border-left:1px solid var(--line);border-radius:0;outline:0;box-shadow:none;background:color-mix(in srgb,var(--wbwcd-t) 5%,var(--wbwcd-bg));color:inherit;font:inherit;font-size:15px}
+.wbwcd .wbwcd-input select:focus-visible{outline:2px solid var(--wbwcd-a);outline-offset:-3px}
+.wbwcd .wbwcd-err{margin:6px 0 0;padding:4px 8px;border-radius:6px;background:#fef3f2;color:#b42318;font-size:14px}
+.wbwcd .wbwcd-input.is-pick select{flex:1;min-width:0;border:0;background:transparent;font-size:16px}
+.wbwcd-rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:0 12px}
+.wbwcd-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(190px,50% - 7px),1fr));gap:0 14px;align-items:start}
+.wbwcd-actions,.wbwcd-tools{display:flex;flex-wrap:wrap;gap:10px}
+.wbwcd .wbwcd-btn{min-height:46px;margin:0;padding:0 20px;border:1px solid var(--wbwcd-a);border-radius:10px;background:var(--wbwcd-a);color:var(--wbwcd-ai);font:inherit;font-weight:600;line-height:1.2;text-transform:none;letter-spacing:normal;box-shadow:none;cursor:pointer}
+.wbwcd .wbwcd-btn:hover{filter:brightness(.92)}
+.wbwcd .wbwcd-btn.is-quiet{border-color:var(--field);background:var(--wbwcd-bg);color:inherit}
+.wbwcd .wbwcd-btn:focus-visible,.wbwcd-out:focus-visible,.wbwcd .wbwcd-currency select:focus-visible{outline:2px solid var(--wbwcd-a);outline-offset:2px}
+.wbwcd .wbwcd-btn:disabled{opacity:.5;cursor:not-allowed}
+.wbwcd-actions .wbwcd-btn:first-child{flex:1}
+.wbwcd-out{align-self:start;padding:14px;border-radius:14px;background:color-mix(in srgb,var(--wbwcd-a) 7%,var(--wbwcd-bg))}
+.wbwcd-out:focus{outline:0}
+.wbwcd-main-cost{padding:20px;border-radius:12px;background:var(--wbwcd-a);color:var(--wbwcd-ai);text-align:center}
+.wbwcd-main-cost span{display:block;min-height:1.45em;font-size:15px}
+.wbwcd-main-cost strong{display:block;font-size:clamp(28px,11cqi,46px);line-height:1.15;font-weight:750;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wbwcd .wbwcd-warn{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:#fff4e5;color:#7a2e0e;font-size:14px}
+.wbwcd .wbwcd-session{margin:12px 0 0;padding:10px 12px;border:1px solid var(--line);border-left:4px solid var(--wbwcd-a);border-radius:8px;background:var(--wbwcd-bg);font-size:15px}
+.wbwcd .wbwcd-form fieldset{min-width:0;margin:0 0 18px;padding:14px 14px 0;border:1px solid var(--line);border-top:4px solid var(--wbwcd-a);border-radius:12px;background:transparent}
+.wbwcd .wbwcd-form legend{float:left;width:100%;margin:0 0 12px;padding:0;border:0;color:inherit;font-size:17px;line-height:1.3;font-weight:700}
+.wbwcd-form legend+*{clear:both}
+.wbwcd-key{display:inline-block;width:18px;height:4px;margin:0 7px 0 0;border-radius:2px;background:var(--wbwcd-a);vertical-align:middle}
+.wbwcd-key.is-past{background:repeating-linear-gradient(90deg,var(--wbwcd-a) 0 5px,transparent 5px 8px)}
+.wbwcd-table{margin-top:12px;overflow-x:auto}
+.wbwcd .wbwcd-table table{width:100%;margin:0;border:0;border-collapse:collapse;background:transparent;font-size:15px;font-variant-numeric:tabular-nums}
+.wbwcd .wbwcd-table th,.wbwcd .wbwcd-table td{padding:9px 0 9px 12px;border:0;border-bottom:1px solid var(--line);background:transparent;color:inherit;text-align:right;font-weight:400}
+.wbwcd .wbwcd-table tr>:first-child{padding-left:0;text-align:left}
+.wbwcd .wbwcd-table td,.wbwcd .wbwcd-table thead th{white-space:nowrap}
+.wbwcd .wbwcd-table thead>tr>*{color:var(--soft);font-size:14px;vertical-align:bottom}
+.wbwcd .wbwcd-table tbody tr:last-child>*{border-bottom:0}
+.wbwcd .wbwcd-table [data-row=now]>*,.wbwcd .wbwcd-table [data-row=total]>*,.wbwcd .wbwcd-table [data-o=years] tbody td:nth-child(2){font-weight:700}
+.wbwcd .wbwcd-form fieldset .wbwcd-sub{margin:-6px 0 14px}
+.wbwcd-more{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.wbwcd.is-empty .wbwcd-more{display:none}
+.wbwcd-more-head{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between;margin:0 0 10px}
+.wbwcd .wbwcd-more h4{margin:0;padding:0;color:inherit;font-size:18px;line-height:1.3;font-weight:700}
+.wbwcd .wbwcd-legend{display:flex;gap:18px;margin:0;font-size:14px}
+.wbwcd .wbwcd-sub{margin:4px 0 0;color:var(--soft);font-size:14px}
+.wbwcd-plot{position:relative;min-height:240px;border-radius:8px;touch-action:pan-y}
+.wbwcd-plot:focus-visible{outline:2px solid var(--wbwcd-a);outline-offset:4px}
+.wbwcd-plot svg{display:block;width:100%;max-width:none;height:auto;overflow:visible}
+.wbwcd-plot text{fill:var(--soft);font-family:inherit;font-size:13px;font-weight:400}
+.wbwcd-plot text.is-strong{fill:var(--wbwcd-t);font-weight:600;paint-order:stroke;stroke:var(--wbwcd-bg);stroke-width:4px;stroke-linejoin:round}
+.wbwcd-tip{position:absolute;top:0;left:0;z-index:2;min-width:150px;padding:10px 12px;border:1px solid var(--field);border-radius:10px;background:var(--wbwcd-bg);box-shadow:0 6px 20px rgba(0,0,0,.16);font-size:14px;pointer-events:none}
+.wbwcd-tip b{display:block;margin-bottom:4px;font-weight:600;color:var(--soft)}
+.wbwcd-tip span{display:flex;gap:4px;align-items:center;white-space:nowrap}
+.wbwcd-tip strong{margin-left:auto;padding-left:14px;font-variant-numeric:tabular-nums}
+.wbwcd-tools{margin-top:20px}
+.wbwcd .wbwcd-note{margin:18px 0 0;font-size:14px;color:var(--soft)}
+.wbwcd-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@container (max-width:419px){
+	.wbwcd-card{padding:14px}
+	.wbwcd-out{padding:10px}
+	.wbwcd .wbwcd-table table,.wbwcd .wbwcd-table thead>tr>*{font-size:13px}
+	.wbwcd .wbwcd-table th,.wbwcd .wbwcd-table td{padding-left:5px}
+	.wbwcd .wbwcd-table thead th{white-space:normal}
+	.wbwcd-tools .wbwcd-btn{flex:1 1 100%}
+}
+@container (min-width:680px){
+	.wbwcd-card{padding:28px}
+	.wbwcd-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+	.wbwcd-out{padding:18px}
+}

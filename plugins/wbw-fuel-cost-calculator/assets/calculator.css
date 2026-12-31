@@ -1,0 +1,65 @@
+/* WBW Fuel Cost Calculator. Everything is scoped to .wbwfc; the layout follows the space it gets, not the screen. */
+.wbwfc{container-type:inline-size;margin:0 0 28px;color:var(--wbwfc-t)}
+.wbwfc,.wbwfc *,.wbwfc *::before{box-sizing:border-box}
+.wbwfc [hidden]{display:none!important}
+.wbwfc-card{--line:color-mix(in srgb,var(--wbwfc-t) 16%,var(--wbwfc-bg));--soft:color-mix(in srgb,var(--wbwfc-t) 72%,var(--wbwfc-bg));--field:color-mix(in srgb,var(--wbwfc-t) 45%,var(--wbwfc-bg));padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--wbwfc-bg);font-size:16px;line-height:1.45}
+.wbwfc-head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin:0 0 20px}
+.wbwfc .wbwfc-title{margin:0;padding:0;font-size:22px;line-height:1.2;font-weight:700;color:inherit}
+.wbwfc-currency{display:flex;min-width:0;max-width:100%;align-items:center;gap:8px;font-size:14px}
+.wbwfc .wbwfc-currency label{margin:0;color:var(--soft);font-weight:500}
+.wbwfc .wbwfc-currency select{flex:0 1 190px;width:auto;min-width:0;appearance:auto;max-width:190px;height:44px;margin:0;padding:0 8px;border:1px solid var(--field);border-radius:10px;background:var(--wbwfc-bg);color:inherit;font:inherit}
+.wbwfc-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wbwfc-field{margin:0 0 16px}
+.wbwfc .wbwfc-field>label{display:block;margin:0 0 6px;color:inherit;font-size:15px;font-weight:600}
+.wbwfc-input{display:flex;align-items:stretch;height:48px;border:1px solid var(--field);border-radius:10px;background:var(--wbwfc-bg);overflow:hidden}
+.wbwfc-input:focus-within{border-color:var(--wbwfc-a);box-shadow:0 0 0 2px var(--wbwfc-a)}
+.wbwfc-input:has([aria-invalid]){border-color:#b42318}
+.wbwfc .wbwfc-input input{flex:1;min-width:0;width:auto;height:100%;margin:0;padding:0 12px;border:0;border-radius:0;outline:0;box-shadow:none;background:transparent;color:inherit;font:inherit;font-size:17px;font-variant-numeric:tabular-nums}
+.wbwfc-unit{display:grid;place-items:center;padding:0 0 0 12px;color:var(--soft)}
+.wbwfc .wbwfc-input input+.wbwfc-unit{padding:0 14px 0 0}
+.wbwfc .wbwfc-input select{flex:none;appearance:auto;width:auto;height:100%;margin:0;padding:0 8px;border:0;border-left:1px solid var(--line);border-radius:0;outline:0;box-shadow:none;background:color-mix(in srgb,var(--wbwfc-t) 5%,var(--wbwfc-bg));color:inherit;font:inherit;font-size:15px}
+.wbwfc .wbwfc-input select:focus-visible{outline:2px solid var(--wbwfc-a);outline-offset:-3px}
+.wbwfc .wbwfc-err{margin:6px 0 0;padding:4px 8px;border-radius:6px;background:#fef3f2;color:#b42318;font-size:14px}
+.wbwfc .wbwfc-input.is-pick select{flex:1;min-width:0;width:100%;max-width:none;padding:0 10px;border:0;background:transparent;font-size:17px}
+.wbwfc .wbwfc-input select:disabled{opacity:1;appearance:none}
+.wbwfc-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0 14px;align-items:end}
+.wbwfc-actions,.wbwfc-tools{display:flex;flex-wrap:wrap;gap:10px}
+.wbwfc .wbwfc-btn{min-height:46px;margin:0;padding:0 20px;border:1px solid var(--wbwfc-a);border-radius:10px;background:var(--wbwfc-a);color:var(--wbwfc-ai);font:inherit;font-weight:600;line-height:1.2;text-transform:none;letter-spacing:normal;box-shadow:none;cursor:pointer}
+.wbwfc .wbwfc-btn:hover{filter:brightness(.92)}
+.wbwfc .wbwfc-btn.is-quiet{border-color:var(--field);background:var(--wbwfc-bg);color:inherit}
+.wbwfc .wbwfc-btn:focus-visible,.wbwfc-out:focus-visible,.wbwfc .wbwfc-currency select:focus-visible{outline:2px solid var(--wbwfc-a);outline-offset:2px}
+.wbwfc .wbwfc-btn:disabled{opacity:.5;cursor:not-allowed}
+.wbwfc-actions .wbwfc-btn:first-child{flex:1}
+.wbwfc-out{align-self:start;padding:14px;border-radius:14px;background:color-mix(in srgb,var(--wbwfc-a) 7%,var(--wbwfc-bg))}
+.wbwfc-out:focus{outline:0}
+.wbwfc-main-cost{padding:20px;border-radius:12px;background:var(--wbwfc-a);color:var(--wbwfc-ai);text-align:center}
+.wbwfc-main-cost span{display:block;min-height:1.45em;font-size:15px}
+.wbwfc-main-cost strong{display:block;font-size:clamp(28px,11cqi,46px);line-height:1.15;font-weight:750;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wbwfc .wbwfc-warn{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:#fff4e5;color:#7a2e0e;font-size:14px}
+.wbwfc .wbwfc-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0 0;padding:0}
+.wbwfc-tiles>div{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--wbwfc-bg)}
+.wbwfc .wbwfc-tiles dt{margin:0;padding:0;font-size:14px;font-weight:400;color:var(--soft)}
+.wbwfc .wbwfc-tiles dd{margin:2px 0 0;padding:0;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wbwfc-table{margin-top:14px;overflow-x:auto}
+.wbwfc .wbwfc-table table{width:100%;margin:0;border:0;border-collapse:collapse;background:transparent;font-size:15px;font-variant-numeric:tabular-nums}
+.wbwfc .wbwfc-table th,.wbwfc .wbwfc-table td{padding:10px 0 10px 10px;border:0;border-bottom:1px solid var(--line);background:transparent;color:inherit;text-align:right;font-weight:400}
+.wbwfc .wbwfc-table th:first-child,.wbwfc .wbwfc-table td:first-child{padding-left:0;text-align:left}
+.wbwfc .wbwfc-table thead th{color:var(--soft);font-size:14px}
+.wbwfc .wbwfc-table td:last-child{font-weight:700}
+.wbwfc .wbwfc-table tbody tr:last-child>*{border-bottom:0}
+.wbwfc .wbwfc-table [data-row] th{font-weight:600}
+.wbwfc-tools{margin-top:20px}
+.wbwfc .wbwfc-note{margin:18px 0 0;font-size:14px;color:var(--soft)}
+.wbwfc-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@container (max-width:419px){
+	.wbwfc-card{padding:14px}
+	.wbwfc-out{padding:10px}
+	.wbwfc .wbwfc-table table{font-size:13px}
+	.wbwfc .wbwfc-table th,.wbwfc .wbwfc-table td{padding-left:6px}
+	.wbwfc-tools .wbwfc-btn{flex:1 1 100%}
+}
+@container (min-width:680px){
+	.wbwfc-card{padding:28px}
+	.wbwfc-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+	.wbwfc-out{padding:18px}
+}

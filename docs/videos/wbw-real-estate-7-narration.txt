@@ -1,0 +1,30 @@
+WBW Real Estate batch 7 - narration
+
+Tutorial (16:9, 2:13):
+0:00  Want a smarter property website? These four free plugins add AI, analytics, SEO and trust.
+0:07  First, get a free key for each plugin on Web Builder WordPress dot com, and paste it under Settings, WBW Licenses.
+0:17  The AI Property Assistant lets visitors ask in plain words, like two bed flat for rent under sixty thousand.
+0:25  It answers with property cards from your real listings, with photo, price and size.
+0:32  When a visitor is ready, it hands them to a person, with call and WhatsApp buttons and an enquiry form.
+0:39  Use Claude, OpenAI or Gemini, or the free Smart Search mode that needs no key at all.
+0:47  Every chat and lead shows on your dashboard, and chats are saved only with the visitor's consent.
+0:53  On phones, the chat opens full screen and works with screen readers.
+0:59  Property Analytics shows what really works: views, visitors, calls, WhatsApp clicks and inquiries.
+1:06  Compare every property, sort by views or leads, and export to CSV.
+1:12  See leads for each agent, by source and status.
+1:17  And it is friendly to privacy, with no cookies and no IP addresses stored.
+1:23  Real Estate SEO writes titles that sell, with the price, area and bedrooms, and a live Google preview.
+1:31  It makes sharing cards for Facebook and WhatsApp, with the photo and price.
+1:36  Structured data helps Google understand your listings, and sold homes stay out of search.
+1:43  The SEO check finds duplicate titles, short descriptions and missing images.
+1:49  Property Verification gives agents, agencies and properties a verified badge that buyers trust.
+1:57  Your team reviews documents in a private folder, ticks each check, and approves.
+2:03  All four plugins are free. Download them, with step-by-step tutorials, at Web Builder WordPress dot com.
+
+Short (9:16, 29 s):
+Your property website just got an AI assistant. And it's free.
+Visitors type what they want, and it finds matching homes in seconds.
+Property Analytics shows which homes get calls and WhatsApp messages.
+Real Estate SEO helps every listing get found on Google.
+And Property Verification shows buyers you are real.
+All free at Web Builder WordPress dot com. Link in bio.

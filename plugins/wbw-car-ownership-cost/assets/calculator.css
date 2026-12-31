@@ -1,0 +1,88 @@
+/* WBW Total Car Ownership Cost Calculator. Everything is scoped to .wbwoc; the layout follows the space it gets, not the screen. */
+.wbwoc{container-type:inline-size;margin:0 0 28px;color:var(--wbwoc-t)}
+.wbwoc,.wbwoc *,.wbwoc *::before{box-sizing:border-box}
+.wbwoc [hidden]{display:none!important}
+.wbwoc-card{--line:color-mix(in srgb,var(--wbwoc-t) 16%,var(--wbwoc-bg));--soft:color-mix(in srgb,var(--wbwoc-t) 72%,var(--wbwoc-bg));--field:color-mix(in srgb,var(--wbwoc-t) 45%,var(--wbwoc-bg));padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--wbwoc-bg);font-size:16px;line-height:1.45}
+.wbwoc-head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin:0 0 20px}
+.wbwoc .wbwoc-title{margin:0;padding:0;font-size:22px;line-height:1.2;font-weight:700;color:inherit}
+.wbwoc-currency{display:flex;min-width:0;max-width:100%;align-items:center;gap:8px;font-size:14px}
+.wbwoc .wbwoc-currency label{margin:0;color:var(--soft);font-weight:500}
+.wbwoc .wbwoc-currency select{flex:0 1 190px;width:auto;min-width:0;appearance:auto;max-width:190px;height:44px;margin:0;padding:0 8px;border:1px solid var(--field);border-radius:10px;background:var(--wbwoc-bg);color:inherit;font:inherit}
+.wbwoc-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wbwoc-field{margin:0 0 16px}
+.wbwoc .wbwoc-field>label{display:block;margin:0 0 6px;color:inherit;font-size:15px;font-weight:600}
+.wbwoc-input{display:flex;align-items:stretch;height:48px;border:1px solid var(--field);border-radius:10px;background:var(--wbwoc-bg);overflow:hidden}
+.wbwoc-input:focus-within{border-color:var(--wbwoc-a);box-shadow:0 0 0 2px var(--wbwoc-a)}
+.wbwoc-input:has([aria-invalid]){border-color:#b42318}
+.wbwoc .wbwoc-input input{flex:1;min-width:0;width:auto;height:100%;margin:0;padding:0 12px;border:0;border-radius:0;outline:0;box-shadow:none;background:transparent;color:inherit;font:inherit;font-size:17px;font-variant-numeric:tabular-nums}
+.wbwoc-unit{display:grid;place-items:center;padding:0 0 0 12px;color:var(--soft)}
+.wbwoc .wbwoc-input input+.wbwoc-unit{padding:0 14px 0 0}
+.wbwoc .wbwoc-input select{flex:none;appearance:auto;width:auto;height:100%;margin:0;padding:0 8px;border:0;border-left:1px solid var(--line);border-radius:0;outline:0;box-shadow:none;background:color-mix(in srgb,var(--wbwoc-t) 5%,var(--wbwoc-bg));color:inherit;font:inherit;font-size:15px}
+.wbwoc .wbwoc-input select:focus-visible{outline:2px solid var(--wbwoc-a);outline-offset:-3px}
+.wbwoc .wbwoc-err{margin:6px 0 0;padding:4px 8px;border-radius:6px;background:#fef3f2;color:#b42318;font-size:14px}
+.wbwoc .wbwoc-input.is-pick select{flex:1;min-width:0;border:0;background:transparent;font-size:16px}
+.wbwoc-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(190px,50% - 7px),1fr));gap:0 14px;align-items:start}
+.wbwoc-actions,.wbwoc-tools{display:flex;flex-wrap:wrap;gap:10px}
+.wbwoc .wbwoc-btn{min-height:46px;margin:0;padding:0 20px;border:1px solid var(--wbwoc-a);border-radius:10px;background:var(--wbwoc-a);color:var(--wbwoc-ai);font:inherit;font-weight:600;line-height:1.2;text-transform:none;letter-spacing:normal;box-shadow:none;cursor:pointer}
+.wbwoc .wbwoc-btn:hover{filter:brightness(.92)}
+.wbwoc .wbwoc-btn.is-quiet{border-color:var(--field);background:var(--wbwoc-bg);color:inherit}
+.wbwoc .wbwoc-btn:focus-visible,.wbwoc-out:focus-visible,.wbwoc .wbwoc-currency select:focus-visible{outline:2px solid var(--wbwoc-a);outline-offset:2px}
+.wbwoc .wbwoc-btn:disabled{opacity:.5;cursor:not-allowed}
+.wbwoc-actions .wbwoc-btn:first-child{flex:1}
+.wbwoc-out{align-self:start;padding:14px;border-radius:14px;background:color-mix(in srgb,var(--wbwoc-a) 7%,var(--wbwoc-bg))}
+.wbwoc-out:focus{outline:0}
+.wbwoc-main-cost{padding:20px;border-radius:12px;background:var(--wbwoc-a);color:var(--wbwoc-ai);text-align:center}
+.wbwoc-main-cost span{display:block;min-height:1.45em;font-size:15px}
+.wbwoc-main-cost strong{display:block;font-size:clamp(28px,11cqi,46px);line-height:1.15;font-weight:750;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wbwoc .wbwoc-warn{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:#fff4e5;color:#7a2e0e;font-size:14px}
+.wbwoc .wbwoc-session{margin:12px 0 0;padding:10px 12px;border:1px solid var(--line);border-left:4px solid var(--wbwoc-a);border-radius:8px;background:var(--wbwoc-bg);font-size:15px}
+.wbwoc .wbwoc-form fieldset{min-width:0;margin:0 0 18px;padding:14px 14px 0;border:1px solid var(--line);border-top:4px solid var(--wbwoc-a);border-radius:12px;background:transparent}
+.wbwoc .wbwoc-form legend{float:left;width:100%;margin:0 0 12px;padding:0;border:0;color:inherit;font-size:17px;line-height:1.3;font-weight:700}
+.wbwoc-form legend+*{clear:both}
+.wbwoc-table{margin-top:12px;overflow-x:auto}
+.wbwoc .wbwoc-table table{width:100%;margin:0;border:0;border-collapse:collapse;background:transparent;font-size:15px;font-variant-numeric:tabular-nums}
+.wbwoc .wbwoc-table th,.wbwoc .wbwoc-table td{padding:9px 0 9px 12px;border:0;border-bottom:1px solid var(--line);background:transparent;color:inherit;text-align:right;font-weight:400}
+.wbwoc .wbwoc-table tr>:first-child{padding-left:0;text-align:left}
+.wbwoc .wbwoc-table td,.wbwoc .wbwoc-table thead th{white-space:nowrap}
+.wbwoc .wbwoc-table thead>tr>*{color:var(--soft);font-size:14px;vertical-align:bottom}
+.wbwoc .wbwoc-table tbody tr:last-child>*{border-bottom:0}
+.wbwoc .wbwoc-table [data-row=net]>*,.wbwoc .wbwoc-table tfoot tr>*{font-weight:700}
+.wbwoc .wbwoc-table tfoot tr>*{border-top:1px solid var(--field);border-bottom:0}
+.wbwoc .wbwoc-form fieldset .wbwoc-sub{margin:-6px 0 12px}
+.wbwoc .wbwoc-form .wbwoc-check{display:flex;gap:9px;align-items:center;min-height:30px;margin:0 0 5px;color:inherit;font-size:15px;font-weight:600;line-height:1.3;cursor:pointer}
+.wbwoc .wbwoc-check input{flex:none;appearance:auto;width:19px;height:19px;margin:0;accent-color:var(--wbwoc-a);cursor:pointer}
+.wbwoc .wbwoc-check input:focus-visible{outline:2px solid var(--wbwoc-a);outline-offset:2px}
+.wbwoc .wbwoc-form fieldset>.wbwoc-check{margin-bottom:14px;font-weight:500}
+.wbwoc-field.is-off .wbwoc-input{opacity:.45}
+.wbwoc .wbwoc-form .is-off .wbwoc-check{color:var(--soft)}
+.wbwoc-side{display:grid;gap:24px;align-content:start;min-width:0}
+.wbwoc.is-empty .wbwoc-chart{display:none}
+.wbwoc .wbwoc-bars{display:grid;gap:13px;margin:12px 0 0;padding:0;list-style:none}
+.wbwoc .wbwoc-bars li{display:flex;flex-wrap:wrap;gap:2px 12px;justify-content:space-between;margin:0;padding:0;font-size:15px;list-style:none}
+.wbwoc-bars li::before,.wbwoc-bars li::marker{content:none}
+.wbwoc-bars span:last-of-type{font-variant-numeric:tabular-nums;color:var(--soft)}
+.wbwoc-bars strong{color:var(--wbwoc-t);font-weight:600}
+.wbwoc-bars i{flex:0 0 100%;height:12px;background:linear-gradient(var(--line),var(--line)) 0 100%/100% 1px no-repeat}
+.wbwoc-bars b{display:block;min-width:2px;height:12px;border-radius:0 4px 4px 0;background:var(--wbwoc-a)}
+.wbwoc-more{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.wbwoc.is-empty .wbwoc-more{display:none}
+.wbwoc .wbwoc-more h4,.wbwoc .wbwoc-chart h4{margin:0;padding:0;color:inherit;font-size:18px;line-height:1.3;font-weight:700}
+.wbwoc .wbwoc-sub{margin:4px 0 0;color:var(--soft);font-size:14px}
+@container (max-width:519px){.wbwoc .wbwoc-table .is-wide{display:none}}
+@container (max-width:329px){.wbwoc .wbwoc-table [data-o=items] tr>:last-child{display:none}}
+.wbwoc-tools{margin-top:20px}
+.wbwoc .wbwoc-note{margin:18px 0 0;font-size:14px;color:var(--soft)}
+.wbwoc-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@container (max-width:419px){
+	.wbwoc-card{padding:14px}
+	.wbwoc-out{padding:10px}
+	.wbwoc .wbwoc-table table,.wbwoc .wbwoc-table thead>tr>*{font-size:13px}
+	.wbwoc .wbwoc-table th,.wbwoc .wbwoc-table td{padding-left:8px}
+	.wbwoc .wbwoc-table thead th{white-space:normal}
+	.wbwoc-tools .wbwoc-btn{flex:1 1 100%}
+}
+@container (min-width:680px){
+	.wbwoc-card{padding:28px}
+	.wbwoc-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+	.wbwoc-out{padding:18px}
+}

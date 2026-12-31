@@ -1,0 +1,32 @@
+/* Settings → Fuel vs EV Savings Calculator */
+.wbwfe-admin{max-width:1240px}
+.wbwfe-admin hr.wp-header-end{border:0;margin:0}
+.wbwfe-admin [hidden]{display:none!important}
+.wbwfe-hero{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:18px 0 16px;padding:22px 26px;border-radius:16px;color:#fff;background:linear-gradient(110deg,#111827 0 72%,#6d28d9 72% 100%)}
+.wbwfe-logo{display:grid;place-items:center;width:60px;height:60px;border-radius:14px;background:#fff;color:#111827;font:800 19px/1 system-ui,sans-serif}
+.wbwfe-hero-t{flex:1;min-width:240px}
+.wbwfe-hero h1{margin:0 0 4px;padding:0;color:#fff;font-size:24px;font-weight:700}
+.wbwfe-hero p{margin:0;font-size:14px;color:#e5e7eb}
+.wbwfe-ver{font-size:13px;font-weight:500;color:#d1d5db}
+.wbwfe-pill{padding:7px 14px;border-radius:99px;background:#fff;color:#111827;font-weight:600;text-decoration:none}
+.wbwfe-pill:hover,.wbwfe-pill:focus{color:#6d28d9}
+.wbwfe-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid #c3c4c7}
+.wbwfe-tabs a{margin-bottom:-1px;padding:11px 16px;border:1px solid transparent;border-radius:10px 10px 0 0;color:#50575e;font-size:14px;font-weight:600;text-decoration:none}
+.wbwfe-tabs a:hover{color:#6d28d9}
+.wbwfe-tabs a.is-active{border-color:#c3c4c7 #c3c4c7 #fff;background:#fff;color:#6d28d9}
+.wbwfe-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start;padding:20px 26px 26px;border:1px solid #c3c4c7;border-top:0;border-radius:0 0 14px 14px;background:#fff}
+.wbwfe-save{margin-top:18px;padding-top:16px;border-top:1px solid #dcdcde}
+.wbwfe-checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 14px}
+.wbwfe-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwfe-presets i{display:inline-block;width:26px;height:14px;margin-right:8px;border-radius:4px;vertical-align:-2px}
+.wbwfe-admin .wbwfe-contrast{padding:10px 12px}
+.wbwfe-preview{position:sticky;top:48px}
+.wbwfe-preview h2{margin:6px 0 0}
+.wbwfe-preview .description{margin:4px 0 14px}
+.wbwfe-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 26px;margin:8px 0 20px 18px}
+.wbwfe-steps li::marker{font-weight:700;color:#6d28d9}
+.wbwfe-steps h3{margin:0 0 4px;font-size:14px}
+.wbwfe-steps p{margin:0 0 10px}
+.wbwfe-main pre{margin:0 0 10px;padding:12px 14px;border-radius:8px;background:#f0f0f1;white-space:pre-wrap;overflow-wrap:anywhere}
+@media (max-width:1100px){.wbwfe-body{grid-template-columns:minmax(0,1fr);padding:14px}.wbwfe-preview{position:static}}
+.wbwfe-admin .form-table input.small-text{width:110px}

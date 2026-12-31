@@ -1,0 +1,35 @@
+/* Settings → EV Charging Cost Calculator */
+.wbwev-admin{max-width:1240px}
+.wbwev-admin hr.wp-header-end{border:0;margin:0}
+.wbwev-admin [hidden]{display:none!important}
+.wbwev-hero{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:18px 0 16px;padding:22px 26px;border-radius:16px;color:#fff;background:linear-gradient(110deg,#111827 0 72%,#0e7490 72% 100%)}
+.wbwev-logo{display:grid;place-items:center;width:60px;height:60px;border-radius:14px;background:#fff;color:#111827;font:800 19px/1 system-ui,sans-serif}
+.wbwev-hero-t{flex:1;min-width:240px}
+.wbwev-hero h1{margin:0 0 4px;padding:0;color:#fff;font-size:24px;font-weight:700}
+.wbwev-hero p{margin:0;font-size:14px;color:#e5e7eb}
+.wbwev-ver{font-size:13px;font-weight:500;color:#d1d5db}
+.wbwev-pill{padding:7px 14px;border-radius:99px;background:#fff;color:#111827;font-weight:600;text-decoration:none}
+.wbwev-pill:hover,.wbwev-pill:focus{color:#0e7490}
+.wbwev-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid #c3c4c7}
+.wbwev-tabs a{margin-bottom:-1px;padding:11px 16px;border:1px solid transparent;border-radius:10px 10px 0 0;color:#50575e;font-size:14px;font-weight:600;text-decoration:none}
+.wbwev-tabs a:hover{color:#0e7490}
+.wbwev-tabs a.is-active{border-color:#c3c4c7 #c3c4c7 #fff;background:#fff;color:#0e7490}
+.wbwev-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start;padding:20px 26px 26px;border:1px solid #c3c4c7;border-top:0;border-radius:0 0 14px 14px;background:#fff}
+.wbwev-save{margin-top:18px;padding-top:16px;border-top:1px solid #dcdcde}
+.wbwev-checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 14px}
+.wbwev-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwev-presets i{display:inline-block;width:26px;height:14px;margin-right:8px;border-radius:4px;vertical-align:-2px}
+.wbwev-admin .wbwev-contrast{padding:10px 12px}
+.wbwev-preview{position:sticky;top:48px}
+.wbwev-preview h2{margin:6px 0 0}
+.wbwev-preview .description{margin:4px 0 14px}
+.wbwev-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 26px;margin:8px 0 20px 18px}
+.wbwev-steps li::marker{font-weight:700;color:#0e7490}
+.wbwev-steps h3{margin:0 0 4px;font-size:14px}
+.wbwev-steps p{margin:0 0 10px}
+.wbwev-main pre{margin:0 0 10px;padding:12px 14px;border-radius:8px;background:#f0f0f1;white-space:pre-wrap;overflow-wrap:anywhere}
+@media (max-width:1100px){.wbwev-body{grid-template-columns:minmax(0,1fr);padding:14px}.wbwev-preview{position:static}}
+.wbwev-chargers{max-width:760px;margin:10px 0}
+.wbwev-chargers input{width:100%;max-width:none}
+.wbwev-chargers td{padding:6px 8px}
+.wbwev-chargers th:nth-child(n+2){width:20%}

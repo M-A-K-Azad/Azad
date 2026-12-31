@@ -1,0 +1,35 @@
+/* Settings → Car Depreciation */
+.wbwcd-admin{max-width:1240px}
+.wbwcd-admin hr.wp-header-end{border:0;margin:0}
+.wbwcd-admin [hidden]{display:none!important}
+.wbwcd-hero{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:18px 0 16px;padding:22px 26px;border-radius:16px;color:#fff;background:linear-gradient(110deg,#111827 0 72%,#c2410c 72% 100%)}
+.wbwcd-logo{display:grid;place-items:center;width:60px;height:60px;border-radius:14px;background:#fff;color:#111827;font:800 19px/1 system-ui,sans-serif}
+.wbwcd-hero-t{flex:1;min-width:240px}
+.wbwcd-hero h1{margin:0 0 4px;padding:0;color:#fff;font-size:24px;font-weight:700}
+.wbwcd-hero p{margin:0;font-size:14px;color:#e5e7eb}
+.wbwcd-ver{font-size:13px;font-weight:500;color:#d1d5db}
+.wbwcd-pill{padding:7px 14px;border-radius:99px;background:#fff;color:#111827;font-weight:600;text-decoration:none}
+.wbwcd-pill:hover,.wbwcd-pill:focus{color:#c2410c}
+.wbwcd-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid #c3c4c7}
+.wbwcd-tabs a{margin-bottom:-1px;padding:11px 16px;border:1px solid transparent;border-radius:10px 10px 0 0;color:#50575e;font-size:14px;font-weight:600;text-decoration:none}
+.wbwcd-tabs a:hover{color:#c2410c}
+.wbwcd-tabs a.is-active{border-color:#c3c4c7 #c3c4c7 #fff;background:#fff;color:#c2410c}
+.wbwcd-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start;padding:20px 26px 26px;border:1px solid #c3c4c7;border-top:0;border-radius:0 0 14px 14px;background:#fff}
+.wbwcd-save{margin-top:18px;padding-top:16px;border-top:1px solid #dcdcde}
+.wbwcd-checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 14px}
+.wbwcd-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwcd-presets i{display:inline-block;width:26px;height:14px;margin-right:8px;border-radius:4px;vertical-align:-2px}
+.wbwcd-admin .wbwcd-contrast{padding:10px 12px}
+.wbwcd-preview{position:sticky;top:48px}
+.wbwcd-preview h2{margin:6px 0 0}
+.wbwcd-preview .description{margin:4px 0 14px}
+.wbwcd-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 26px;margin:8px 0 20px 18px}
+.wbwcd-steps li::marker{font-weight:700;color:#c2410c}
+.wbwcd-steps h3{margin:0 0 4px;font-size:14px}
+.wbwcd-steps p{margin:0 0 10px}
+.wbwcd-main pre{margin:0 0 10px;padding:12px 14px;border-radius:8px;background:#f0f0f1;white-space:pre-wrap;overflow-wrap:anywhere}
+@media (max-width:1100px){.wbwcd-body{grid-template-columns:minmax(0,1fr);padding:14px}.wbwcd-preview{position:static}}
+.wbwcd-admin .form-table input.small-text{width:110px}
+.wbwcd-rate-list{display:flex;flex-wrap:wrap;gap:8px 18px}
+.wbwcd-rate-list span{display:block;margin-bottom:3px}
+.wbwcd-admin .wbwcd-rate-list input.small-text{width:70px}

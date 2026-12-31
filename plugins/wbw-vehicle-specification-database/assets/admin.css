@@ -1,0 +1,55 @@
+/* Vehicle Specs: list, edit screen, import and settings */
+.wbwvs-admin{max-width:1240px}
+.wbwvs-admin hr.wp-header-end{border:0;margin:0}
+.wbwvs-admin [hidden]{display:none!important}
+.wbwvs-hero{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:18px 0 16px;padding:22px 26px;border-radius:16px;color:#fff;background:linear-gradient(110deg,#111827 0 72%,#0f766e 72% 100%)}
+.wbwvs-logo{display:grid;place-items:center;width:60px;height:60px;border-radius:14px;background:#fff;color:#111827;font:800 19px/1 system-ui,sans-serif}
+.wbwvs-hero-t{flex:1;min-width:240px}
+.wbwvs-hero h1{margin:0 0 4px;padding:0;color:#fff;font-size:24px;font-weight:700}
+.wbwvs-hero p{margin:0;font-size:14px;color:#e5e7eb}
+.wbwvs-ver{font-size:13px;font-weight:500;color:#d1d5db}
+.wbwvs-pill{padding:7px 14px;border-radius:99px;background:#fff;color:#111827;font-weight:600;text-decoration:none}
+.wbwvs-pill:hover,.wbwvs-pill:focus{color:#0f766e}
+.wbwvs-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid #c3c4c7}
+.wbwvs-tabs a{margin-bottom:-1px;padding:11px 16px;border:1px solid transparent;border-radius:10px 10px 0 0;color:#50575e;font-size:14px;font-weight:600;text-decoration:none}
+.wbwvs-tabs a:hover{color:#0f766e}
+.wbwvs-tabs a.is-active{border-color:#c3c4c7 #c3c4c7 #fff;background:#fff;color:#0f766e}
+.wbwvs-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start;padding:20px 26px 26px;border:1px solid #c3c4c7;border-top:0;border-radius:0 0 14px 14px;background:#fff}
+.wbwvs-save{margin-top:18px;padding-top:16px;border-top:1px solid #dcdcde}
+.wbwvs-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwvs-presets i{display:inline-block;width:26px;height:14px;margin-right:8px;border-radius:4px;vertical-align:-2px}
+.wbwvs-admin .wbwvs-contrast{padding:10px 12px}
+.wbwvs-preview{position:sticky;top:48px}
+.wbwvs-preview h2{margin:6px 0 0}
+.wbwvs-preview .description{margin:4px 0 14px}
+.wbwvs-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 26px;margin:8px 0 20px 18px}
+.wbwvs-steps li::marker{font-weight:700;color:#0f766e}
+.wbwvs-steps h3{margin:0 0 4px;font-size:14px}
+.wbwvs-steps p{margin:0 0 10px}
+.wbwvs-col pre{margin:0 0 10px;padding:12px 14px;border-radius:8px;background:#f0f0f1;white-space:pre-wrap;overflow-wrap:anywhere}
+@media (max-width:1100px){.wbwvs-body{grid-template-columns:minmax(0,1fr);padding:14px}.wbwvs-preview{position:static}}
+.wbwvs-name{margin:14px 0;font-size:22px;font-weight:600;line-height:1.3}
+#poststuff .wbwvs-desc{margin:0;padding:0 0 4px;font-size:14px}
+.wbwvs-set{margin:0 0 18px;padding:14px 16px 16px;border:1px solid #dcdcde;border-radius:8px}
+.wbwvs-set legend{padding:0 8px;font-size:14px;font-weight:600}
+.wbwvs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px 18px}
+.wbwvs-f label{display:block;margin:0 0 4px;font-weight:600}
+.wbwvs-f label span{font-weight:400;color:#50575e}
+.wbwvs-f label .wbwvs-need{color:#b32d2e}
+.wbwvs-f input,.wbwvs-f select,.wbwvs-f textarea{width:100%;max-width:none}
+.wbwvs-f .description{margin:4px 0 0}
+.wbwvs-long{grid-column:1/-1}
+#wbwvs-gallery .wbwvs-thumbs{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+#wbwvs-gallery .wbwvs-thumbs li{position:relative;width:110px;margin:0;cursor:move}
+#wbwvs-gallery .wbwvs-thumbs img{display:block;width:110px;height:82px;object-fit:cover;border-radius:6px}
+#wbwvs-gallery .wbwvs-thumbs button{min-width:30px;margin:4px 4px 0 0;padding:0 8px}
+.column-wbwvs_picture{width:92px}.column-wbwvs_make{width:12%}.column-wbwvs_year{width:70px}.column-wbwvs_featured{width:80px}.column-wbwvs_code{width:210px}
+.column-wbwvs_picture img{width:80px;height:60px;object-fit:cover;border-radius:6px}
+.column-wbwvs_picture .dashicons{width:80px;height:60px;border-radius:6px;background:#f0f0f1;color:#787c82;font-size:30px;line-height:60px;text-align:center}
+.wbwvs-star{color:#787c82}.wbwvs-star.is-on{color:#b45309}
+.wbwvs-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:18px;margin:16px 0 24px}
+.wbwvs-panel{padding:6px 22px 18px;border:1px solid #c3c4c7;border-radius:10px;background:#fff}
+.wbwvs-panel form p label{line-height:2}
+.wbwvs-report ul{margin:0 0 10px 18px;list-style:disc}
+.wbwvs-report .wbwvs-lines{max-height:260px;overflow:auto}
+.wbwvs-csv code{overflow-wrap:anywhere}

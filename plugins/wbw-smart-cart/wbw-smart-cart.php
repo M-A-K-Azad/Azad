@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Smart Cart – Quantity, Add to Cart & Buy Now
  * Plugin URI:        https://webbuilderwordpress.com/wbw-smart-cart-plugin/
  * Description:       One modern, animated quantity control with Add to Cart and Buy Now for every WooCommerce product. Pick your own colours for the − / + buttons, Add to Cart and Buy Now. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.1.0
+ * Version:           1.2.0
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWSC_VERSION', '1.1.0' );
+define( 'WBWSC_VERSION', '1.2.0' );
 define( 'WBWSC_SLUG', 'wbw-smart-cart' );
 define( 'WBWSC_FILE', __FILE__ );
 define( 'WBWSC_PATH', plugin_dir_path( __FILE__ ) );
@@ -108,7 +108,7 @@ final class WBW_Smart_Cart {
 		return $new;
 	}
 
-	/** True when the free WBW key is valid (or inside its grace period). */
+	/** True while the WBW license key is valid. Otherwise the plugin is disabled. */
 	public static function licensed() {
 		return WBW_License_Client::is_active( WBWSC_SLUG );
 	}

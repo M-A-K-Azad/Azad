@@ -4,7 +4,7 @@ Tags: woocommerce, quantity, add to cart, buy now, ajax cart
 Requires at least: 5.8
 Tested up to: 6.8
 Requires PHP: 7.2
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 License: GPLv2 or later
 
 One modern, animated quantity counter with Add to Cart and Buy Now for every WooCommerce product – in your own colours.
@@ -35,6 +35,10 @@ To validate the free key, the plugin sends the license key, product slug (wbw-sm
 https://webbuilderwordpress.com/wp-json/wbw/v1/check twice a day. Privacy policy: https://webbuilderwordpress.com/privacy-policy/
 
 == Changelog ==
+
+= 1.2.0 =
+* License: the plugin works while its license key from webbuilderwordpress.com is valid (one month by default, set by the site owner). You get a reminder 5 days before the key expires. If it is not renewed with a new key, the plugin is disabled automatically until a new key is added. Your content is never deleted.
+
 = 1.1.0 =
 * Rebranded as WBW Smart Cart.
 * Separate colours for the − and + buttons, their icons, number, box background and border.
