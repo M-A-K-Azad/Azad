@@ -145,7 +145,7 @@ All products ship the same client, `inc/class-wbw-license-client.php` (v1.1.0). 
   (`[wbw_product_finder]`).
 - Elementor has its own category page, `/free-plugins/elementor/`, since 30 Dec 2026, and Restaurant, `/free-plugins/restaurant/`, since 31 Dec 2026.
 - WBW Orbit Search is installed on webbuilderwordpress.com and shows below the header on every page. WBW Site Design gives it
-  results from `/wp-json/wbwsd/v1/search` (categories, plugins, then tutorials and pages) and renews this website's own
+  results from `/wp-json/wbwsd/v1/search` (categories, plugins, then tutorials and pages) and keeps the keys that this website needs itself (Orbit Search, Smart TOC) valid: it renews a
   key when 6 days are left. Revoking that key in WBW Keys turns the bar off. Texts, icons and colours: Settings → WBW Orbit Search.
 - New category: add it to `categories()`, give its plugins the key in `seed_products()`, and publish a page with that slug under
   Free Plugins.
