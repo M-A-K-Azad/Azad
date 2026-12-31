@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '42';
+	const DB_VERSION = '43';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -200,6 +200,16 @@ class WBWLM_Store {
 			'wbw-auto-parts-finder' => array( 'WBW Auto Parts Finder Plugin', 'plugin', '/wbw-auto-parts-finder-plugin/', 'automotive' ),
 			'wbw-vehicle-compatibility-checker' => array( 'WBW Vehicle Compatibility Checker Plugin', 'plugin', '/wbw-vehicle-compatibility-checker-plugin/', 'automotive' ),
 			'wbw-vin-decoder' => array( 'WBW VIN Decoder Integration Plugin', 'plugin', '/wbw-vin-decoder-plugin/', 'automotive' ),
+			'wbw-car-service-booking' => array( 'WBW Car Service Booking System Plugin', 'plugin', '/wbw-car-service-booking-plugin/', 'automotive' ),
+			'wbw-test-drive-booking' => array( 'WBW Test Drive Booking System Plugin', 'plugin', '/wbw-test-drive-booking-plugin/', 'automotive' ),
+			'wbw-vehicle-rental-booking' => array( 'WBW Vehicle Rental Booking System Plugin', 'plugin', '/wbw-vehicle-rental-booking-plugin/', 'automotive' ),
+			'wbw-trade-in-valuation-estimator' => array( 'WBW Trade-In Valuation Estimator Plugin', 'plugin', '/wbw-trade-in-valuation-estimator-plugin/', 'automotive' ),
+			'wbw-vehicle-maintenance-reminder' => array( 'WBW Vehicle Maintenance Reminder Plugin', 'plugin', '/wbw-vehicle-maintenance-reminder-plugin/', 'automotive' ),
+			'wbw-vehicle-service-history' => array( 'WBW Vehicle Service History Manager Plugin', 'plugin', '/wbw-vehicle-service-history-plugin/', 'automotive' ),
+			'wbw-tire-replacement-reminder' => array( 'WBW Tire Replacement Reminder Plugin', 'plugin', '/wbw-tire-replacement-reminder-plugin/', 'automotive' ),
+			'wbw-my-garage' => array( 'WBW Garage and My Vehicles Manager Plugin', 'plugin', '/wbw-my-garage-plugin/', 'automotive' ),
+			'wbw-vehicle-inventory-alerts' => array( 'WBW Vehicle Inventory Alerts Plugin', 'plugin', '/wbw-vehicle-inventory-alerts-plugin/', 'automotive' ),
+			'wbw-vehicle-gallery' => array( 'WBW Vehicle Gallery and 360 Viewer Plugin', 'plugin', '/wbw-vehicle-gallery-plugin/', 'automotive' ),
 		);
 		$out  = array();
 		foreach ( $list as $slug => $p ) {

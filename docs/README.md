@@ -70,6 +70,16 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Auto Parts Finder | 1.0.0 | `plugins/wbw-auto-parts-finder/` | `dist/wbw-auto-parts-finder.zip` | /wbw-auto-parts-finder-plugin/ |
 | WBW Vehicle Compatibility Checker | 1.0.0 | `plugins/wbw-vehicle-compatibility-checker/` | `dist/wbw-vehicle-compatibility-checker.zip` | /wbw-vehicle-compatibility-checker-plugin/ |
 | WBW VIN Decoder Integration | 1.0.0 | `plugins/wbw-vin-decoder/` | `dist/wbw-vin-decoder.zip` | /wbw-vin-decoder-plugin/ |
+| WBW Car Service Booking System | 1.0.0 | `plugins/wbw-car-service-booking/` | `dist/wbw-car-service-booking.zip` | /wbw-car-service-booking-plugin/ |
+| WBW Test Drive Booking System | 1.0.0 | `plugins/wbw-test-drive-booking/` | `dist/wbw-test-drive-booking.zip` | /wbw-test-drive-booking-plugin/ |
+| WBW Vehicle Rental Booking System | 1.0.0 | `plugins/wbw-vehicle-rental-booking/` | `dist/wbw-vehicle-rental-booking.zip` | /wbw-vehicle-rental-booking-plugin/ |
+| WBW Trade-In Valuation Estimator | 1.0.0 | `plugins/wbw-trade-in-valuation-estimator/` | `dist/wbw-trade-in-valuation-estimator.zip` | /wbw-trade-in-valuation-estimator-plugin/ |
+| WBW Vehicle Maintenance Reminder | 1.0.0 | `plugins/wbw-vehicle-maintenance-reminder/` | `dist/wbw-vehicle-maintenance-reminder.zip` | /wbw-vehicle-maintenance-reminder-plugin/ |
+| WBW Vehicle Service History Manager | 1.0.0 | `plugins/wbw-vehicle-service-history/` | `dist/wbw-vehicle-service-history.zip` | /wbw-vehicle-service-history-plugin/ |
+| WBW Tire Replacement Reminder | 1.0.0 | `plugins/wbw-tire-replacement-reminder/` | `dist/wbw-tire-replacement-reminder.zip` | /wbw-tire-replacement-reminder-plugin/ |
+| WBW Garage and My Vehicles Manager | 1.0.0 | `plugins/wbw-my-garage/` | `dist/wbw-my-garage.zip` | /wbw-my-garage-plugin/ |
+| WBW Vehicle Inventory Alerts | 1.0.0 | `plugins/wbw-vehicle-inventory-alerts/` | `dist/wbw-vehicle-inventory-alerts.zip` | /wbw-vehicle-inventory-alerts-plugin/ |
+| WBW Vehicle Gallery and 360 Viewer | 1.0.0 | `plugins/wbw-vehicle-gallery/` | `dist/wbw-vehicle-gallery.zip` | /wbw-vehicle-gallery-plugin/ |
 | WBW Variation Swatches for WooCommerce | 1.0.0 | `plugins/wbw-variation-swatches/` | `dist/wbw-variation-swatches.zip` | /wbw-variation-swatches-plugin/ |
 | WBW Wishlist for WooCommerce | 1.0.0 | `plugins/wbw-wishlist/` | `dist/wbw-wishlist.zip` | /wbw-wishlist-plugin/ |
 | WBW Quick View for WooCommerce | 1.0.0 | `plugins/wbw-quick-view/` | `dist/wbw-quick-view.zip` | /wbw-quick-view-plugin/ |
@@ -151,7 +161,7 @@ All products ship the same client, `inc/class-wbw-license-client.php` (v1.1.0). 
 Before publishing, check on the live site which versions of the two site tools are installed. If they are newer than the copies
 here, another branch published last: merge that branch first.
 
-Automotive plan: 29 of the 39 plugins are done (Auto Loan and EMI Calculator, Fuel Cost Calculator, EV Charging Cost Calculator, Fuel vs EV Savings Calculator, Car Depreciation Calculator, Total Car Ownership Cost Calculator, Tire Size Calculator, Tire and Wheel Comparison Calculator, Wheel Offset Calculator, Bolt Pattern Finder, Automotive Unit Converter, Vehicle Dimension Converter, Engine Displacement Converter, Fuel Economy Converter, Vehicle Specification Database, Vehicle Comparison Tool, Vehicle Inventory Search, Car Affordability Calculator, Lease vs Buy Calculator, Vehicle Fuel Economy Comparison, Vehicle Maintenance Schedule, Vehicle Inspection Checklist, Car Repair Cost Estimator, Auto Parts Inquiry and Quotation Form, Vehicle Inquiry and Lead Management, Year Make Model Selector, Auto Parts Finder, Vehicle Compatibility Checker, VIN Decoder Integration).
+Automotive plan: 39 of the 39 plugins are done (Auto Loan and EMI Calculator, Fuel Cost Calculator, EV Charging Cost Calculator, Fuel vs EV Savings Calculator, Car Depreciation Calculator, Total Car Ownership Cost Calculator, Tire Size Calculator, Tire and Wheel Comparison Calculator, Wheel Offset Calculator, Bolt Pattern Finder, Automotive Unit Converter, Vehicle Dimension Converter, Engine Displacement Converter, Fuel Economy Converter, Vehicle Specification Database, Vehicle Comparison Tool, Vehicle Inventory Search, Car Affordability Calculator, Lease vs Buy Calculator, Vehicle Fuel Economy Comparison, Vehicle Maintenance Schedule, Vehicle Inspection Checklist, Car Repair Cost Estimator, Auto Parts Inquiry and Quotation Form, Vehicle Inquiry and Lead Management, Year Make Model Selector, Auto Parts Finder, Vehicle Compatibility Checker, VIN Decoder Integration, Car Service Booking System, Test Drive Booking System, Vehicle Rental Booking System, Trade-In Valuation Estimator, Vehicle Maintenance Reminder, Vehicle Service History Manager, Tire Replacement Reminder, Garage and My Vehicles Manager, Vehicle Inventory Alerts, Vehicle Gallery and 360 Viewer).
 Featured images are 1200 × 630 (the shape of the product cards), so nothing is cropped.
 
 ## Videos and social
