@@ -1,0 +1,7 @@
+.wbwqq .wbwqq-chosen{margin:14px 0 0;padding:0;list-style:none}
+.wbwqq .wbwqq-chosen li{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:0 0 12px;padding:12px;border:1px solid var(--line);border-radius:12px}
+.wbwqq .wbwqq-chosen li[hidden]{display:none}
+.wbwqq .wbwqq-chosen img{flex:0 1 220px;width:220px;min-width:0;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px}
+.wbwqq .wbwqq-chosen div{flex:1 1 220px}
+.wbwqq .wbwqq-chosen strong{font-size:18px}
+.wbwqq .wbwqq-chosen p{margin:4px 0 0}

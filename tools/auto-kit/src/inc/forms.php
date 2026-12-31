@@ -2,7 +2,7 @@
 /**
  * Forms on the page: checks, protection against robots, files that customers send, and e-mails.
  *
- * WBWQQ_Plugin::forms() lists them: name => array( fields, call, button, login ).
+ * WBWQQ_Plugin::forms() lists them: name => array( fields, call, button, login, consent => false for forms without personal details ).
  * "call" gets the clean values and returns array( 'message' => …, 'url' => …, 'html' => … ) or a WP_Error.
  *
  * @package WBWQQ
@@ -55,7 +55,7 @@ class WBWQQ_Forms {
 	 * @param string $name   From WBWQQ_Plugin::forms().
 	 * @param array  $values Values to start with.
 	 * @param array  $hidden Extra hidden values: name => value.
-	 * @param array  $args   button, class, before (HTML inside the form, above the fields), after, skip (field keys).
+	 * @param array  $args   button, class, quiet, sure (a question before sending), before (HTML inside the form, above the fields), after, skip (field keys).
 	 */
 	public static function render( $name, $values = array(), $hidden = array(), $args = array() ) {
 		$form = self::form( $name );
@@ -72,7 +72,7 @@ class WBWQQ_Forms {
 		$wrong = $back ? $back['wrong'] : array();
 		$file  = in_array( 'file', wp_list_pluck( $form['fields'], 'type' ), true );
 		$out  .= '<form class="wbwqq-form ' . esc_attr( isset( $args['class'] ) ? $args['class'] : '' ) . '" id="' . esc_attr( $dom ) . '" method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '"' . ( $file ? ' enctype="multipart/form-data"' : '' ) . ' data-wbwqq-form>';
-		$out  .= '<input type="hidden" name="action" value="wbwqq_form"><input type="hidden" name="wbwqq_form" value="' . esc_attr( $name ) . '"><input type="hidden" name="wbwqq_nonce" value="' . esc_attr( wp_create_nonce( 'wbwqq_form' ) ) . '"><input type="hidden" name="wbwqq_time" value="' . esc_attr( self::stamp( time() ) ) . '"><input type="hidden" name="wbwqq_page" value="' . esc_url( WBWQQ_Kit::address() ) . '">';
+		$out  .= '<input type="hidden" name="action" value="wbwqq_form"><input type="hidden" name="wbwqq_form" value="' . esc_attr( $name ) . '"><input type="hidden" name="wbwqq_nonce" value="' . esc_attr( wp_create_nonce( 'wbwqq_form' ) ) . '"><input type="hidden" name="wbwqq_time" value="' . esc_attr( self::stamp( time() ) ) . '"><input type="hidden" name="wbwqq_page" value="' . esc_url( self::page() ) . '">';
 		foreach ( $hidden as $key => $v ) {
 			$out .= '<input type="hidden" name="wbwqq[' . esc_attr( $key ) . ']" value="' . esc_attr( $v ) . '">';
 		}
@@ -89,12 +89,18 @@ class WBWQQ_Forms {
 			$v    = isset( $values[ $key ] ) ? $values[ $key ] : ( isset( $f['default'] ) ? $f['default'] : '' );
 			$out .= WBWQQ_Kit::field( $key, $f, $v, 'wbwqq', isset( $wrong[ $key ] ) ? $wrong[ $key ] : '' );
 		}
-		if ( empty( $form['login'] ) && '' !== (string) WBWQQ_Kit::opt( 'consent' ) ) {
+		if ( empty( $form['login'] ) && ! isset( $form['consent'] ) && '' !== (string) WBWQQ_Kit::opt( 'consent' ) ) {
 			$out .= WBWQQ_Kit::field( 'consent', self::consent_field(), '', 'wbwqq', isset( $wrong['consent'] ) ? $wrong['consent'] : '' );
 		}
 		$out .= '</div>' . ( isset( $args['after'] ) ? $args['after'] : '' );
-		$out .= '<div class="wbwqq-acts"><button type="submit" class="wbwqq-btn">' . esc_html( isset( $args['button'] ) ? $args['button'] : $form['button'] ) . '</button>' . ( isset( $args['more'] ) ? $args['more'] : '' ) . '</div>';
+		$out .= '<div class="wbwqq-acts"><button type="submit" class="wbwqq-btn' . ( empty( $args['quiet'] ) ? '' : ' is-quiet' ) . '"' . ( empty( $args['sure'] ) ? '' : ' data-sure="' . esc_attr( $args['sure'] ) . '"' ) . '>' . esc_html( isset( $args['button'] ) ? $args['button'] : $form['button'] ) . '</button>' . ( isset( $args['more'] ) ? $args['more'] : '' ) . '</div>';
 		return $out . '<div class="wbwqq-say" role="status" tabindex="-1" hidden></div></form>';
+	}
+
+	/** The page of the form. A form that comes with the answer to another form belongs to the same page. */
+	private static function page() {
+		$sent = wp_doing_ajax() || doing_action( 'admin_post_wbwqq_form' ) || doing_action( 'admin_post_nopriv_wbwqq_form' );
+		return $sent && isset( $_POST['wbwqq_page'] ) ? wp_validate_redirect( esc_url_raw( wp_unslash( $_POST['wbwqq_page'] ) ), home_url( '/' ) ) : WBWQQ_Kit::address(); // phpcs:ignore WordPress.Security.NonceVerification.Missing
 	}
 
 	private static function consent_field() {
@@ -195,7 +201,7 @@ class WBWQQ_Forms {
 			return $fields;
 		}
 		$check = $fields;
-		if ( empty( $form['login'] ) && '' !== (string) WBWQQ_Kit::opt( 'consent' ) ) {
+		if ( empty( $form['login'] ) && ! isset( $form['consent'] ) && '' !== (string) WBWQQ_Kit::opt( 'consent' ) ) {
 			$check['consent'] = self::consent_field();
 		}
 		$values = array();

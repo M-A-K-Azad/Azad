@@ -10,7 +10,7 @@ K = pathlib.Path(__file__).resolve().parent
 R = K.parent.parent
 MODULES = ['kit', 'records', 'forms', 'browse', 'single', 'portal', 'slots', 'fitment', 'calc', 'settings']
 CLASS = {'csv': 'CSV'}
-NO_INIT = {'browse', 'slots', 'calc'}
+NO_INIT = {'browse', 'calc'}
 
 def build(slug):
     src = K / 'plugins' / slug
@@ -69,6 +69,9 @@ def build(slug):
     if 'fitment' in mods:
         put(K / 'src/assets/fitment.js', out / 'assets/fitment.js')
         put(K / 'src/assets/fitment.css', out / 'assets/fitment.css')
+    if 'slots' in mods:
+        put(K / 'src/assets/slots.js', out / 'assets/slots.js')
+        put(K / 'src/assets/slots.css', out / 'assets/slots.css')
     for a in ['app.css', 'app.js']:
         if (src / a).exists():
             put(src / a, out / 'assets' / a)

@@ -1,0 +1,43 @@
+/* The calendar on the page. */
+.wbwsb .wbwsb-when{margin:16px 0}
+.wbwsb .wbwsb-pickday{display:grid;grid-template-columns:minmax(0,1fr);gap:18px 24px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+.wbwsb .wbwsb-monthbar{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:0 0 8px}
+.wbwsb .wbwsb-monthbar strong{font-size:17px}
+.wbwsb .wbwsb-monthbar button{display:grid;place-items:center;width:44px;height:44px;margin:0;padding:0;border:1px solid var(--edge);border-radius:8px;background:var(--wbwsb-bg);color:var(--wbwsb-t);font:inherit;font-size:20px;line-height:1;cursor:pointer}
+.wbwsb .wbwsb-monthbar button[disabled]{opacity:.35;cursor:default}
+.wbwsb .wbwsb-days{table-layout:fixed;border:0;font-size:15px}
+.wbwsb .wbwsb-days tr{border:0}
+.wbwsb .wbwsb-days :is(th,td){padding:2px;border:0;text-align:center;vertical-align:middle;overflow:visible}
+.wbwsb .wbwsb-days th{color:var(--dim);font-size:13px;font-weight:600}
+.wbwsb .wbwsb-days button{display:block;width:100%;min-width:0;height:44px;margin:0;padding:0;border:1px solid transparent;border-radius:8px;background:none;color:var(--dim);font:inherit;line-height:1;text-decoration:line-through;box-shadow:none}
+.wbwsb .wbwsb-days button:not([aria-disabled=true]){border-color:var(--edge);background:var(--wbwsb-bg);color:var(--wbwsb-t);font-weight:700;text-decoration:none;cursor:pointer}
+.wbwsb .wbwsb-days button:not([aria-disabled=true]):hover{border-color:var(--wbwsb-a);box-shadow:inset 0 0 0 1px var(--wbwsb-a)}
+.wbwsb .wbwsb-days button.is-back:not([aria-disabled=true]){border-style:dashed;background:none;font-weight:500}
+.wbwsb .wbwsb-days button.is-between{border-color:var(--wbwsb-a);background:color-mix(in srgb,var(--wbwsb-a) 18%,var(--wbwsb-bg))}
+.wbwsb .wbwsb-days button[aria-pressed=true],.wbwsb .wbwsb-times button[aria-pressed=true]{border-color:var(--wbwsb-a);background:var(--wbwsb-a);color:var(--wbwsb-ai)}
+.wbwsb .wbwsb-times{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin:10px 0 0}
+.wbwsb .wbwsb-times button{min-height:44px;margin:0;padding:6px;border:1px solid var(--edge);border-radius:8px;background:var(--wbwsb-bg);color:var(--wbwsb-t);font:inherit;font-weight:600;line-height:1.2;cursor:pointer;box-shadow:none}
+.wbwsb .wbwsb-times button:hover{border-color:var(--wbwsb-a)}
+.wbwsb .wbwsb-again{margin:20px 0 0}
+.wbwsb .wbwsb-side p{margin:0}
+.wbwsb .wbwsb-pick-state{margin:14px 0 0!important;font-weight:700}
+@container (min-width:640px){.wbwsb .wbwsb-pickday:not(.is-range){grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+@container (max-width:380px){.wbwsb .wbwsb-pickday{padding:10px 6px}}
+
+/* The calendar in the dashboard. */
+.wbwsb-tiles{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+.wbwsb-tiles li{min-width:150px;margin:0;padding:12px 16px;border:1px solid #c3c4c7;border-radius:8px;background:#fff}
+.wbwsb-tiles strong{display:block;font-size:26px;line-height:1.2}
+.wbwsb-month{display:flex;gap:16px;align-items:center;margin:0 0 12px}
+.wbwsb-month h2{margin:0;min-width:170px;text-align:center}
+.wbwsb-cal table{table-layout:fixed}
+.wbwsb-cal td{height:92px;border:1px solid #e0e0e2;vertical-align:top}
+.wbwsb-cal td.is-out{background:#f6f7f7}
+.wbwsb-cal td.is-closed{background:repeating-linear-gradient(135deg,#f6f7f7 0 8px,#ececee 8px 16px)}
+.wbwsb-cal .is-today .wbwsb-date{display:inline-block;min-width:24px;padding:1px 5px;border-radius:12px;background:#1d2327;color:#fff;text-align:center}
+.wbwsb-item{display:block;margin:4px 0 0;padding:4px 7px;border-left:4px solid #996800;border-radius:4px;background:#fff3cd;color:#3c2f00!important;font-size:12px;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
+.wbwsb-item.is-approved{border-left-color:#00713a;background:#d1e7dd;color:#0a3622!important}
+.wbwsb-item.is-done{border-left-color:#646970;background:#f0f0f1;color:#3c434a!important}
+.wbwsb-key{display:flex;gap:12px}
+.wbwsb-key .wbwsb-item{margin:0}
+@media (max-width:782px){.wbwsb-cal :is(table,tbody,tr,td){display:block;width:auto!important}.wbwsb-cal thead,.wbwsb-cal td.is-out,.wbwsb-cal td:not(:has(a)){display:none}.wbwsb-cal td{height:auto}}

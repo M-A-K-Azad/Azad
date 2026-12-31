@@ -596,6 +596,7 @@ class WBWQQ_Kit {
 					'failed'   => __( 'This could not be sent. Check your connection and try again.', 'wbw-qq-slug' ),
 					'sending'  => __( 'Sending…', 'wbw-qq-slug' ),
 					'needed'   => __( 'Please fill this in.', 'wbw-qq-slug' ),
+					'tick'     => __( 'Please tick this.', 'wbw-qq-slug' ),
 					'delete'   => __( 'Delete this for good?', 'wbw-qq-slug' ),
 					'currency' => (string) self::opt( 'currency' ),
 					'place'    => (string) self::opt( 'currency_pos' ),
