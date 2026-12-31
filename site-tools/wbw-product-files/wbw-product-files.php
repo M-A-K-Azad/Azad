@@ -2,7 +2,7 @@
 /**
  * Plugin Name: WBW Product Files
  * Description: Serves the download ZIPs of every WebBuilderWordPress theme and plugin at /downloads/{name}.zip and counts downloads. Replaces the separate file plugins. Install only on webbuilderwordpress.com.
- * Version: 1.0.53
+ * Version: 1.0.54
  * Author: WebBuilderWordPress
  * Plugin URI: https://webbuilderwordpress.com/free-plugins/
  * Requires PHP: 7.4
