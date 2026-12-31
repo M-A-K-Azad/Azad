@@ -172,7 +172,7 @@ Built from the shared kit in `tools/auto-kit/` (`"category": "restaurant"` in co
 - [x] Restaurant Menu: menus, sections, dishes, sizes, allergens, filters
 - [x] Restaurant Opening Hours: week, holidays, live "Open now" label
 - [x] Restaurant Table Reservation: tables, times, requests, reminders
-- [ ] Restaurant Food Ordering: pickup and delivery orders, paid on the spot
+- [ ] Restaurant Food Ordering: pickup and delivery orders, paid on the spot (being built by session sharp-einstein-46wgal since 31 Dec 2026 07:20 UTC; next free item: QR Code Menu)
 - [ ] Restaurant QR Code Menu: printed codes for each table
 - [ ] Restaurant Daily Specials: dish of the day and weekly lunch plan
 - [ ] Restaurant Allergen Table: all dishes against all allergens, for printing
