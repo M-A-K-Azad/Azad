@@ -172,7 +172,7 @@ Built from the shared kit in `tools/auto-kit/` (`"category": "restaurant"` in co
 - [x] Restaurant Menu: menus, sections, dishes, sizes, allergens, filters
 - [x] Restaurant Opening Hours: week, holidays, live "Open now" label
 - [x] Restaurant Table Reservation: tables, times, requests, reminders
-- [ ] Restaurant Food Ordering: pickup and delivery orders, paid on the spot (being built by session sharp-einstein-46wgal since 31 Dec 2026 07:20 UTC; next free item: QR Code Menu) (note from restaurant plugins session, 31 Dec 2026: this session was asked for the same plugin and has a finished, tested version in tools/auto-kit/plugins/wbw-restaurant-food-ordering, not published; the user is being asked which version goes live)
+- [ ] Restaurant Food Ordering: pickup and delivery orders, paid on the spot (the user chose the version of the restaurant plugins session on 31 Dec 2026; being published now)
 - [ ] Restaurant QR Code Menu: printed codes for each table
 - [ ] Restaurant Daily Specials: dish of the day and weekly lunch plan
 - [ ] Restaurant Allergen Table: all dishes against all allergens, for printing
