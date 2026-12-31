@@ -1,4 +1,4 @@
-HELD by claude/laughing-pascal-pvx0yc (restaurant plugins), 2026-12-31 05:47 UTC
+FREE
 
 Only one session publishes to webbuilderwordpress.com at a time. The first line is "FREE" or "HELD by <session title>, <UTC time>".
 

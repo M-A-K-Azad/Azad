@@ -80,6 +80,8 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Garage and My Vehicles Manager | 1.0.0 | `plugins/wbw-my-garage/` | `dist/wbw-my-garage.zip` | /wbw-my-garage-plugin/ |
 | WBW Vehicle Inventory Alerts | 1.0.0 | `plugins/wbw-vehicle-inventory-alerts/` | `dist/wbw-vehicle-inventory-alerts.zip` | /wbw-vehicle-inventory-alerts-plugin/ |
 | WBW Vehicle Gallery and 360 Viewer | 1.0.0 | `plugins/wbw-vehicle-gallery/` | `dist/wbw-vehicle-gallery.zip` | /wbw-vehicle-gallery-plugin/ |
+| WBW Restaurant Menu | 1.0.0 | `plugins/wbw-restaurant-menu/` | `dist/wbw-restaurant-menu.zip` | /wbw-restaurant-menu-plugin/ |
+| WBW Restaurant Opening Hours | 1.0.0 | `plugins/wbw-restaurant-opening-hours/` | `dist/wbw-restaurant-opening-hours.zip` | /wbw-restaurant-opening-hours-plugin/ |
 | WBW Variation Swatches for WooCommerce | 1.0.0 | `plugins/wbw-variation-swatches/` | `dist/wbw-variation-swatches.zip` | /wbw-variation-swatches-plugin/ |
 | WBW Wishlist for WooCommerce | 1.0.0 | `plugins/wbw-wishlist/` | `dist/wbw-wishlist.zip` | /wbw-wishlist-plugin/ |
 | WBW Quick View for WooCommerce | 1.0.0 | `plugins/wbw-quick-view/` | `dist/wbw-quick-view.zip` | /wbw-quick-view-plugin/ |
@@ -166,8 +168,8 @@ Automotive plan: 39 of the 39 plugins are done (Auto Loan and EMI Calculator, Fu
 
 Built from the shared kit in `tools/auto-kit/` (`"category": "restaurant"` in conf.json). Proposed order:
 
-- [ ] Restaurant Menu: menus, sections, dishes, sizes, allergens, filters
-- [ ] Restaurant Opening Hours: week, holidays, live "Open now" label
+- [x] Restaurant Menu: menus, sections, dishes, sizes, allergens, filters
+- [x] Restaurant Opening Hours: week, holidays, live "Open now" label
 - [ ] Restaurant Table Reservation: tables, times, requests, reminders
 - [ ] Restaurant Food Ordering: pickup and delivery orders, paid on the spot
 - [ ] Restaurant QR Code Menu: printed codes for each table
