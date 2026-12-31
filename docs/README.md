@@ -72,6 +72,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Advanced Forms for Elementor | 1.0.0 | `plugins/wbw-advanced-forms/` | `dist/wbw-advanced-forms.zip` | /wbw-advanced-forms-plugin/ |
 | WBW Pricing Table for Elementor | 1.0.0 | `plugins/wbw-pricing-table/` | `dist/wbw-pricing-table.zip` | /wbw-pricing-table-plugin/ |
 | WBW Interactive Image for Elementor | 1.0.0 | `plugins/wbw-interactive-image/` | `dist/wbw-interactive-image.zip` | /wbw-interactive-image-plugin/ |
+| WBW Advanced Content for Elementor | 1.0.0 | `plugins/wbw-advanced-content/` | `dist/wbw-advanced-content.zip` | /wbw-advanced-content-plugin/ |
 
 All real-estate plugins except the Mortgage and EMI Calculator and Contact Buttons need an active Property Manager key.
 Those two work on their own and join in when Property Manager is active.
@@ -79,10 +80,10 @@ Those two work on their own and join in when Property Manager is active.
 Real-estate plan: all 30 plugins are done (01–30). Published 25–26 Dec 2026 with WBW License Manager 1.0.25 and WBW Product Files 1.0.28 (53 ZIPs). Property Map ships Leaflet 1.9.4 and
 Leaflet.markercluster 1.5.3 in `vendor/` (BSD-2 / MIT, licence files included) and uses OpenStreetMap tiles by default.
 
-WooCommerce and Elementor plan (one plugin at a time, each free with all free and pro features): 15 of 16 done. The
+WooCommerce and Elementor plan (one plugin at a time, each free with all free and pro features): 16 of 16 done. The
 WooCommerce part is complete: Variation Swatches, Wishlist, Quick View, Product Badges, Product Compare, Checkout Field Editor,
-Side Cart and Size Chart. The Elementor part so far: Header Footer Builder, WooCommerce Widgets, Post Grid, Mega Menu, Advanced Forms, Pricing Table and Interactive Image, the last one
-published on 30 Dec 2026 with WBW License Manager 1.0.40 and WBW Product Files 1.0.43 (68 ZIPs). Next: Advanced Content.
+Side Cart and Size Chart. The Elementor part so far: Header Footer Builder, WooCommerce Widgets, Post Grid, Mega Menu, Advanced Forms, Pricing Table, Interactive Image and Advanced Content, the last one
+published on 31 Dec 2026 with WBW License Manager 1.0.41 and WBW Product Files 1.0.44 (69 ZIPs). The plan is complete.
 
 ## License rules (every product, now and in future)
 
