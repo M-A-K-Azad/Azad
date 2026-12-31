@@ -5,7 +5,7 @@ Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: elementor
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 26 blog widgets for Elementor's free version: grids, magazines, carousels, filters without reloading, and your own post cards and post pages.
@@ -83,5 +83,8 @@ Yes. Type the name of the field in the widget "Post Custom Field" or as a part o
 Your theme shows its own post pages again and the widgets are hidden. Your templates and pages are kept.
 
 == Changelog ==
+= 1.0.1 =
+* Fixed: after a key was renewed, the widgets could stay hidden for up to a day. They are now back with the next visit.
+* The same for widgets that were switched off and on again.
 = 1.0.0 =
 * First version

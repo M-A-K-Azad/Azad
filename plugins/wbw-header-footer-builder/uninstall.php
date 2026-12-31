@@ -8,6 +8,8 @@
 
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 
+delete_option( 'wbwhf_state' );
+
 $wbwhf_options = get_option( 'wbwhf_options', array() );
 if ( is_array( $wbwhf_options ) && ! empty( $wbwhf_options['delete_data'] ) ) {
 	global $wpdb;
