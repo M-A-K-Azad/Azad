@@ -1,0 +1,22 @@
+Tutorial
+
+Meet WBW Restaurant Daily Specials, a free WordPress plugin that shows your dish of the day and your weekly lunch plan.
+First, download it from Web Builder WordPress dot com, get your free key, and paste it under Settings, WBW Licenses.
+Add a special with a name, a kind, a date and a price. Choose a dish from WBW Restaurant Menu, and its picture and allergens are filled in.
+For the same soup every weekday, choose every week, and tick Monday to Friday.
+The week planner shows all seven days. Add a special on any day, and copy the whole week to the next week in one click.
+On your website, today's specials appear as cards, with the old price crossed out, diet labels and allergens.
+When a dish runs out, mark it sold out. When the serving time ends, it is greyed out by itself.
+The lunch plan shows Monday to Friday, your lunch offer and buttons for this week and next week. Guests can print it too.
+A bar at the top of every page tells visitors what is cooking today, on desktop and on phones.
+Choose cards or a list, your colours and your currency in the settings.
+Download it free at Web Builder WordPress dot com, and subscribe for more free restaurant plugins.
+
+Short
+
+Your dish of the day on your website, free for WordPress.
+Today's specials as cards, with prices and allergens.
+Sold out? One click, and guests see it.
+Plan the whole week, and copy it in one click.
+Plus a weekly lunch plan your guests can print.
+Get it free at Web Builder WordPress dot com.

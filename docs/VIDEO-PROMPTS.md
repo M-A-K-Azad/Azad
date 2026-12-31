@@ -1346,3 +1346,30 @@ Chapters
 0:53 Print A4 sheets and table tents
 1:02 See the scans
 1:09 Privacy: codes made on your own website
+
+## 34. WBW Restaurant Daily Specials: narrated tutorial and Short (31 Dec 2026)
+
+File: `docs/videos/wbw-restaurant-daily-specials-tutorial-narrated.mp4` (1:28, 16:9) · Thumbnail: `docs/videos/wbw-restaurant-daily-specials-tutorial-thumbnail.jpg`
+Short: `docs/videos/wbw-restaurant-daily-specials-short.mp4` (0:23, 9:16) · Cover: `docs/videos/wbw-restaurant-daily-specials-short-cover.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-restaurant-daily-specials-tutorial-web.mp4 and
+https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-restaurant-daily-specials-short.mp4
+
+Narration in `docs/videos/wbw-restaurant-daily-specials-narration.txt`, spoken with the local Kokoro voice af_heart (the
+ElevenLabs credits were used up until about 3 Jan 2027), background music, word-by-word captions, warm saffron colours.
+
+The Short was posted on 31 Dec 2026 to Facebook (Reel), Instagram (Reel), Threads and TikTok. YouTube: not uploaded yet,
+because the Windsor plan allows one YouTube upload a day and QR Code Menu used it; planned for 1 Jan 2027 after 08:00 UTC.
+
+**Title:** Free Daily Specials Plugin for WordPress: Dish of the Day and Weekly Lunch Plan
+
+Chapters
+0:00 What the plugin does
+0:09 Install and free key
+0:18 Add a special
+0:29 Every weekday
+0:35 The week planner and copying a week
+0:43 Today's specials on your website
+0:51 Sold out and over for today
+0:58 The weekly lunch plan
+1:07 The top bar
+1:14 Settings
