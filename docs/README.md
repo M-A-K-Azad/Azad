@@ -176,7 +176,7 @@ Built from the shared kit in `tools/auto-kit/` (`"category": "restaurant"` in co
 - [x] Restaurant Table Reservation: tables, times, requests, reminders
 - [x] Restaurant Food Ordering: pickup and delivery orders, paid on the spot
 - [x] Restaurant QR Code Menu: printed codes for each table
-- [ ] Restaurant Daily Specials: dish of the day and weekly lunch plan
+- [ ] Restaurant Daily Specials: dish of the day and weekly lunch plan (being built by session sharp-einstein-46wgal since 31 Dec 2026 08:20 UTC; next free item: Allergen Table)
 - [ ] Restaurant Allergen Table: all dishes against all allergens, for printing
 - [ ] Restaurant Catering Inquiry: event, guests, budget, menu wishes
 - [ ] Restaurant Private Events: rooms, packages, requests
