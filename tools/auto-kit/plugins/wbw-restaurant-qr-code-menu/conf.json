@@ -1,0 +1,8 @@
+{"prefix":"WBWQM","category":"restaurant","name":"WBW Restaurant QR Code Menu","title":"WBW Restaurant QR Code Menu – Table QR Codes",
+"desc":"A QR code for each table that opens your menu on the phone of the guest. Print cards for all tables at once, change where a code leads without printing it again, and see how often each code is scanned.",
+"short":"QR codes for your tables: print cards for every table, short links you can change later, a welcome line with the table name, Wi-Fi codes and scan counts.",
+"wptags":"qr code, qr menu, restaurant, table, contactless menu",
+"accent":"#0f766e","modules":["records"],"extra":["qr"],"tags":["wbw_qr_code","wbw_qr_welcome"],"types":["wbwqm_code"],
+"sent":"nothing about your guests",
+"off":"printed codes with short links open your home page instead of your menu, and nothing is counted; your codes and settings are kept",
+"privacy":"The QR codes are made on your own website; nothing is sent to another service. When a guest scans a code, the plugin only adds one to a counter for that code and that day. It saves no IP address, no cookie and nothing else about the guest."}
