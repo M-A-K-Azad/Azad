@@ -1,0 +1,8 @@
+{"prefix":"WBWDS","category":"restaurant","name":"WBW Restaurant Daily Specials","title":"WBW Restaurant Daily Specials – Dish of the Day and Lunch Plan",
+"desc":"Show your dish of the day, soup of the day and lunch specials: on a date or on the same weekdays every week, with a weekly lunch plan to print, a bar on every page and sold out for today.",
+"short":"Dish of the day, soup and lunch specials on dates or every week, a printable weekly lunch plan and a bar on every page.",
+"wptags":"daily specials, dish of the day, lunch menu, restaurant, soup of the day",
+"accent":"#b45309","modules":["records"],"tags":["wbw_daily_specials","wbw_lunch_plan","wbw_todays_special"],"types":["wbwds_special"],
+"sent":"nothing about your visitors or your specials",
+"off":"the specials, the lunch plan and the bar are hidden, and everything you saved is kept",
+"privacy":"The plugin stores nothing about your visitors."}
