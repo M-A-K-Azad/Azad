@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Mega Menu Builder for Elementor
  * Plugin URI:        https://webbuilderwordpress.com/wbw-mega-menu-plugin/
  * Description:       Mega menus for Elementor's free version: drop-downs with columns, pictures, products and your own Elementor templates, icons and badges, side menus, a sticky bar and a menu for phones. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWMM_VERSION', '1.0.0' );
+define( 'WBWMM_VERSION', '1.0.1' );
 define( 'WBWMM_SLUG', 'wbw-mega-menu' );
 define( 'WBWMM_FILE', __FILE__ );
 define( 'WBWMM_DIR', plugin_dir_path( __FILE__ ) );
@@ -39,12 +39,40 @@ function wbwmm_licensed() {
 	return WBW_License_Client::is_active( WBWMM_SLUG );
 }
 
+/**
+ * Elementor keeps finished pages for a day. When widgets come or go (key, switches, new version), these copies must be made again.
+ *
+ * @param string $state What can be shown now.
+ */
+function wbwmm_refresh( $state ) {
+	if ( get_option( 'wbwmm_state' ) === $state ) {
+		return;
+	}
+	update_option( 'wbwmm_state', $state );
+	add_action(
+		'wp_loaded',
+		static function () {
+			if ( class_exists( '\\Elementor\\Plugin' ) && isset( \Elementor\Plugin::$instance->files_manager ) ) {
+				\Elementor\Plugin::$instance->files_manager->clear_cache();
+			}
+		}
+	);
+}
+
+register_deactivation_hook(
+	__FILE__,
+	static function () {
+		delete_option( 'wbwmm_state' );
+	}
+);
+
 // On init, because the texts of the settings can be translated from then on.
 add_action(
 	'init',
 	static function () {
 		if ( ! wbwmm_licensed() ) {
 			WBW_License_Client::lock_down( WBWMM_SLUG, array() );
+			wbwmm_refresh( 'locked' );
 			return;
 		}
 		if ( ! did_action( 'elementor/loaded' ) ) {
@@ -62,6 +90,7 @@ add_action(
 			require_once WBWMM_DIR . 'includes/class-wbwmm-' . $f . '.php';
 		}
 		WBWMM_Front::init();
+		wbwmm_refresh( WBWMM_VERSION . implode( ',', WBWMM_Options::get( 'off' ) ) );
 		WBWMM_Menu::init();
 		WBWMM_Place::init();
 		if ( is_admin() ) {

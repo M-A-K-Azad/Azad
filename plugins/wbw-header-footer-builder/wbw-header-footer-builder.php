@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Header Footer Builder for Elementor
  * Plugin URI:        https://webbuilderwordpress.com/wbw-header-footer-builder-plugin/
  * Description:       Design headers, footers and announcement bars with Elementor: as many templates as you want, rules for pages, visitors, devices and dates, sticky and transparent headers, a menu for phones, mega menus and seven widgets. Works with Elementor's free version. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWHF_VERSION', '1.0.0' );
+define( 'WBWHF_VERSION', '1.0.1' );
 define( 'WBWHF_SLUG', 'wbw-header-footer-builder' );
 define( 'WBWHF_FILE', __FILE__ );
 define( 'WBWHF_DIR', plugin_dir_path( __FILE__ ) );
@@ -65,6 +65,33 @@ add_action(
 	20
 );
 
+/**
+ * Elementor keeps finished pages for a day. When widgets come or go (key, new version), these copies must be made again.
+ *
+ * @param string $state What can be shown now.
+ */
+function wbwhf_refresh( $state ) {
+	if ( get_option( 'wbwhf_state' ) === $state ) {
+		return;
+	}
+	update_option( 'wbwhf_state', $state );
+	add_action(
+		'wp_loaded',
+		static function () {
+			if ( class_exists( '\\Elementor\\Plugin' ) && isset( \Elementor\Plugin::$instance->files_manager ) ) {
+				\Elementor\Plugin::$instance->files_manager->clear_cache();
+			}
+		}
+	);
+}
+
+register_deactivation_hook(
+	__FILE__,
+	static function () {
+		delete_option( 'wbwhf_state' );
+	}
+);
+
 // On init, because the texts of the settings can be translated from then on.
 add_action(
 	'init',
@@ -73,6 +100,7 @@ add_action(
 		WBWHF_Templates::register( $ready );
 		if ( ! wbwhf_licensed() ) {
 			WBW_License_Client::lock_down( WBWHF_SLUG, array( 'shortcodes' => array( 'wbw_template' ) ) );
+			wbwhf_refresh( 'locked' );
 			return;
 		}
 		if ( ! $ready ) {
@@ -89,6 +117,7 @@ add_action(
 		}
 		WBWHF_Menu::init();
 		WBWHF_Front::init();
+		wbwhf_refresh( WBWHF_VERSION );
 		if ( is_admin() ) {
 			require_once WBWHF_DIR . 'includes/class-wbwhf-designs.php';
 			require_once WBWHF_DIR . 'includes/class-wbwhf-admin.php';

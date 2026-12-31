@@ -8,6 +8,8 @@
 
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 
+delete_option( 'wbwew_state' );
+
 $wbwew_options = get_option( 'wbwew_options', array() );
 if ( is_array( $wbwew_options ) && ! empty( $wbwew_options['delete_data'] ) ) {
 	delete_option( 'wbwew_options' );

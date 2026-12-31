@@ -5,7 +5,7 @@ Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: elementor
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 Forms with steps, conditions, file uploads, e-mails and saved submissions. Works with Elementor's free version.
@@ -99,5 +99,8 @@ Forms work on cached pages. If a form opens or closes by date, renew the cache a
 The forms are no longer shown. Submissions, files and settings are kept, unless you chose under Settings to delete them with the plugin.
 
 == Changelog ==
+= 1.0.1 =
+* Fixed: after a key was renewed, the widgets could stay hidden for up to a day. They are now back with the next visit.
+* The same for widgets that were switched off and on again.
 = 1.0.0 =
 * First version

@@ -8,6 +8,8 @@
 
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 
+delete_option( 'wbwmm_state' );
+
 $wbwmm_options = get_option( 'wbwmm_options', array() );
 if ( is_array( $wbwmm_options ) && ! empty( $wbwmm_options['delete_data'] ) ) {
 	delete_option( 'wbwmm_options' );

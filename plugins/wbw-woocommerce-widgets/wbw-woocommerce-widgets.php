@@ -3,7 +3,7 @@
  * Plugin Name:       WBW WooCommerce Widgets for Elementor
  * Plugin URI:        https://webbuilderwordpress.com/wbw-woocommerce-widgets-plugin/
  * Description:       34 WooCommerce widgets for Elementor's free version: product grids, lists, carousels, sliders and masonry, a query builder, filters without reloading, your own product cards, countdowns, galleries, tabs, bought together and your own product page. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWEW_VERSION', '1.0.0' );
+define( 'WBWEW_VERSION', '1.0.1' );
 define( 'WBWEW_SLUG', 'wbw-woocommerce-widgets' );
 define( 'WBWEW_FILE', __FILE__ );
 define( 'WBWEW_DIR', plugin_dir_path( __FILE__ ) );
@@ -51,15 +51,44 @@ add_action(
 	}
 );
 
+/**
+ * Elementor keeps finished pages for a day. When widgets come or go (key, switches, WooCommerce, new version), these copies must be made again.
+ *
+ * @param string $state What can be shown now.
+ */
+function wbwew_refresh( $state ) {
+	if ( get_option( 'wbwew_state' ) === $state ) {
+		return;
+	}
+	update_option( 'wbwew_state', $state );
+	add_action(
+		'wp_loaded',
+		static function () {
+			if ( class_exists( '\\Elementor\\Plugin' ) && isset( \Elementor\Plugin::$instance->files_manager ) ) {
+				\Elementor\Plugin::$instance->files_manager->clear_cache();
+			}
+		}
+	);
+}
+
+register_deactivation_hook(
+	__FILE__,
+	static function () {
+		delete_option( 'wbwew_state' );
+	}
+);
+
 // On init, because the texts of the settings can be translated from then on.
 add_action(
 	'init',
 	static function () {
 		if ( ! wbwew_licensed() ) {
 			WBW_License_Client::lock_down( WBWEW_SLUG, array() );
+			wbwew_refresh( 'locked' );
 			return;
 		}
 		if ( ! class_exists( 'WooCommerce' ) || ! did_action( 'elementor/loaded' ) ) {
+			wbwew_refresh( 'waiting' );
 			add_action(
 				'admin_notices',
 				static function () {
@@ -74,6 +103,7 @@ add_action(
 			require_once WBWEW_DIR . 'includes/class-wbwew-' . $f . '.php';
 		}
 		WBWEW_Front::init();
+		wbwew_refresh( WBWEW_VERSION . implode( ',', WBWEW_Options::get( 'off' ) ) );
 		WBWEW_Pages::init();
 		if ( is_admin() ) {
 			require_once WBWEW_DIR . 'includes/class-wbwew-designs.php';
