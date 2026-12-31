@@ -230,7 +230,8 @@ class WBWQQ_Forms {
 		if ( $wrong ) {
 			return new WP_Error( 'wbwqq', __( 'Some details need your attention.', 'wbw-qq-slug' ), array_map( 'strval', $wrong ) );
 		}
-		if ( ! self::allowed( empty( $form['login'] ) ? '' : 'u' . $user ) ) {
+		// Forms behind a secret link (free) have no limit: stopping e-mails must always work.
+		if ( empty( $form['free'] ) && ! self::allowed( empty( $form['login'] ) ? '' : 'u' . $user ) ) {
 			return $fail( __( 'Many messages came from this connection. Please try again in an hour.', 'wbw-qq-slug' ) );
 		}
 		unset( $values['consent'] );

@@ -52,5 +52,6 @@ foreach ( array( 'wbwqq_options', 'wbwqq_folder', 'wbwqq_db', 'wbwqq_store', 'wb
 	delete_option( $wbwqq_name );
 }
 delete_metadata( 'post', 0, '_wbwqq_fit', '', true );
+delete_metadata( 'post', 0, '_wbwqq_told', '', true );
 delete_metadata( 'user', 0, 'wbwqq_no_mail', '', true );
 flush_rewrite_rules();

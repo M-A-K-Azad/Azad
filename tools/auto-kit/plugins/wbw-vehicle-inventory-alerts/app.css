@@ -1,0 +1,18 @@
+.wbwqq .wbwqq-intro{margin:0 0 18px}
+.wbwqq .wbwqq-mine{margin:18px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
+.wbwqq .wbwqq-mine[open]>summary{margin:0 0 10px}
+.wbwqq .wbwqq-new{margin:26px 0 0}
+.wbwqq .wbwqq-new h3{margin:0 0 12px}
+.wbwqq .wbwqq-items{display:grid;gap:12px;margin:14px 0}
+.wbwqq .wbwqq-item{display:grid;gap:10px;margin:0;padding:16px;border:1px solid var(--line);border-left:5px solid var(--wbwqq-a);border-radius:10px}
+.wbwqq .wbwqq-item h3{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;margin:0;font-size:18px;overflow-wrap:anywhere}
+.wbwqq .wbwqq-item p{margin:0}
+.wbwqq .wbwqq-tools{display:flex;flex-wrap:wrap;gap:8px}
+.wbwqq .wbwqq-inline .wbwqq-grid:empty{display:none}
+.wbwqq .wbwqq-inline .wbwqq-acts{margin:0}
+.wbwqq .wbwqq-inline .wbwqq-btn{min-height:38px;padding:5px 14px;font-size:14px}
+.wbwqq .wbwqq-item details[open]>summary{margin:0 0 10px}
+.wbwqq .wbwqq-new .wbwqq-body{padding:12px 14px 16px}
+.wbwqq .wbwqq-new .wbwqq-body p{margin:4px 0 0}
+@container (min-width:480px){.wbwqq .wbwqq-new .wbwqq-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (min-width:800px){.wbwqq .wbwqq-new .wbwqq-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
