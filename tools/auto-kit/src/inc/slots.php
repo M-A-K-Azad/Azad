@@ -6,6 +6,7 @@
  * what( $raw ) – the clean choice of the customer, or a WP_Error; length( $what ) – minutes;
  * fits( $what, $date, $from, $to, $busy ) – extra values for the booking (who and where), or false when nothing is free;
  * clash( $id, $values ) – why a booking cannot stay at its time, or ''; when( $values ) – the time as text.
+ * arrivals() – makes the opening hours the first and the last arrival; more_states() – further states: key => array( name, button ).
  * A plugin that rents by the day has days() and quote() instead of fits() and length().
  *
  * @package WBWQQ
@@ -230,7 +231,9 @@ class WBWQQ_Slots {
 			return $out;
 		}
 		foreach ( self::windows( $date, $what ) as $w ) {
-			for ( $t = $w[0]; $t + $len <= $w[1]; $t += $step ) {
+			// A restaurant takes guests until the last arrival, however long they stay.
+			$last = method_exists( 'WBWQQ_Plugin', 'arrivals' ) ? min( $w[1], 1439 ) : $w[1] - $len;
+			for ( $t = $w[0]; $t <= $last; $t += $step ) {
 				if ( self::start( array( 'date' => $date, 'time' => self::clock( $t ) ) )->getTimestamp() >= $soon && false !== WBWQQ_Plugin::fits( $what, $date, $t, $t + $len, $busy ) ) {
 					$out[] = self::clock( $t );
 				}
@@ -358,7 +361,7 @@ class WBWQQ_Slots {
 			$all = array();
 			for ( $n = 1; $n < 8; $n++ ) {
 				foreach ( array_filter( explode( ', ', (string) WBWQQ_Kit::opt( 'day_' . $n ) ) ) as $part ) {
-					for ( $t = self::minutes( $part ); $t < self::minutes( substr( $part, 6 ) ); $t += max( 5, (int) WBWQQ_Kit::opt( 'step' ) ) ) {
+					for ( $t = self::minutes( $part ); $t < min( 1440, self::minutes( substr( $part, 6 ) ) + ( method_exists( 'WBWQQ_Plugin', 'arrivals' ) ? 1 : 0 ) ); $t += max( 5, (int) WBWQQ_Kit::opt( 'step' ) ) ) {
 						$all[ self::clock( $t ) ] = WBWQQ_Kit::hour( self::clock( $t ) );
 					}
 				}
@@ -385,7 +388,11 @@ class WBWQQ_Slots {
 			'done'      => __( 'Done', 'wbw-qq-slug' ),
 			'rejected'  => __( 'Rejected', 'wbw-qq-slug' ),
 			'cancelled' => __( 'Cancelled', 'wbw-qq-slug' ),
-		);
+		) + wp_list_pluck( self::more_states(), 0 );
+	}
+
+	private static function more_states() {
+		return method_exists( 'WBWQQ_Plugin', 'more_states' ) ? WBWQQ_Plugin::more_states() : array();
 	}
 
 	public static function work_fields() {
@@ -502,7 +509,7 @@ class WBWQQ_Slots {
 	public static function sheet( $id ) {
 		$s    = WBWQQ_Records::get( $id, 'status' );
 		$tone = array( 'pending' => 'warn', 'approved' => 'good', 'done' => 'plain', 'rejected' => 'bad', 'cancelled' => 'bad' );
-		return '<div class="wbwqq-booking"><p>' . WBWQQ_Kit::badge( self::states()[ $s ], $tone[ $s ] ) . '</p>' . WBWQQ_Kit::facts( WBWQQ_Plugin::facts_of( $id ), 'is-box' ) . '<p class="wbwqq-noprint">' . WBWQQ_Kit::print_button( __( 'Print booking', 'wbw-qq-slug' ) ) . '</p></div>';
+		return '<div class="wbwqq-booking"><p>' . WBWQQ_Kit::badge( self::states()[ $s ], isset( $tone[ $s ] ) ? $tone[ $s ] : 'plain' ) . '</p>' . WBWQQ_Kit::facts( WBWQQ_Plugin::facts_of( $id ), 'is-box' ) . '<p class="wbwqq-noprint">' . WBWQQ_Kit::print_button( __( 'Print booking', 'wbw-qq-slug' ) ) . '</p></div>';
 	}
 
 	private static function may_change( $id ) {
@@ -714,6 +721,7 @@ class WBWQQ_Slots {
 		if ( 'approved' === $s ) {
 			$list['done']      = __( 'Done', 'wbw-qq-slug' );
 			$list['cancelled'] = __( 'Cancel', 'wbw-qq-slug' );
+			$list             += wp_list_pluck( self::more_states(), 1 );
 		}
 		foreach ( $list as $to => $label ) {
 			$actions[ 'wbwqq_' . $to ] = '<a href="' . esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=wbwqq_state&to=' . $to . '&id=' . $post->ID ), 'wbwqq_state' ) ) . '">' . esc_html( $label ) . '</a>';

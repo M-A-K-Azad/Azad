@@ -1,0 +1,21 @@
+.wbwta .wbwta-larger{margin:10px 0 18px;color:var(--dim);font-size:15px}
+.wbwta .wbwta-larger a{font-weight:700;white-space:nowrap}
+/* The day plan in the dashboard. */
+.wbwta-daybar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}
+.wbwta-daybar h2{margin:0;min-width:240px;text-align:center}
+.wbwta-daybar form{margin-left:auto}
+.wbwta-line{margin:16px 0 24px;overflow-x:auto;border:1px solid #c3c4c7;border-radius:8px;background:#fff}
+.wbwta-row{display:grid;grid-template-columns:150px minmax(620px,1fr);min-height:46px;border-top:1px solid #e0e0e2}
+.wbwta-row.is-head{min-height:30px;border:0;background:#f6f7f7}
+.wbwta-row>span{position:sticky;left:0;z-index:2;padding:6px 10px;border-right:1px solid #c3c4c7;background:#fff;line-height:1.3}
+.wbwta-row.is-head>span{background:#f6f7f7}
+.wbwta-row small{display:block;color:#50575e;font-size:11px}
+.wbwta-row>div{position:relative;background:repeating-linear-gradient(90deg,#e0e0e2 0 1px,transparent 1px calc(100%/var(--n)))}
+.wbwta-row i{position:absolute;top:7px;padding-left:5px;color:#50575e;font-size:12px;font-style:normal}
+.wbwta-row .wbwta-item{position:absolute;top:5px;bottom:5px;box-sizing:border-box;margin:0;padding:8px 7px;border-right:1px solid #fff;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wbwta-service .wbwta-item{display:inline-block;margin:0}
+.wbwta-service .is-noshow{border-left-color:#b32d2e;background:#fcf0f1;color:#691c1c!important}
+.wbwta-word{display:none}
+.wbwta-does{display:block;margin-top:5px;font-size:12px}
+@media (max-width:782px){.wbwta-word{display:inline}.wbwta-row{grid-template-columns:104px minmax(560px,1fr)}.wbwta-daybar form{margin:0}.wbwta-daybar h2{order:-1;flex-basis:100%;text-align:left}.wbwta-service :is(tbody,tr,td){display:block}.wbwta-service{display:block}.wbwta-service thead{display:none}.wbwta-service td{padding:3px 12px}.wbwta-service tr{padding:9px 0}}
+@media print{#adminmenumain,#wpadminbar,#wpfooter,.notice,.wbwta-plan .page-title-action,.wbwta-daybar :is(.button,form),.wbwta-does{display:none!important}#wpcontent{margin:0!important;padding:0!important}.wbwta-line{overflow:visible}.wbwta-row{grid-template-columns:110px 1fr}.wbwta-plan *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
