@@ -402,6 +402,36 @@
 		if (!cookie('woocommerce_items_in_cart')) { if (state && state.count) { load(); } } else if (!state || state.hash !== hash) { load(); }
 	}
 
+	/* Other fixed buttons and bars of WBW plugins may stand in the same corner. The button moves above them. */
+	var OTHERS = '.wbwcb-launch,.wbwcb-bar,.wbwai-fab,.wbwew-sticky,.wbwpc-tray,.wbwpc-round,.wbwaf-open.is-fix,.wbwtoc-top';
+	function lift() {
+		all('.wbwflc-fab.is-on').forEach(function (f) {
+			f.style.marginBottom = '';
+			var r = f.getBoundingClientRect(), up = 0, i, moved = true;
+			if (r.top + r.height / 2 < window.innerHeight * 0.6) { return; } /* at the top or in the middle */
+			var list = all(OTHERS).map(function (e) {
+				var c = window.getComputedStyle(e);
+				return c.visibility === 'hidden' || c.opacity === '0' ? null : e.getBoundingClientRect();
+			}).filter(function (b) { return b && b.width && b.height && b.left < r.right + 4 && b.right > r.left - 4; });
+			for (i = 0; moved && i < 6; i++) {
+				moved = false;
+				list.forEach(function (b) {
+					if (b.top < r.bottom - up + 4 && b.bottom > r.top - up - 4) { up = r.bottom - b.top + 14; moved = true; }
+				});
+			}
+			if (up && r.top - up > 0) { f.style.marginBottom = up + 'px'; }
+		});
+	}
+	function lifts() {
+		var wait = 0;
+		function soon() { if (!wait) { wait = setTimeout(function () { wait = 0; lift(); }, 200); } }
+		lift();
+		[600, 2000].forEach(function (t) { setTimeout(lift, t); });
+		window.addEventListener('resize', soon);
+		window.addEventListener('scroll', soon, { passive: true });
+		document.addEventListener('click', soon);
+	}
+
 	function start() {
 		root = document.getElementById('wbwflc');
 		toastBox = one('.wbwflc-toast');
@@ -431,6 +461,7 @@
 		document.body.addEventListener('wc-blocks_added_to_cart', function () { if (!own) { added(); } });
 		document.body.addEventListener('wc-blocks_removed_from_cart', function () { if (!own) { load(); } });
 		window.addEventListener('wc-blocks_store_sync_required', function () { if (!own && !known) { clearTimeout(start.t); start.t = setTimeout(function () { if (!known) { load(); } }, 400); } });
+		lifts();
 		window.addEventListener('pageshow', function (e) { if (e.persisted) { check(); } });
 		document.addEventListener('visibilitychange', function () { if (!document.hidden) { check(); } });
 		phone.addEventListener('change', function () { if (shown) { close(); } });

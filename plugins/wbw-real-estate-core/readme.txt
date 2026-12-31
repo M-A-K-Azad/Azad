@@ -4,7 +4,7 @@ Tags: real estate, integrations, smtp, sms, whatsapp
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 The control centre of the WBW Real Estate suite: one dashboard for all 30 plugins, shared integrations, one brand colour, notifications, roles, system status and a developer API.
@@ -35,5 +35,8 @@ Full tutorial: https://webbuilderwordpress.com/wbw-real-estate-core-plugin/
 3. WBW Real Estate → Dashboard: see which plugins you have, then fill in Integrations and Design.
 
 == Changelog ==
+= 1.0.1 =
+* Fixed: a PHP notice about translations that were loaded too early.
+
 = 1.0.0 =
 * First release.

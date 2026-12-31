@@ -4,7 +4,7 @@ Tags: real estate, property map, map search, openstreetmap, realtor
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 Show your properties on an interactive map with prices on the markers, a map + list view and "near me" search.
@@ -38,6 +38,9 @@ Map pictures (tiles) are loaded by the visitor's browser from the map service yo
 5. Add the "WBW Property Map" block or [wbw_property_map] to a page.
 
 == Changelog ==
+
+= 1.0.1 =
+* Fixed: a PHP warning on the settings page while WBW Property Manager was not active.
 
 = 1.0.0 =
 * First release.

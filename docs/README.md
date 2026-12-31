@@ -5,7 +5,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | Product | Version | Source | Install ZIP | Tutorial page |
 |---------|---------|--------|-------------|---------------|
 | WBW Starter Theme | 1.1.0 | `themes/wbw-starter/` | `dist/wbw-starter.zip` | /wbw-starter-theme/ |
-| WBW Smart TOC | 1.1.0 | `plugins/wbw-smart-toc/` | `dist/wbw-smart-toc.zip` | /wbw-smart-toc-plugin/ |
+| WBW Smart TOC | 1.1.1 | `plugins/wbw-smart-toc/` | `dist/wbw-smart-toc.zip` | /wbw-smart-toc-plugin/ |
 | WBW Header Builder | 1.2.0 | `plugins/wbw-header-builder/` | `dist/wbw-header-builder.zip` | /wbw-header-builder-plugin/ |
 | WBW Footer Builder | 1.1.0 | `plugins/wbw-footer-builder/` | `dist/wbw-footer-builder.zip` | /wbw-footer-builder-plugin/ |
 | WBW Smart Cart | 1.2.0 | `plugins/wbw-smart-cart/` | `dist/wbw-smart-cart.zip` | /wbw-smart-cart-plugin/ |
@@ -14,15 +14,15 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Property Manager | 1.1.7 | `plugins/wbw-property-manager/` | `dist/wbw-property-manager.zip` | /wbw-property-manager-plugin/ |
 | WBW Property Search and Filter | 1.1.1 | `plugins/wbw-property-search/` | `dist/wbw-property-search.zip` | /wbw-property-search-plugin/ |
 | WBW Property Listings | 1.1.1 | `plugins/wbw-property-listings/` | `dist/wbw-property-listings.zip` | /wbw-property-listings-plugin/ |
-| WBW Property Details Pro | 1.1.2 | `plugins/wbw-property-details/` | `dist/wbw-property-details.zip` | /wbw-property-details-plugin/ |
-| WBW Property Map | 1.0.0 | `plugins/wbw-property-map/` | `dist/wbw-property-map.zip` | /wbw-property-map-plugin/ |
+| WBW Property Details Pro | 1.1.3 | `plugins/wbw-property-details/` | `dist/wbw-property-details.zip` | /wbw-property-details-plugin/ |
+| WBW Property Map | 1.0.1 | `plugins/wbw-property-map/` | `dist/wbw-property-map.zip` | /wbw-property-map-plugin/ |
 | WBW Property Favorites | 1.0.0 | `plugins/wbw-property-favorites/` | `dist/wbw-property-favorites.zip` | /wbw-property-favorites-plugin/ |
-| WBW Property Comparison | 1.0.0 | `plugins/wbw-property-comparison/` | `dist/wbw-property-comparison.zip` | /wbw-property-comparison-plugin/ |
+| WBW Property Comparison | 1.0.1 | `plugins/wbw-property-comparison/` | `dist/wbw-property-comparison.zip` | /wbw-property-comparison-plugin/ |
 | WBW Mortgage and EMI Calculator | 1.0.0 | `plugins/wbw-mortgage-calculator/` | `dist/wbw-mortgage-calculator.zip` | /wbw-mortgage-calculator-plugin/ |
 | WBW Agent and Agency Manager | 1.0.1 | `plugins/wbw-agent-manager/` | `dist/wbw-agent-manager.zip` | /wbw-agent-manager-plugin/ |
 | WBW Property Inquiry Manager | 1.0.0 | `plugins/wbw-inquiry-manager/` | `dist/wbw-inquiry-manager.zip` | /wbw-inquiry-manager-plugin/ |
 | WBW Property Appointment Booking | 1.0.0 | `plugins/wbw-property-booking/` | `dist/wbw-property-booking.zip` | /wbw-property-booking-plugin/ |
-| WBW Property Submission | 1.0.1 | `plugins/wbw-property-submission/` | `dist/wbw-property-submission.zip` | /wbw-property-submission-plugin/ |
+| WBW Property Submission | 1.0.2 | `plugins/wbw-property-submission/` | `dist/wbw-property-submission.zip` | /wbw-property-submission-plugin/ |
 | WBW User Accounts | 1.0.1 | `plugins/wbw-user-accounts/` | `dist/wbw-user-accounts.zip` | /wbw-user-accounts-plugin/ |
 | WBW Messaging | 1.0.0 | `plugins/wbw-messaging/` | `dist/wbw-messaging.zip` | /wbw-messaging-plugin/ |
 | WBW Contact Buttons | 1.0.0 | `plugins/wbw-contact-buttons/` | `dist/wbw-contact-buttons.zip` | /wbw-contact-buttons-plugin/ |
@@ -33,14 +33,14 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Real Estate Reviews | 1.0.0 | `plugins/wbw-reviews/` | `dist/wbw-reviews.zip` | /wbw-reviews-plugin/ |
 | WBW Real Estate Payments | 1.0.0 | `plugins/wbw-payments/` | `dist/wbw-payments.zip` | /wbw-payments-plugin/ |
 | WBW Real Estate Membership | 1.0.0 | `plugins/wbw-membership/` | `dist/wbw-membership.zip` | /wbw-membership-plugin/ |
-| WBW Featured Property Manager | 1.0.0 | `plugins/wbw-featured-properties/` | `dist/wbw-featured-properties.zip` | /wbw-featured-properties-plugin/ |
+| WBW Featured Property Manager | 1.0.1 | `plugins/wbw-featured-properties/` | `dist/wbw-featured-properties.zip` | /wbw-featured-properties-plugin/ |
 | WBW Property Investment Calculator | 1.0.0 | `plugins/wbw-investment-calculator/` | `dist/wbw-investment-calculator.zip` | /wbw-investment-calculator-plugin/ |
 | WBW AI Property Assistant | 1.0.0 | `plugins/wbw-ai-assistant/` | `dist/wbw-ai-assistant.zip` | /wbw-ai-property-assistant-plugin/ |
 | WBW Property Analytics | 1.0.0 | `plugins/wbw-property-analytics/` | `dist/wbw-property-analytics.zip` | /wbw-property-analytics-plugin/ |
 | WBW Real Estate SEO | 1.0.0 | `plugins/wbw-real-estate-seo/` | `dist/wbw-real-estate-seo.zip` | /wbw-real-estate-seo-plugin/ |
 | WBW Property Verification | 1.0.0 | `plugins/wbw-property-verification/` | `dist/wbw-property-verification.zip` | /wbw-property-verification-plugin/ |
 | WBW Property Locations | 1.0.0 | `plugins/wbw-property-locations/` | `dist/wbw-property-locations.zip` | /wbw-property-locations-plugin/ |
-| WBW Real Estate Core and Integrations | 1.0.0 | `plugins/wbw-real-estate-core/` | `dist/wbw-real-estate-core.zip` | /wbw-real-estate-core-plugin/ |
+| WBW Real Estate Core and Integrations | 1.0.1 | `plugins/wbw-real-estate-core/` | `dist/wbw-real-estate-core.zip` | /wbw-real-estate-core-plugin/ |
 | WBW Auto Loan and EMI Calculator | 1.0.1 | `plugins/wbw-auto-loan-calculator/` | `dist/wbw-auto-loan-calculator.zip` | /wbw-auto-loan-calculator-plugin/ |
 | WBW Fuel Cost Calculator | 1.0.0 | `plugins/wbw-fuel-cost-calculator/` | `dist/wbw-fuel-cost-calculator.zip` | /wbw-fuel-cost-calculator-plugin/ |
 | WBW EV Charging Cost Calculator | 1.0.0 | `plugins/wbw-ev-charging-calculator/` | `dist/wbw-ev-charging-calculator.zip` | /wbw-ev-charging-calculator-plugin/ |
@@ -52,7 +52,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Wheel Offset Calculator | 1.0.0 | `plugins/wbw-wheel-offset-calculator/` | `dist/wbw-wheel-offset-calculator.zip` | /wbw-wheel-offset-calculator-plugin/ |
 | WBW Bolt Pattern Finder | 1.0.0 | `plugins/wbw-bolt-pattern-finder/` | `dist/wbw-bolt-pattern-finder.zip` | /wbw-bolt-pattern-finder-plugin/ |
 | WBW Automotive Unit Converter | 1.0.0 | `plugins/wbw-auto-unit-converter/` | `dist/wbw-auto-unit-converter.zip` | /wbw-automotive-unit-converter-plugin/ |
-| WBW Vehicle Dimension Converter | 1.0.0 | `plugins/wbw-vehicle-dimension-converter/` | `dist/wbw-vehicle-dimension-converter.zip` | /wbw-vehicle-dimension-converter-plugin/ |
+| WBW Vehicle Dimension Converter | 1.0.1 | `plugins/wbw-vehicle-dimension-converter/` | `dist/wbw-vehicle-dimension-converter.zip` | /wbw-vehicle-dimension-converter-plugin/ |
 | WBW Engine Displacement Converter | 1.0.0 | `plugins/wbw-engine-displacement-converter/` | `dist/wbw-engine-displacement-converter.zip` | /wbw-engine-displacement-converter-plugin/ |
 | WBW Fuel Economy Converter | 1.0.0 | `plugins/wbw-fuel-economy-converter/` | `dist/wbw-fuel-economy-converter.zip` | /wbw-fuel-economy-converter-plugin/ |
 | WBW Vehicle Specification Database | 1.0.0 | `plugins/wbw-vehicle-specification-database/` | `dist/wbw-vehicle-specification-database.zip` | /wbw-vehicle-specification-database-plugin/ |
@@ -86,16 +86,16 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Product Badges and Labels for WooCommerce | 1.0.0 | `plugins/wbw-product-badges/` | `dist/wbw-product-badges.zip` | /wbw-product-badges-plugin/ |
 | WBW Product Compare for WooCommerce | 1.0.0 | `plugins/wbw-product-compare/` | `dist/wbw-product-compare.zip` | /wbw-product-compare-plugin/ |
 | WBW Checkout Field Editor for WooCommerce | 1.0.0 | `plugins/wbw-checkout-field-editor/` | `dist/wbw-checkout-field-editor.zip` | /wbw-checkout-field-editor-plugin/ |
-| WBW Side Cart and Floating Cart for WooCommerce | 1.0.0 | `plugins/wbw-side-cart/` | `dist/wbw-side-cart.zip` | /wbw-side-cart-plugin/ |
+| WBW Side Cart and Floating Cart for WooCommerce | 1.0.1 | `plugins/wbw-side-cart/` | `dist/wbw-side-cart.zip` | /wbw-side-cart-plugin/ |
 | WBW Product Size Chart for WooCommerce | 1.0.0 | `plugins/wbw-size-chart/` | `dist/wbw-size-chart.zip` | /wbw-size-chart-plugin/ |
 | WBW Header Footer Builder for Elementor | 1.0.1 | `plugins/wbw-header-footer-builder/` | `dist/wbw-header-footer-builder.zip` | /wbw-header-footer-builder-plugin/ |
-| WBW WooCommerce Widgets for Elementor | 1.0.1 | `plugins/wbw-woocommerce-widgets/` | `dist/wbw-woocommerce-widgets.zip` | /wbw-woocommerce-widgets-plugin/ |
+| WBW WooCommerce Widgets for Elementor | 1.0.2 | `plugins/wbw-woocommerce-widgets/` | `dist/wbw-woocommerce-widgets.zip` | /wbw-woocommerce-widgets-plugin/ |
 | WBW Post Grid for Elementor | 1.0.1 | `plugins/wbw-post-grid/` | `dist/wbw-post-grid.zip` | /wbw-post-grid-plugin/ |
-| WBW Mega Menu for Elementor | 1.0.1 | `plugins/wbw-mega-menu/` | `dist/wbw-mega-menu.zip` | /wbw-mega-menu-plugin/ |
+| WBW Mega Menu for Elementor | 1.0.2 | `plugins/wbw-mega-menu/` | `dist/wbw-mega-menu.zip` | /wbw-mega-menu-plugin/ |
 | WBW Advanced Forms for Elementor | 1.0.1 | `plugins/wbw-advanced-forms/` | `dist/wbw-advanced-forms.zip` | /wbw-advanced-forms-plugin/ |
 | WBW Pricing Table for Elementor | 1.0.0 | `plugins/wbw-pricing-table/` | `dist/wbw-pricing-table.zip` | /wbw-pricing-table-plugin/ |
 | WBW Interactive Image for Elementor | 1.0.0 | `plugins/wbw-interactive-image/` | `dist/wbw-interactive-image.zip` | /wbw-interactive-image-plugin/ |
-| WBW Advanced Content for Elementor | 1.0.0 | `plugins/wbw-advanced-content/` | `dist/wbw-advanced-content.zip` | /wbw-advanced-content-plugin/ |
+| WBW Advanced Content for Elementor | 1.0.1 | `plugins/wbw-advanced-content/` | `dist/wbw-advanced-content.zip` | /wbw-advanced-content-plugin/ |
 
 All real-estate plugins except the Mortgage and EMI Calculator and Contact Buttons need an active Property Manager key.
 Those two work on their own and join in when Property Manager is active.

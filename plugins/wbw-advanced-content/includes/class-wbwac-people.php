@@ -83,7 +83,7 @@ class WBWAC_W_timeline extends WBWAC_Base {
 		$a( 'image', __( 'Picture', 'wbw-advanced-content' ), C::MEDIA );
 		$a( 'link', __( 'Link', 'wbw-advanced-content' ), C::URL, array( 'placeholder' => 'https://' ) );
 		$a( 'btn', __( 'Button', 'wbw-advanced-content' ), C::TEXT, array( 'description' => __( 'Needs a link.', 'wbw-advanced-content' ) ) );
-		self::sign_fields( $a, 'none' );
+		self::sign_fields( $a, 'none', false );
 		$a( 'c1', __( 'Own colour', 'wbw-advanced-content' ), C::COLOR, array( 'selectors' => array( '{{WRAPPER}} {{CURRENT_ITEM}}' => '--ac-acc: {{VALUE}};' ) ) );
 		$one = static function ( $d, $t, $x ) {
 			return array( 'date' => $d, 'title' => $t, 'text' => '<p>' . $x . '</p>' );

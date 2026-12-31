@@ -262,7 +262,7 @@
 		if (bar && btn) {
 			document.body.appendChild(bar);
 			bar.style.setProperty('--wbwew-main', getComputedStyle(box).getPropertyValue('--c'));
-			new IntersectionObserver(function (x) { var last = x[x.length - 1]; bar.hidden = last.isIntersecting || last.boundingClientRect.top > 0; }).observe(btn);
+			new IntersectionObserver(function (x) { var last = x[x.length - 1]; bar.hidden = last.isIntersecting || last.boundingClientRect.top > 0; }).observe(form); // the form, because WBW Smart Cart hides the button itself
 			bar.querySelector('.wbwew-sgo').addEventListener('click', function () {
 				if (btn.classList.contains('disabled') || form.classList.contains('grouped_form')) { form.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center' }); var f = form.querySelector('select,input:not([type=hidden])'); if (f) { f.focus({ preventScroll: true }); } } else { btn.click(); }
 			});

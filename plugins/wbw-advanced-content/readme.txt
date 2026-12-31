@@ -5,7 +5,7 @@ Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: elementor
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 18 content widgets for Elementor's free version: accordion, tabs, boxes, counters, countdown, before and after, timeline, testimonials and more.
@@ -90,5 +90,8 @@ The data only helps search engines to understand the page. They decide themselve
 The content of these widgets is no longer shown. Pages, designs, settings and drawings in your media library are kept, unless you chose under Settings to delete the settings with the plugin.
 
 == Changelog ==
+= 1.0.1 =
+* Fixed: the timeline showed a notice in the Elementor editor because two settings had the same name.
+
 = 1.0.0 =
 * First version

@@ -4,7 +4,7 @@ Tags: table of contents, toc, reading time, back to top
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 
 Free automatic table of contents, reading-time badge and back-to-top button.
@@ -24,6 +24,9 @@ To validate the free key, the plugin sends the license key, product slug (wbw-sm
 https://webbuilderwordpress.com/wp-json/wbw/v1/check twice a day. Privacy policy: https://webbuilderwordpress.com/privacy-policy/
 
 == Changelog ==
+
+= 1.1.1 =
+* Fixed: the shortcode [wbw_toc] now also works on pages and other post types that are not chosen for the automatic table of contents.
 
 = 1.1.0 =
 * License: the plugin works while its license key from webbuilderwordpress.com is valid (one month by default, set by the site owner). You get a reminder 5 days before the key expires. If it is not renewed with a new key, the plugin is disabled automatically until a new key is added. Your content is never deleted.

@@ -6,7 +6,7 @@ Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 8.0
 WC tested up to: 11.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 A cart that slides in on every page: change quantities, use coupons, see how much is missing for free shipping and go to the checkout.
@@ -78,5 +78,8 @@ The cart is already there. You can change this under Display rules.
 Copy templates/wbw-side-cart-content.php to the folder wbw-side-cart in your theme and change the copy.
 
 == Changelog ==
+= 1.0.1 =
+* The floating cart button now moves up when a sticky bar, contact button or chat button of another WBW plugin stands in the same corner.
+
 = 1.0.0 =
 * First version.

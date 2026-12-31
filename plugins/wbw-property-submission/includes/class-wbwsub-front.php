@@ -117,7 +117,15 @@ class WBWSUB_Front {
 		return $h . '</select></p>';
 	}
 
+	/** Nothing works without WBW Property Manager. Visitors see nothing, administrators a hint. */
+	private static function missing() {
+		return current_user_can( 'activate_plugins' ) ? '<p>' . esc_html__( 'WBW Property Submission needs the free WBW Property Manager plugin.', 'wbw-property-submission' ) . '</p>' : '';
+	}
+
 	public static function form( $atts = array() ) {
+		if ( ! class_exists( 'WBWPM_Data' ) ) {
+			return self::missing();
+		}
 		$o    = WBWSUB_Core::options();
 		$user = wp_get_current_user();
 		self::enqueue();
@@ -309,6 +317,9 @@ class WBWSUB_Front {
 	/* ------------------------------------------------------------ dashboard */
 
 	public static function dashboard() {
+		if ( ! class_exists( 'WBWPM_Data' ) ) {
+			return self::missing();
+		}
 		self::enqueue();
 		if ( ! is_user_logged_in() ) {
 			return self::login_box( __( 'Log in to see and manage your properties.', 'wbw-property-submission' ) );

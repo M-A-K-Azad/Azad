@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Advanced Content Widgets for Elementor
  * Plugin URI:        https://webbuilderwordpress.com/wbw-advanced-content-plugin/
  * Description:       18 content widgets for Elementor’s free version: accordion, tabs, content switcher, icon boxes, flip boxes, notices, counters, countdown, before and after, timeline, testimonials, team and more. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWAC_VERSION', '1.0.0' );
+define( 'WBWAC_VERSION', '1.0.1' );
 define( 'WBWAC_SLUG', 'wbw-advanced-content' );
 define( 'WBWAC_FILE', __FILE__ );
 define( 'WBWAC_DIR', plugin_dir_path( __FILE__ ) );

@@ -30,6 +30,12 @@ class WBWCORE_Services {
 		add_action( 'wp_print_styles', array( __CLASS__, 'dedupe_styles' ), 1 );
 		add_action( 'wp_print_footer_scripts', array( __CLASS__, 'dedupe_scripts' ), 1 );
 		add_shortcode( 'wbw_whatsapp_link', array( __CLASS__, 'sc_whatsapp' ) );
+		// On init, because the texts of the settings can be translated from then on.
+		add_action( 'init', array( __CLASS__, 'sms_hooks' ), 1 );
+	}
+
+	/** Sends the owner an SMS for the chosen events of other WBW plugins. */
+	public static function sms_hooks() {
 		foreach ( (array) WBWCORE_Settings::get( 'sms_events', array() ) as $event ) {
 			$e = self::sms_events()[ $event ] ?? null;
 			if ( $e ) {

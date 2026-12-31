@@ -151,6 +151,8 @@ a.wbwmm-hd:hover{color:var(--wbwmm-main)}
 .wbwmm-links :is(.wbwmm-ico,.wbwmm-i,.wbwmm-pic){flex:none;color:var(--wbwmm-li,var(--wbwmm-main));font-size:var(--wbwmm-lis,20px);line-height:1;width:1em;height:1em;margin-top:.05em;object-fit:contain}
 .wbwmm-ico svg{display:block;width:1em;height:1em;fill:currentColor}
 .wbwmm-ico i{display:block;text-align:center}
+/* On phones Elementor lets columns wrap and then measures a widget before it is stretched. Pictures with a fixed shape need the full width from the start. */
+@media (max-width:767px){:where(.e-con,.e-con-inner)>:is(.elementor-widget-wbwmm_cats,.elementor-widget-wbwmm_products){width:100%}}
 .wbwmm-grid{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:var(--wbwmm-gg,20px)}
 .wbwmm-grid li{display:flex;flex-direction:column;gap:6px;align-items:flex-start;min-width:0}
 .wbwmm-grid .wbwmm-card{display:block;width:100%;color:inherit}

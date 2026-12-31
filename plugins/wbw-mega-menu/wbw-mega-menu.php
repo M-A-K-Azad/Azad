@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Mega Menu Builder for Elementor
  * Plugin URI:        https://webbuilderwordpress.com/wbw-mega-menu-plugin/
  * Description:       Mega menus for Elementor's free version: drop-downs with columns, pictures, products and your own Elementor templates, icons and badges, side menus, a sticky bar and a menu for phones. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWMM_VERSION', '1.0.1' );
+define( 'WBWMM_VERSION', '1.0.2' );
 define( 'WBWMM_SLUG', 'wbw-mega-menu' );
 define( 'WBWMM_FILE', __FILE__ );
 define( 'WBWMM_DIR', plugin_dir_path( __FILE__ ) );
@@ -71,11 +71,13 @@ add_action(
 	'init',
 	static function () {
 		if ( ! wbwmm_licensed() ) {
-			WBW_License_Client::lock_down( WBWMM_SLUG, array() );
+			WBW_License_Client::lock_down( WBWMM_SLUG, array( 'shortcodes' => array( 'wbw_mega_menu' ) ) );
 			wbwmm_refresh( 'locked' );
 			return;
 		}
 		if ( ! did_action( 'elementor/loaded' ) ) {
+			// Visitors must not see the shortcode as text.
+			add_shortcode( 'wbw_mega_menu', '__return_empty_string' );
 			add_action(
 				'admin_notices',
 				static function () {

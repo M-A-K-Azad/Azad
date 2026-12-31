@@ -268,6 +268,8 @@ html.wbwew-stop{overflow:hidden}
 .wbwew-found .is-more{justify-content:center;font-weight:600}
 .wbwew-found p{margin:0;padding:12px}
 /* categories */
+/* On phones Elementor lets columns wrap and then measures a widget before it is stretched. Pictures with a fixed shape need the full width from the start. */
+@media (max-width:767px){:where(.e-con,.e-con-inner)>:is(.elementor-widget-wbwew_cats,.elementor-widget-wbwew_catcar){width:100%}}
 .wbwew-cat{position:relative;min-width:0;overflow:hidden;border-radius:12px}
 .wbwew-cat a{display:block;height:100%;color:inherit;text-decoration:none}
 .wbwew-cats .wbwew-pic{aspect-ratio:var(--wbwew-ratio,1/1);background:color-mix(in srgb,var(--c) 14%,#fff)}
@@ -354,6 +356,9 @@ div.wbwew.wbwew button.wbwew-now:hover{background:var(--c);color:#fff}
 .wbwew-sticky{position:fixed;z-index:9980;right:0;bottom:0;left:0;padding:10px max(16px,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));border-top:1px solid var(--line);background:#fff;color:#1f2937;box-shadow:0 -6px 20px -10px rgba(0,0,0,.35)}
 .wbwew-sticky.b-top{top:var(--wp-admin--admin-bar--height,0);bottom:auto;padding-bottom:10px;border:0;box-shadow:0 6px 20px -10px rgba(0,0,0,.35)}
 @media (min-width:768px){.wbwew-sticky.b-phone{display:none}}
+/* Room for the buttons of WBW Contact Buttons and WBW AI Assistant in the same corner. */
+@media (min-width:768px){body:has(.wbwcb-pos-right,.wbwai-right) .wbwew-sticky:not(.b-top){padding-right:104px}body:has(.wbwcb-pos-left,.wbwai-left) .wbwew-sticky:not(.b-top){padding-left:104px}}
+@media (max-width:767px){body:has(.wbwcb-m-bar) .wbwew-sticky:not(.b-top){bottom:calc(70px + env(safe-area-inset-bottom))}body:has(.wbwcb-pos-right:not(.wbwcb-m-bar),.wbwai-right) .wbwew-sticky:not(.b-top){padding-right:92px}}
 .wbwew-sin{display:flex;gap:14px;align-items:center;max-width:1140px;margin:0 auto}
 .wbwew-sin .wbwew-pic{flex:none;width:48px;height:48px;border-radius:7px}
 .wbwew-stx{flex:1;min-width:0;line-height:1.3}

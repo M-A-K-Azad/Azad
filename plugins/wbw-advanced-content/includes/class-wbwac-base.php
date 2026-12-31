@@ -121,11 +121,13 @@ abstract class WBWAC_Base extends WBWAC_Widget {
 		$a( 'tpl', __( 'Template', 'wbw-advanced-content' ), C::SELECT2, array( 'options' => self::templates(), 'default' => '', 'condition' => array( 'what' => 'tpl' ), 'description' => __( 'Make it under Templates > Saved Templates. A template may contain these widgets too.', 'wbw-advanced-content' ) ) );
 	}
 
-	/** Icon, picture, number or letters in front of a title. */
-	protected static function sign_fields( $a, $default = 'icon' ) {
+	/** Icon, picture, number or letters in front of a title. Without $pic the entry already has a picture field of its own. */
+	protected static function sign_fields( $a, $default = 'icon', $pic = true ) {
 		$a( 'sign', __( 'Sign', 'wbw-advanced-content' ), C::SELECT, array( 'options' => array( 'icon' => __( 'Icon', 'wbw-advanced-content' ), 'image' => __( 'Picture', 'wbw-advanced-content' ), 'word' => __( 'Number or letters', 'wbw-advanced-content' ), 'none' => __( 'None', 'wbw-advanced-content' ) ), 'default' => $default ) );
 		$a( 'icon', __( 'Icon', 'wbw-advanced-content' ), C::ICONS, array( 'skin' => 'inline', 'label_block' => false, 'condition' => array( 'sign' => 'icon' ) ) );
-		$a( 'image', __( 'Picture', 'wbw-advanced-content' ), C::MEDIA, array( 'condition' => array( 'sign' => 'image' ) ) );
+		if ( $pic ) {
+			$a( 'image', __( 'Picture', 'wbw-advanced-content' ), C::MEDIA, array( 'condition' => array( 'sign' => 'image' ) ) );
+		}
 		$a( 'word', __( 'Number or letters', 'wbw-advanced-content' ), C::TEXT, array( 'condition' => array( 'sign' => 'word' ), 'description' => __( 'Empty: 1, 2, 3 …', 'wbw-advanced-content' ) ) );
 	}
 

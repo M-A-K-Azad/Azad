@@ -5,7 +5,7 @@ Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: elementor
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 
 Menus with columns, pictures, products and your own Elementor designs, plus a menu for phones. Works with Elementor's free version.
@@ -86,6 +86,10 @@ If some items are only for logged-in users, let the cache keep separate pages fo
 Your theme shows its own menu again. Your menus, templates and settings are kept.
 
 == Changelog ==
+= 1.0.2 =
+* Fixed: on phones, category and product pictures could cover the heading below them.
+* Fixed: without a valid key, or without Elementor, visitors saw the shortcode as text.
+
 = 1.0.1 =
 * Fixed: after a key was renewed, the widgets could stay hidden for up to a day. They are now back with the next visit.
 * The same for widgets that were switched off and on again.

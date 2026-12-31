@@ -102,7 +102,7 @@ class WBWSUB_Admin {
 	}
 
 	private static function pending() {
-		return (int) wp_count_posts( WBWSUB_Core::CPT )->pending;
+		return (int) ( wp_count_posts( WBWSUB_Core::CPT )->pending ?? 0 );
 	}
 
 	public static function menu() {

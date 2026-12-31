@@ -3,7 +3,7 @@
  * Plugin Name:       WBW WooCommerce Widgets for Elementor
  * Plugin URI:        https://webbuilderwordpress.com/wbw-woocommerce-widgets-plugin/
  * Description:       34 WooCommerce widgets for Elementor's free version: product grids, lists, carousels, sliders and masonry, a query builder, filters without reloading, your own product cards, countdowns, galleries, tabs, bought together and your own product page. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWEW_VERSION', '1.0.1' );
+define( 'WBWEW_VERSION', '1.0.2' );
 define( 'WBWEW_SLUG', 'wbw-woocommerce-widgets' );
 define( 'WBWEW_FILE', __FILE__ );
 define( 'WBWEW_DIR', plugin_dir_path( __FILE__ ) );

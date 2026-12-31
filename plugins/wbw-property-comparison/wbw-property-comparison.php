@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Property Comparison – Compare Properties
  * Plugin URI:        https://webbuilderwordpress.com/wbw-property-comparison-plugin/
  * Description:       Compare 2 to 4 properties side by side: price, price per unit, size, bedrooms, bathrooms, amenities and more, with best-value highlights, "show only differences", a floating compare bar and a mobile-friendly table. Needs WBW Property Manager. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWCMP_VERSION', '1.0.0' );
+define( 'WBWCMP_VERSION', '1.0.1' );
 define( 'WBWCMP_SLUG', 'wbw-property-comparison' );
 define( 'WBWCMP_FILE', __FILE__ );
 define( 'WBWCMP_DIR', plugin_dir_path( __FILE__ ) );
