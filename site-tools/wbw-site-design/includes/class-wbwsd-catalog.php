@@ -189,6 +189,8 @@ class WBWSD_Catalog {
 			'real-estate'   => 'property properties home house apartment flat rent listing realtor agent',
 			'automotive'    => 'car cars auto vehicle dealer driving',
 			'woocommerce'   => 'shop store ecommerce online product cart',
+			'elementor'     => 'page builder widget widgets design',
+			'restaurant'    => 'food menu dish cafe café coffee bar pub bakery pizza takeaway dining kitchen hours',
 			'website-tools' => 'general common essential blog theme utility',
 		);
 		return isset( $list[ $key ] ) ? $list[ $key ] : '';
