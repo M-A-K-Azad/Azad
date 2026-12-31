@@ -1,4 +1,4 @@
-HELD by Car plugins, 2026-12-31 01:10 UTC
+FREE
 
 Only one session publishes to webbuilderwordpress.com at a time. The first line is "FREE" or "HELD by <session title>, <UTC time>".
 
