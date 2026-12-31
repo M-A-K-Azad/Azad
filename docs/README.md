@@ -198,6 +198,7 @@ Featured images are 1200 × 630 (the shape of the product cards), so nothing is 
 - YouTube tutorial (batch 6, narrated): https://www.youtube.com/watch?v=UPG1mbcJNjQ (uploaded 28 Dec 2026).
 - YouTube tutorial (batch 7, narrated): https://www.youtube.com/watch?v=pHHAdLgBwTM (uploaded 29 Dec 2026).
 - YouTube tutorial (batch 8, narrated): https://www.youtube.com/watch?v=h5N6bbpNVtY (uploaded 30 Dec 2026). All 8 real-estate tutorials are now on YouTube and in the playlist.
+- YouTube tutorial (Restaurant QR Code Menu, narrated): https://www.youtube.com/watch?v=QDHOyD0UHcY (uploaded 31 Dec 2026, in the playlist, linked on /wbw-restaurant-qr-code-menu-plugin/).
 - YouTube playlist "Free WordPress Plugins": https://www.youtube.com/playlist?list=PLYmqRyVcQz54 (batches 1–4 added 27 Dec 2026; batches 5–8 are added as each one is uploaded, 27–30 Dec). Each tutorial page links to its YouTube video and the playlist, under its video.
 - TikTok: post `docs/videos/wbw-real-estate-short.mp4` in the TikTok app (the API refuses our domain's URLs).
 

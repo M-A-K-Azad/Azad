@@ -1,0 +1,20 @@
+Tutorial (16:9):
+Meet WBW Restaurant QR Code Menu, a free WordPress plugin that puts a QR code on every table of your restaurant.
+First, download it from Web Builder WordPress dot com, get your free key, and paste it under Settings, WBW Licenses.
+Add a code for each table, like Table 1 or Terrace 2, and group your tables by area.
+Each code opens your menu or your order page. With WBW Restaurant Menu, your menu page is found automatically.
+Short links let you change where a code leads at any time, without printing it again.
+Guests see a welcome line with their table name, so your staff know where an order comes from.
+Add a Wi-Fi code, and guests join your network without typing the password.
+Print your codes on A4 sheets, with one, two, four, six or nine cards per page, or fold them as table tents.
+The Scans screen shows how often each code was scanned. Robots and your own visits are not counted.
+Every code is made on your own website, with no outside service, no cookies and no tracking.
+Download it free at Web Builder WordPress dot com, and subscribe for more free restaurant plugins.
+
+Short (9:16):
+A QR code on every table of your restaurant, free for WordPress.
+Guests scan it and see your menu, with a welcome for their table.
+Print all your codes on A4 sheets in one click.
+One more code shares your Wi-Fi, no password typing.
+And you see which tables scan the most.
+Get it free at Web Builder WordPress dot com.

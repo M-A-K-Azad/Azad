@@ -1319,3 +1319,30 @@ Each plugin activates with a free monthly key, and you get a reminder 5 days bef
 ```
 
 **Tags:** property locations, area pages, location landing pages, real estate dashboard, real estate integrations, sms notifications wordpress, free wordpress plugin, real estate website, wordpress tutorial, WBW, webbuilderwordpress
+
+## 33. WBW Restaurant QR Code Menu: narrated tutorial and Short (31 Dec 2026)
+
+File: `docs/videos/wbw-restaurant-qr-code-menu-tutorial-narrated.mp4` (1:25, 16:9) · Thumbnail: `docs/videos/wbw-restaurant-qr-code-menu-tutorial-thumbnail.jpg`
+Short: `docs/videos/wbw-restaurant-qr-code-menu-short.mp4` (0:24, 9:16) · Cover: `docs/videos/wbw-restaurant-qr-code-menu-short-cover.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-restaurant-qr-code-menu-tutorial-web.mp4 and
+https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-restaurant-qr-code-menu-short.mp4
+
+Narration in `docs/videos/wbw-restaurant-qr-code-menu-narration.txt`, spoken with the local Kokoro voice af_heart (the ElevenLabs
+credits were used up until about 3 Jan 2027), background music, word-by-word captions.
+
+YouTube: https://www.youtube.com/watch?v=QDHOyD0UHcY (public, category Education, in the playlist "Free WordPress Plugins",
+custom thumbnail). The Short was posted on 31 Dec 2026 to Facebook (Reel), Instagram (Reel), Threads and TikTok.
+
+**Title:** Free QR Code Menu Plugin for WordPress: QR Codes for Every Restaurant Table
+
+Chapters
+0:00 What the plugin does
+0:10 Install and add your free key
+0:19 One code per table, grouped by area
+0:26 Open your menu or order page
+0:36 Short links: change where a code leads at any time
+0:42 Welcome line with the table name
+0:48 Wi-Fi code: join the network without a password
+0:53 Print A4 sheets and table tents
+1:02 See the scans
+1:09 Privacy: codes made on your own website
