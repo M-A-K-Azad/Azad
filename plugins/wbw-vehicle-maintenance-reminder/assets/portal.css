@@ -1,0 +1,30 @@
+/* The private area: vehicles and what belongs to them. */
+.wbwvr .wbwvr-head{display:grid;gap:20px;margin:0 0 24px}
+.wbwvr .wbwvr-head .wbwvr-title{margin:0 0 12px}
+.wbwvr .wbwvr-head .wbwvr-pic{border-radius:12px;align-self:start}
+.wbwvr .wbwvr-back{margin:0 0 14px}
+.wbwvr .wbwvr-inline{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:0}
+.wbwvr .wbwvr-inline .wbwvr-grid:empty{display:none}
+.wbwvr .wbwvr-inline .wbwvr-acts{margin:0}
+.wbwvr .wbwvr-inline .wbwvr-say{flex-basis:100%;margin:0}
+.wbwvr .wbwvr-inline .wbwvr-btn{min-height:38px;padding:5px 14px;font-size:14px}
+.wbwvr .wbwvr-drive{margin:16px 0 0}
+.wbwvr .wbwvr-drive .wbwvr-grid{display:block;width:170px}
+.wbwvr .wbwvr-drive .wbwvr-btn{min-height:46px}
+.wbwvr .wbwvr-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwvr .wbwvr-switch{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:22px 0 0;padding:14px 0 0;border-top:1px solid var(--line);font-size:15px}
+.wbwvr .wbwvr-offers{margin:22px 0 0}
+.wbwvr .wbwvr-offers li{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin:0;padding:8px 0}
+.wbwvr .wbwvr-offers small{color:var(--dim)}
+.wbwvr .wbwvr-items{display:grid;gap:12px;margin:0 0 24px}
+.wbwvr .wbwvr-item{display:grid;gap:10px;margin:0;padding:14px 16px;border:1px solid var(--line);border-left:5px solid var(--edge);border-radius:10px}
+.wbwvr .wbwvr-item.is-warn{border-left-color:#d97706}
+.wbwvr .wbwvr-item.is-bad{border-left-color:var(--bad)}
+.wbwvr .wbwvr-item h4{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between}
+.wbwvr .wbwvr-item p{margin:0;overflow-wrap:anywhere}
+.wbwvr .wbwvr-item details[open]>summary{margin:0 0 8px}
+.wbwvr .wbwvr-items+.wbwvr-lines{margin:12px 0 0}
+.wbwvr .wbwvr-acts+.wbwvr-panel{margin-top:22px}
+.wbwvr .wbwvr-head .wbwvr-facts dd{font-size:14.5px}
+@container (min-width:620px){.wbwvr .wbwvr-head{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}}
+@media print{.wbwvr .wbwvr-item{break-inside:avoid}.wbwvr .wbwvr-switch,.wbwvr .wbwvr-tools{display:none}}

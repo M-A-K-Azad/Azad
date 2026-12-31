@@ -1,0 +1,6 @@
+{"prefix":"WBWMG","name":"WBW Garage and My Vehicles Manager","title":"WBW Garage and My Vehicles Manager – My Garage for Members",
+"desc":"Registered users keep a private garage: several vehicles with picture, mileage, fuel type, optional registration number and VIN, service history and reminders.",
+"short":"A private garage for registered users with vehicles, service history and reminders.",
+"wptags":"garage, my vehicles, car, members, automotive","accent":"#7c2d12","modules":["records","forms","portal"],"tags":["wbw_my_garage"],"types":["wbwmg_vehicle","wbwmg_service","wbwmg_reminder"],
+"sent":"nothing about your members or their vehicles","off":"the garage is hidden, no reminders are sent, and everything in it is kept",
+"privacy":"Vehicles, services and reminders are stored on your own website and belong to one WordPress user. Other members cannot open them. The registration number and the VIN are optional, and the VIN is never shown to people who only got access. Editors and administrators see the entries in the dashboard. The plugin works with the personal data export and erase tools of WordPress. No outside service is used."}

@@ -72,6 +72,8 @@ def build(slug):
     if 'slots' in mods:
         put(K / 'src/assets/slots.js', out / 'assets/slots.js')
         put(K / 'src/assets/slots.css', out / 'assets/slots.css')
+    if 'portal' in mods:
+        put(K / 'src/assets/portal.css', out / 'assets/portal.css')
     for a in ['app.css', 'app.js']:
         if (src / a).exists():
             put(src / a, out / 'assets' / a)

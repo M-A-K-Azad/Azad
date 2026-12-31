@@ -1,0 +1,6 @@
+{"prefix":"WBWVR","name":"WBW Vehicle Maintenance Reminder","title":"WBW Vehicle Maintenance Reminder – Car Service Alerts",
+"desc":"Members save their vehicles and get reminders by e-mail for oil, brakes, tires, insurance, registration and their own tasks, by date, mileage or both.",
+"short":"A private dashboard for vehicle reminders by date, mileage or both, with e-mails, repeats and several vehicles.",
+"wptags":"car maintenance, reminder, oil change, vehicle, automotive","accent":"#0e7490","modules":["records","forms","portal"],"tags":["wbw_vehicle_reminders"],"types":["wbwvr_reminder","wbwvr_vehicle"],
+"sent":"nothing about your members or their vehicles","off":"the dashboard is hidden, no reminders are sent, and all vehicles and reminders are kept",
+"privacy":"Vehicles and reminders are stored on your own website and belong to one WordPress user. Other members cannot open them. Editors and administrators see them in the dashboard. The plugin works with the personal data export and erase tools of WordPress. When a user is deleted together with their content, their vehicles go too. No outside service is used."}

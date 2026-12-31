@@ -48,8 +48,9 @@ if ( is_string( $wbwqq_folder ) && preg_match( '/^wbwqq-[a-z0-9]{16,}$/iD', $wbw
 		@rmdir( $wbwqq_dir ); // phpcs:ignore
 	}
 }
-foreach ( array( 'wbwqq_options', 'wbwqq_folder', 'wbwqq_db', 'wbwqq_store', 'wbw_license_wbw-qq-slug' ) as $wbwqq_name ) {
+foreach ( array( 'wbwqq_options', 'wbwqq_folder', 'wbwqq_db', 'wbwqq_store', 'wbwqq_page', 'wbw_license_wbw-qq-slug' ) as $wbwqq_name ) {
 	delete_option( $wbwqq_name );
 }
 delete_metadata( 'post', 0, '_wbwqq_fit', '', true );
+delete_metadata( 'user', 0, 'wbwqq_no_mail', '', true );
 flush_rewrite_rules();

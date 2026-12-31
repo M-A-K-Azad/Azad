@@ -1,0 +1,6 @@
+{"prefix":"WBWSH","name":"WBW Vehicle Service History Manager","title":"WBW Vehicle Service History Manager – Car Service Records",
+"desc":"Customers keep the service records of their vehicles: date, mileage, work, parts, costs, workshop and invoices, with search, totals, print and export.",
+"short":"A private dashboard for service records with costs, invoices, search, totals, print and CSV export.",
+"wptags":"service history, car maintenance, vehicle, garage, automotive","accent":"#1e3a8a","modules":["records","forms","portal"],"tags":["wbw_vehicle_service_history"],"types":["wbwsh_record","wbwsh_vehicle"],
+"sent":"nothing about your customers or their vehicles","off":"the dashboard is hidden, and all vehicles, records and files are kept",
+"privacy":"Vehicles, service records and files are stored on your own website and belong to one WordPress user. Files are in a protected folder and are opened only through a check of the user. Other customers cannot open them unless an administrator gives them access. Editors and administrators see them in the dashboard. The plugin works with the personal data export and erase tools of WordPress. No outside service is used."}
