@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '44';
+	const DB_VERSION = '45';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -213,6 +213,7 @@ class WBWLM_Store {
 			'wbw-vehicle-gallery' => array( 'WBW Vehicle Gallery and 360 Viewer Plugin', 'plugin', '/wbw-vehicle-gallery-plugin/', 'automotive' ),
 			'wbw-restaurant-menu' => array( 'WBW Restaurant Menu Plugin', 'plugin', '/wbw-restaurant-menu-plugin/', 'restaurant' ),
 			'wbw-restaurant-opening-hours' => array( 'WBW Restaurant Opening Hours Plugin', 'plugin', '/wbw-restaurant-opening-hours-plugin/', 'restaurant' ),
+			'wbw-restaurant-table-reservation' => array( 'WBW Restaurant Table Reservation Plugin', 'plugin', '/wbw-restaurant-table-reservation-plugin/', 'restaurant' ),
 		);
 		$out  = array();
 		foreach ( $list as $slug => $p ) {
