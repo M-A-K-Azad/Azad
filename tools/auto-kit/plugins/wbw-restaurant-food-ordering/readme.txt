@@ -1,21 +1,24 @@
-Online food orders on your own website, for pickup and delivery. No ordering portal and no fee for each order.
+Food orders on your own website. No portal, no commission, and guests pay on the spot.
 
-* Customers choose dishes and sizes with + and − buttons and see the total as they go
-* Dishes come from WBW Restaurant Menu, with its sections, photos, sizes and sold-out marks, or from a list of their own. Import and export as CSV
-* Pickup, delivery or both, chosen with two big buttons
-* A delivery fee, the smallest order for delivery and for pickup, and free delivery from an amount
-* Delivery zones with their own fee and smallest order
-* Customers choose a day and a time in a calendar: the first and the last order time for each weekday, for lunch and dinner, a time every 10 to 120 minutes, holidays and closed dates
-* The earliest pickup and delivery after ordering, and a limit of orders for the same time, so the kitchen is not overrun
-* Prices are always taken from your dishes when the order is saved, never from the page
-* Customers pay on the spot, with the ways to pay you list, such as Cash and Card. A Paid mark in the dashboard
-* Confirm new orders automatically or one by one, reject or mark them as handed over with one click
-* Customers see, print or cancel their order on a private page
-* E-mails to you and to the customer
-* A kitchen view with the orders of the day in time order, deliveries, totals and a print button
-* A month calendar, an order list with search and filters, and CSV export
-* Notes for the kitchen, a phone number for large orders, and an optional WhatsApp link
+* A menu with sections, photos, labels, allergens and prices
+* Sizes with their own prices, choices such as the side dish, and extras with or without a price
+* A basket that stays when the guest closes the page, with a wish for each dish
+* Pickup, delivery or both, with an optional discount for pickup
+* Delivery areas by postcode, postcode range or a list, each with its own fee, smallest order, free delivery from an amount, and extra time
+* As soon as possible, or a day and time that the guest chooses
+* Your hours for each weekday, also with a break or past midnight, holidays, and a limit of orders for one time
+* An order board in the dashboard: new orders appear by themselves, with a sound if you like
+* Accept with a time, reject with a reason, ready, on the way, done
+* Kitchen tickets for receipt printers and other printers
+* Pause the orders or add minutes on a busy evening
+* Mark a dish as sold out today with one click. It comes back by itself the next day
+* Guests follow their order on a private page, cancel it until you accept it, and order the same again
+* E-mails to you and to the guest
+* Your own list of ways to pay at pickup and at the door
+* Copy your dishes from WBW Restaurant Menu with one click, or import them as CSV
+* Order list with search and filters, CSV export, and orders from the phone
 * Consent box, automatic deletion of old orders, and the WordPress export and erase tools
+* The website calculates every price itself, so nobody can change it in the browser
 * Your own texts and colours, 5 presets and a preview
 * A block and the shortcode [wbw_food_ordering], also in Elementor and other builders
 * Works on phones, with the keyboard, with screen readers and without JavaScript. Translation ready
@@ -23,39 +26,45 @@ Online food orders on your own website, for pickup and delivery. No ordering por
 == Installation ==
 1. Plugins → Add New → Upload Plugin → wbw-qq-slug.zip → Install Now → Activate.
 2. Paste your free key in Settings → WBW Licenses → Save & check.
-3. Food Orders → Settings: enter your order times, delivery fee and who gets the e-mails.
-4. Use the dishes of WBW Restaurant Menu, or add yours under Food Orders → Dishes.
+3. Food Orders → Settings: choose your currency, enter your hours and who gets the e-mails.
+4. Add sections and dishes, and your delivery areas.
 5. Add the "WBW Food Ordering" block or [wbw_food_ordering] to a page.
+6. Keep Food Orders → Order board open while you take orders.
 
 == Shortcode ==
 [wbw_food_ordering]
-[wbw_food_ordering how="delivery"]
-[wbw_food_ordering section="Pizza, Drinks" title="Order a pizza"]
+[wbw_food_ordering kind="pickup" title="Order and collect"]
+[wbw_food_ordering section="Pizza, Drinks" columns="2"]
 
-Options: title, how (pickup or delivery, chosen at first), section (only these sections).
+Options: title, kind (pickup or delivery), section (names with commas between them), columns (1 or 2).
 
 == Frequently Asked Questions ==
-= Do I need WBW Restaurant Menu? =
-No. Without it, you add your dishes under Food Orders → Dishes. With it, every dish that has a price or sizes can be ordered, and you keep one list of dishes.
+= Can guests pay online? =
+No. Guests pay when they pick up the food or when it arrives. You type which ways to pay you accept.
 
-= Can customers pay online? =
-No. The plugin takes no payments. Customers pay when they pick up or get their food, with one of the ways you list.
+= Does it need WooCommerce? =
+No. The plugin works alone.
 
-= How does the plugin stop too many orders at once? =
-Set how many orders can have the same time. When a time is full, customers get the next one. The earliest pickup and delivery times keep orders from coming in too late.
+= How do I notice a new order? =
+The order board shows it within 15 seconds and can play a sound. You also get an e-mail.
 
-= Can customers change an order? =
-They can cancel it on their order page until the time you set, and order again. Changes such as another dish are made by you, after a call.
+= We have no postcodes. Can I still set delivery areas? =
+Yes. Choose "A list of your areas" on the Delivery tab. Guests then choose their area by name.
+
+= How do I write choices and extras? =
+Choices, one line for each: Side: Fries / Rice / Salad +1.50. Extras, one on each line: Extra cheese: 1.20.
 
 = Who can see the orders? =
-Editors and administrators. A customer sees only their own order, with a secret address.
+Editors and administrators. A guest sees only their own order, with a secret address.
 
 == Known limitations ==
 * No online payment, no tips and no coupons.
-* Dishes have sizes, but no extras such as toppings. Customers can write them in the notes for the kitchen.
-* The serving times of menu sections are not used: a dish can be ordered at every order time.
-* Delivery zones are chosen by the customer; the address is not checked on a map.
-* All times are in the time zone of your website. Orders after midnight are not possible.
+* Guests cannot change an order after sending it. They cancel it while it is new, or call you.
+* Pickup and delivery have the same hours, and a section has no hours of its own.
+* An extra costs the same for every size.
+* The order board makes a sound only while it is open in a browser. Browsers need one click on the page first.
+* Orders without an e-mail address are not found by the WordPress export and erase tools. Delete them in the order list.
+* All times are in the time zone of your website.
 * E-mails are sent by WordPress. If they do not arrive, set up an SMTP plugin.
 
 == Changelog ==
