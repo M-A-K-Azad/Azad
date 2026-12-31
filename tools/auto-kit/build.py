@@ -22,7 +22,8 @@ def build(slug):
         if other.is_dir() and other.name != slug and any(re.search(r'\b%s_' % up, f.read_text(errors='ignore')) for f in other.rglob('*.php')):
             sys.exit('%s: the prefix %s is used by %s' % (slug, up, other.name))
     mods = [m for m in MODULES if m in c['modules'] or m in ('kit', 'settings')]
-    req = ["require_once WBWQQ_DIR . 'includes/class-wbwqq-%s.php';" % m for m in ['plugin'] + mods]
+    extra = c.get('extra', [])  # more PHP files of this plugin: <name>.php next to plugin.php
+    req = ["require_once WBWQQ_DIR . 'includes/class-wbwqq-%s.php';" % m for m in ['plugin'] + mods + extra]
     ini = ["\t// On init, so that translations are ready.", "\tadd_action(", "\t\t'init',", "\t\tstatic function () {"]
     for m in mods:
         if m in NO_INIT:
@@ -62,6 +63,8 @@ def build(slug):
     put(src / 'plugin.php', out / ('includes/class-%s-plugin.php' % low))
     for m in mods:
         put(K / 'src/inc' / (m + '.php'), out / ('includes/class-%s-%s.php' % (low, m)))
+    for m in extra:
+        put(src / (m + '.php'), out / ('includes/class-%s-%s.php' % (low, m)))
     for a in ['front.css', 'front.js', 'admin.css', 'admin.js', 'block.js'] + (['edit.js'] if 'records' in mods else []):
         put(K / 'src/assets' / a, out / 'assets' / a)
     if 'calc' in mods:

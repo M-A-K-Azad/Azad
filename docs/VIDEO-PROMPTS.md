@@ -920,6 +920,8 @@ All four work with the free WBW Property Manager. Each plugin activates with a f
 
 **Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
 
+**Posted:** YouTube https://www.youtube.com/watch?v=MZdYedb3ZOw (26 Dec 2026, public, custom thumbnail). The title was shortened to "Accounts, Chat, WhatsApp Buttons and Property Alerts – 4 FREE Real Estate Plugins for WordPress" to fit YouTube's 100-character limit.
+
 ---
 
 ## 24. Short / Reel / TikTok – WBW Real Estate batch 5 (24 s, 9:16)
@@ -1035,6 +1037,8 @@ All four work with the free WBW Property Manager. Each plugin activates with a f
 **Tags:** wordpress real estate plugin, property gallery, wordpress lightbox, before after slider, 360 virtual tour wordpress, panorama viewer, floor plan plugin, room sizes, real estate reviews, agent reviews, testimonials, free wordpress plugin, real estate website, WBW, webbuilderwordpress
 
 **Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
+
+**Posted:** YouTube https://www.youtube.com/watch?v=TF5asYkuoV0 (27 Dec 2026, public, custom thumbnail, in the "Free WordPress Plugins" playlist). The title was shortened to "Photo Gallery, 360° Tours, Floor Plans and Reviews – 4 FREE Real Estate Plugins for WordPress" to fit YouTube's 100-character limit.
 
 ---
 
@@ -1159,6 +1163,8 @@ All four work with the free WBW Property Manager. Each plugin activates with a f
 
 **Category:** Education · Not made for kids · Add to playlist "Free WordPress Plugins"
 
+**Posted:** YouTube https://www.youtube.com/watch?v=UPG1mbcJNjQ (28 Dec 2026, public, custom thumbnail, in the "Free WordPress Plugins" playlist, linked from the four batch 6 tutorial pages). Uploaded as "Payments, Memberships, Featured Listings, ROI Calculator – 4 FREE Real Estate Plugins for WordPress" because the planned title is over YouTube's 100-character limit.
+
 ---
 
 ## 28. Short / Reel / TikTok – WBW Real Estate batch 7 (29 s, 9:16)
@@ -1191,8 +1197,9 @@ gentle zoom, word-by-word captions near the bottom.
 File: `docs/videos/wbw-real-estate-7-tutorial-narrated.mp4` · Thumbnail: `docs/videos/wbw-real-estate-7-tutorial-thumbnail.jpg`
 Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-7-tutorial-voiceover.mp4 and
 https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-7-tutorial-thumbnail.jpg
-Embedded on the four tutorial pages and posted to LinkedIn on 25 Dec 2026. Not yet on YouTube: the free Windsor plan
-allows one upload a day and that day's upload was already used.
+Embedded on the four tutorial pages and posted to LinkedIn on 25 Dec 2026.
+
+**Posted:** YouTube https://www.youtube.com/watch?v=pHHAdLgBwTM (29 Dec 2026, public, custom thumbnail, in the "Free WordPress Plugins" playlist, linked from the four batch 7 tutorial pages).
 
 **Title:** AI Property Assistant, Analytics, SEO and Verification – 4 FREE Real Estate Plugins for WordPress
 
@@ -1271,8 +1278,9 @@ gentle zoom, word-by-word captions near the bottom.
 File: `docs/videos/wbw-real-estate-8-tutorial-narrated.mp4` · Thumbnail: `docs/videos/wbw-real-estate-8-tutorial-thumbnail.jpg`
 Live copies: https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-8-tutorial.mp4 and
 https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-real-estate-8-tutorial-thumbnail.jpg
-Embedded on both tutorial pages and posted to LinkedIn on 25 Dec 2026. YouTube upload is scheduled for 30 Dec 2026
-(the free Windsor plan allows one upload a day, and 26–29 Dec are used by batches 4–7).
+Embedded on both tutorial pages and posted to LinkedIn on 25 Dec 2026.
+
+**Posted:** YouTube https://www.youtube.com/watch?v=h5N6bbpNVtY (30 Dec 2026, public, custom thumbnail, in the "Free WordPress Plugins" playlist, linked from both batch 8 tutorial pages).
 
 **Title:** Property Locations + Real Estate Core – the last 2 FREE Real Estate Plugins for WordPress (Tutorial)
 
