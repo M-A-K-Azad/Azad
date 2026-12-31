@@ -1,0 +1,6 @@
+.wbwrc-service{margin:0 0 10px}
+.wbwrc-service:last-child{margin:0}
+.wbwrc-service small{color:var(--dim);font-size:14px}
+.wbwrc-say.is-warn{border-left-color:#d97706}
+.wbwrc .wbwrc-html{margin:0}
+@media print{.wbwrc-est :is(.wbwrc-choose,.wbwrc-form>.wbwrc-grid,.wbwrc-err){display:none}.wbwrc-est .wbwrc-cols{display:block}}

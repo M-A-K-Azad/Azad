@@ -15,6 +15,7 @@ Installed only on webbuilderwordpress.com.
   same grid. Put the shortcode in a **Custom HTML** block: the Shortcode block adds `<p>` tags.
 - **Categories and finder**: `[wbw_product_grid category="automotive"]`, `[wbw_category_grid exclude="automotive"]` and
   `[wbw_product_finder]`. See "Plugin categories and site search" in `docs/README.md`.
-- **Site search**: results for the WBW Orbit Search bar, plugin cards on the search results page, and this website's own key.
+- **Site search**: results for the WBW Orbit Search bar, plugin cards on the search results page, and the keys of the WBW plugins that this website
+  uses itself (`OWN` in `class-wbwsd-search.php`).
 
 Fonts: Inter (SIL OFL 1.1), see `fonts/LICENSE-Inter.txt`.

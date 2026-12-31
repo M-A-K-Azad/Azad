@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Property Map – Interactive Real Estate Map
  * Plugin URI:        https://webbuilderwordpress.com/wbw-property-map-plugin/
  * Description:       Interactive property map with price markers, clustering, map + list view, "search this area", "near me" discovery and a nearby-properties map on each property page. Free OpenStreetMap tiles – no API key – or your Mapbox style. Needs WBW Property Manager. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWMAP_VERSION', '1.0.0' );
+define( 'WBWMAP_VERSION', '1.0.1' );
 define( 'WBWMAP_SLUG', 'wbw-property-map' );
 define( 'WBWMAP_FILE', __FILE__ );
 define( 'WBWMAP_DIR', plugin_dir_path( __FILE__ ) );

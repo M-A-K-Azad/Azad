@@ -1,0 +1,37 @@
+/* Edit screen: the picture gallery. */
+jQuery(function ($) {
+	'use strict';
+	var T = window.WBWRB_EDIT, $box = $('#wbwrb-gallery'), $list = $box.find('.wbwrb-thumbs'), $value = $box.find('input[name=wbwrb_gallery]');
+
+	function sync() {
+		$value.val($list.children().map(function () { return this.getAttribute('data-id'); }).get().join(','));
+	}
+	function buttons(li) {
+		$('<button type="button" class="button button-small wbwrb-left">←</button>').attr('aria-label', T.left).appendTo(li);
+		$('<button type="button" class="button button-small wbwrb-x">×</button>').attr('aria-label', T.remove).appendTo(li);
+	}
+	$list.children().each(function () { buttons(this); });
+	$list.sortable({ update: sync, cancel: 'button' });
+
+	$box.on('click', '.wbwrb-x', function () { $(this).closest('li').remove(); sync(); $box.find('.wbwrb-pick').trigger('focus'); });
+	$box.on('click', '.wbwrb-left', function () {
+		var $li = $(this).closest('li');
+		$li.prev().before($li);
+		sync();
+		this.focus();
+	});
+	$box.on('click', '.wbwrb-pick', function () {
+		var frame = window.wp.media({ title: T.choose, button: { text: T.use }, library: { type: 'image' }, multiple: 'add' });
+		frame.on('select', function () {
+			frame.state().get('selection').each(function (item) {
+				var a = item.toJSON();
+				if (a.type !== 'image' || $list.children('[data-id="' + a.id + '"]').length) { return; }
+				var li = $('<li>').attr('data-id', a.id).append($('<img>').attr({ src: a.sizes && a.sizes.thumbnail ? a.sizes.thumbnail.url : a.url, alt: a.alt || '' }));
+				buttons(li);
+				$list.append(li);
+			});
+			sync();
+		});
+		frame.open();
+	});
+});

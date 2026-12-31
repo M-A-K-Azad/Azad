@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Vehicle Dimension Converter – Car Sizes in mm, cm, m, Inches and Feet
  * Plugin URI:        https://webbuilderwordpress.com/wbw-vehicle-dimension-converter-plugin/
  * Description:       Convert the length, width, height, wheelbase, ground clearance and cargo volume of a vehicle into every common unit, and compare two vehicles. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWVD_VERSION', '1.0.0' );
+define( 'WBWVD_VERSION', '1.0.1' );
 define( 'WBWVD_SLUG', 'wbw-vehicle-dimension-converter' );
 define( 'WBWVD_FILE', __FILE__ );
 define( 'WBWVD_DIR', plugin_dir_path( __FILE__ ) );

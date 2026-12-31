@@ -1,0 +1,30 @@
+/* The private area: vehicles and what belongs to them. */
+.wbwqq .wbwqq-head{display:grid;gap:20px;margin:0 0 24px}
+.wbwqq .wbwqq-head .wbwqq-title{margin:0 0 12px}
+.wbwqq .wbwqq-head .wbwqq-pic{border-radius:12px;align-self:start}
+.wbwqq .wbwqq-back{margin:0 0 14px}
+.wbwqq .wbwqq-inline{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:0}
+.wbwqq .wbwqq-inline .wbwqq-grid:empty{display:none}
+.wbwqq .wbwqq-inline .wbwqq-acts{margin:0}
+.wbwqq .wbwqq-inline .wbwqq-say{flex-basis:100%;margin:0}
+.wbwqq .wbwqq-inline .wbwqq-btn{min-height:38px;padding:5px 14px;font-size:14px}
+.wbwqq .wbwqq-drive{margin:16px 0 0}
+.wbwqq .wbwqq-drive .wbwqq-grid{display:block;width:170px}
+.wbwqq .wbwqq-drive .wbwqq-btn{min-height:46px}
+.wbwqq .wbwqq-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwqq .wbwqq-switch{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:22px 0 0;padding:14px 0 0;border-top:1px solid var(--line);font-size:15px}
+.wbwqq .wbwqq-offers{margin:22px 0 0}
+.wbwqq .wbwqq-offers li{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin:0;padding:8px 0}
+.wbwqq .wbwqq-offers small{color:var(--dim)}
+.wbwqq .wbwqq-items{display:grid;gap:12px;margin:0 0 24px}
+.wbwqq .wbwqq-item{display:grid;gap:10px;margin:0;padding:14px 16px;border:1px solid var(--line);border-left:5px solid var(--edge);border-radius:10px}
+.wbwqq .wbwqq-item.is-warn{border-left-color:#d97706}
+.wbwqq .wbwqq-item.is-bad{border-left-color:var(--bad)}
+.wbwqq .wbwqq-item h4{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between}
+.wbwqq .wbwqq-item p{margin:0;overflow-wrap:anywhere}
+.wbwqq .wbwqq-item details[open]>summary{margin:0 0 8px}
+.wbwqq .wbwqq-items+.wbwqq-lines{margin:12px 0 0}
+.wbwqq .wbwqq-acts+.wbwqq-panel{margin-top:22px}
+.wbwqq .wbwqq-head .wbwqq-facts dd{font-size:14.5px}
+@container (min-width:620px){.wbwqq .wbwqq-head{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}}
+@media print{.wbwqq .wbwqq-item{break-inside:avoid}.wbwqq .wbwqq-switch,.wbwqq .wbwqq-tools{display:none}}

@@ -1,0 +1,6 @@
+{"prefix":"WBWTR","name":"WBW Tire Replacement Reminder","title":"WBW Tire Replacement Reminder – Tire Tracker for Cars",
+"desc":"Vehicle owners keep track of every tire: brand, size, position, mileage, rotations, inspections and replacements, with reminders by date and mileage.",
+"short":"Track every tire with rotations, inspections, replacements and reminders by date and mileage.",
+"wptags":"tires, reminder, tire rotation, vehicle, automotive","accent":"#4d7c0f","modules":["records","forms","portal"],"tags":["wbw_tire_replacement_reminder"],"types":["wbwtr_tire","wbwtr_event","wbwtr_vehicle"],
+"sent":"nothing about your members or their vehicles","off":"the dashboard is hidden, no reminders are sent, and all vehicles and tires are kept",
+"privacy":"Vehicles and tires are stored on your own website and belong to one WordPress user. Other members cannot open them. Editors and administrators see them in the dashboard. The plugin works with the personal data export and erase tools of WordPress. No outside service is used."}

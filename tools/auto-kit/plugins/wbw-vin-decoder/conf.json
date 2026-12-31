@@ -1,0 +1,7 @@
+{"prefix":"WBWVN","version":"1.0.1","name":"WBW VIN Decoder Integration","title":"WBW VIN Decoder Integration – Decode a VIN on Your Website",
+"desc":"Visitors enter a 17-character VIN and see make, model, model year and technical details from the decoding service that you choose.",
+"short":"Visitors enter a VIN and see make, model, year and technical details from the decoding service that you choose.",
+"wptags":"vin decoder, vin check, vehicle data, car dealer, automotive",
+"accent":"#6d28d9","modules":["forms"],"tags":["wbw_vin_decoder"],"types":[],"sent":"nothing about your visitors",
+"off":"the decoder is hidden and your settings are kept",
+"privacy":"The plugin does not save the VINs that visitors enter. Only without JavaScript the result waits up to 10 minutes on your website, so that the next page can show it. Answers of the service are kept in the cache of your website for the number of days that you choose, without the VIN itself.\n\n= VIN decoding service =\nWhen a visitor sends a VIN, your website sends that VIN to the decoding service chosen in the settings. Nothing is sent before a visitor presses the button, and the address of the visitor is not passed on. At first this is the vPIC service of the US National Highway Traffic Safety Administration (NHTSA), https://vpic.nhtsa.dot.gov/api/, privacy policy: https://www.nhtsa.gov/privacy-policy. You can enter another service or switch decoding off."}

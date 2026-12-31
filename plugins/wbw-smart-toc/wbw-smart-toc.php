@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Smart TOC
  * Plugin URI:        https://webbuilderwordpress.com/wbw-smart-toc-plugin/
  * Description:       Free automatic Table of Contents, reading-time badge and back-to-top button. Lightweight, no jQuery. Needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            WebBuilderWordPress
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WBWTOC_VERSION', '1.1.0' );
+define( 'WBWTOC_VERSION', '1.1.1' );
 define( 'WBWTOC_URL', plugin_dir_url( __FILE__ ) );
 
 require_once __DIR__ . '/inc/class-wbw-license-client.php';
@@ -123,13 +123,13 @@ add_filter(
 			return $content;
 		}
 		$s = wbwtoc_settings();
-		if ( ! in_array( get_post_type(), (array) $s['post_types'], true ) ) {
+		$manual = has_shortcode( get_post_field( 'post_content', get_the_ID() ), 'wbw_toc' );
+		if ( ! $manual && ! in_array( get_post_type(), (array) $s['post_types'], true ) ) {
 			return $content;
 		}
 		if ( get_post_meta( get_the_ID(), '_wbwtoc_disable', true ) ) {
 			return $content;
 		}
-		$manual = has_shortcode( get_post_field( 'post_content', get_the_ID() ), 'wbw_toc' );
 		list( $content, $toc ) = wbwtoc_build( $content );
 		$prefix                = $s['reading_time'] ? wbwtoc_reading_time( $content ) : '';
 

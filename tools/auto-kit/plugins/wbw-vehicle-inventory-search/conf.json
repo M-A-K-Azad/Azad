@@ -1,0 +1,3 @@
+{"prefix":"WBWVI","name":"WBW Vehicle Inventory Search","title":"WBW Vehicle Inventory Search – Car Dealer Listings",
+"desc":"Show the vehicles you sell: pictures, price, mileage and condition, with search, filters, sorting, grid and list views, a page for every vehicle and an inquiry form.",
+"accent":"#9a3412","modules":["records","forms","browse","single"],"tags":["wbw_vehicle_inventory"],"types":["wbwvi_vehicle","wbwvi_inquiry"]}

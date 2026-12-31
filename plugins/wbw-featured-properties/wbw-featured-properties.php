@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Featured Property Manager – Promote and Sell Featured Listings
  * Plugin URI:        https://webbuilderwordpress.com/wbw-featured-properties-plugin/
  * Description:       Feature properties for a set number of days, schedule start dates, limit featured spots with a waiting line, sell featured days through WBW Real Estate Payments, include featured listings in membership plans, show featured properties first everywhere, and see impressions and views. Shortcodes for featured grids and carousels, and an owner "Promote" page. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWFT_VERSION', '1.0.0' );
+define( 'WBWFT_VERSION', '1.0.1' );
 define( 'WBWFT_SLUG', 'wbw-featured-properties' );
 define( 'WBWFT_FILE', __FILE__ );
 define( 'WBWFT_DIR', plugin_dir_path( __FILE__ ) );

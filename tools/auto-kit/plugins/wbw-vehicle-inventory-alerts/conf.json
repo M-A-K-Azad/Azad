@@ -1,0 +1,6 @@
+{"prefix":"WBWIA","name":"WBW Vehicle Inventory Alerts","title":"WBW Vehicle Inventory Alerts – Car Alerts by E-mail",
+"desc":"Visitors save a vehicle search and get an e-mail when a matching vehicle is added: make, model, year, price, body, fuel and transmission, with confirmation and unsubscribe links.",
+"short":"Visitors save a search and get an e-mail when a matching vehicle is added.",
+"wptags":"vehicle alerts, car dealer, email alerts, saved search, automotive","accent":"#be185d","modules":["records","forms","single"],"tags":["wbw_vehicle_inventory_alerts"],"types":["wbwia_vehicle","wbwia_alert"],
+"sent":"nothing about your visitors or your vehicles","off":"the form is hidden, no alerts are sent, and all vehicles and alerts are kept",
+"privacy":"For an alert, the plugin stores the e-mail address and the search on your own website. Alerts start only after the visitor confirms the address, and unconfirmed ones are deleted after 7 days. Every e-mail has a link to change or delete the alerts, and a deleted alert is gone at once. The plugin works with the personal data export and erase tools of WordPress. No outside service is used: WordPress sends the e-mails."}

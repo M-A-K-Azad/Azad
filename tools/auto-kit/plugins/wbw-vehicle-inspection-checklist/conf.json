@@ -1,0 +1,7 @@
+{"prefix":"WBWIP","name":"WBW Vehicle Inspection Checklist","title":"WBW Vehicle Inspection Checklist – Reports for Garages",
+"desc":"An interactive checklist for vehicle inspections: pass, fail or not applicable, notes, photos, a summary and a report to print or save as PDF.",
+"short":"An interactive vehicle checklist with pass or fail, notes, photos, a summary and a report to print or save as PDF.",
+"wptags":"vehicle inspection, checklist, garage, used cars, automotive",
+"accent":"#0f766e","modules":["records","forms"],"tags":["wbw_vehicle_inspection"],"types":["wbwip_report"],"sent":"nothing about your customers or their vehicles",
+"off":"the checklist and the report pages are hidden, and all reports are kept",
+"privacy":"Reports and photos are stored on your own website, or not at all for visitors who are not allowed to save. A saved report has a secret address: everybody who has it can read the report. The plugin works with the personal data export and erase tools of WordPress and can delete old reports automatically."}

@@ -1,0 +1,30 @@
+/* The private area: vehicles and what belongs to them. */
+.wbwsh .wbwsh-head{display:grid;gap:20px;margin:0 0 24px}
+.wbwsh .wbwsh-head .wbwsh-title{margin:0 0 12px}
+.wbwsh .wbwsh-head .wbwsh-pic{border-radius:12px;align-self:start}
+.wbwsh .wbwsh-back{margin:0 0 14px}
+.wbwsh .wbwsh-inline{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:0}
+.wbwsh .wbwsh-inline .wbwsh-grid:empty{display:none}
+.wbwsh .wbwsh-inline .wbwsh-acts{margin:0}
+.wbwsh .wbwsh-inline .wbwsh-say{flex-basis:100%;margin:0}
+.wbwsh .wbwsh-inline .wbwsh-btn{min-height:38px;padding:5px 14px;font-size:14px}
+.wbwsh .wbwsh-drive{margin:16px 0 0}
+.wbwsh .wbwsh-drive .wbwsh-grid{display:block;width:170px}
+.wbwsh .wbwsh-drive .wbwsh-btn{min-height:46px}
+.wbwsh .wbwsh-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwsh .wbwsh-switch{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:22px 0 0;padding:14px 0 0;border-top:1px solid var(--line);font-size:15px}
+.wbwsh .wbwsh-offers{margin:22px 0 0}
+.wbwsh .wbwsh-offers li{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin:0;padding:8px 0}
+.wbwsh .wbwsh-offers small{color:var(--dim)}
+.wbwsh .wbwsh-items{display:grid;gap:12px;margin:0 0 24px}
+.wbwsh .wbwsh-item{display:grid;gap:10px;margin:0;padding:14px 16px;border:1px solid var(--line);border-left:5px solid var(--edge);border-radius:10px}
+.wbwsh .wbwsh-item.is-warn{border-left-color:#d97706}
+.wbwsh .wbwsh-item.is-bad{border-left-color:var(--bad)}
+.wbwsh .wbwsh-item h4{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between}
+.wbwsh .wbwsh-item p{margin:0;overflow-wrap:anywhere}
+.wbwsh .wbwsh-item details[open]>summary{margin:0 0 8px}
+.wbwsh .wbwsh-items+.wbwsh-lines{margin:12px 0 0}
+.wbwsh .wbwsh-acts+.wbwsh-panel{margin-top:22px}
+.wbwsh .wbwsh-head .wbwsh-facts dd{font-size:14.5px}
+@container (min-width:620px){.wbwsh .wbwsh-head{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}}
+@media print{.wbwsh .wbwsh-item{break-inside:avoid}.wbwsh .wbwsh-switch,.wbwsh .wbwsh-tools{display:none}}

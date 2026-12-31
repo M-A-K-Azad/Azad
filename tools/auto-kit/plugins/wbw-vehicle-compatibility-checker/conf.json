@@ -1,0 +1,7 @@
+{"prefix":"WBWCK","name":"WBW Vehicle Compatibility Checker","title":"WBW Vehicle Compatibility Checker – Does This Part Fit?",
+"desc":"Customers choose their vehicle, enter a part number and see whether you listed the part as compatible, not compatible or unverified.",
+"short":"Customers check a part number against their vehicle: compatible, not compatible or unverified, from your own records.",
+"wptags":"vehicle compatibility, auto parts, fitment, woocommerce, automotive",
+"accent":"#0e7490","modules":["records","fitment"],"tags":["wbw_vehicle_compatibility_checker"],"types":["wbwck_part","wbwck_fit","wbwck_vehicle"],"sent":"nothing about your visitors",
+"off":"the checker and the vehicle question on product pages are hidden, and all parts, vehicles and records are kept",
+"privacy":"The chosen vehicle is remembered only in the browser of the visitor (local storage, key wbw_vehicle) and is never saved on your website. To load the next drop-down and the answers, the browser asks your own website."}

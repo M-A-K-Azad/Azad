@@ -132,7 +132,7 @@ class WBWSUB_Settings {
 		}
 		$o       = WBWSUB_Core::options();
 		$n       = WBWSUB_Core::OPTION;
-		$pending = (int) wp_count_posts( WBWSUB_Core::CPT )->pending;
+		$pending = (int) ( wp_count_posts( WBWSUB_Core::CPT )->pending ?? 0 );
 		echo '<div class="wrap wbwre-admin">';
 		if ( class_exists( 'WBWPM_Settings' ) ) {
 			WBWPM_Settings::hero( __( 'WBW Property Submission', 'wbw-property-submission' ), __( 'Owners and agents list properties from the front end. You approve them in one click.', 'wbw-property-submission' ), WBWSUB_VERSION, WBWSUB_SLUG, wbwsub_licensed() );

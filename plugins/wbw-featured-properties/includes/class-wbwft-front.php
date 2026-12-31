@@ -113,7 +113,7 @@ class WBWFT_Front {
 		$h  .= $a['title'] ? '<h3 class="wbwft-title">' . esc_html( $a['title'] ) . '</h3>' : '';
 		$h  .= '<div class="wbwft-grid">';
 		foreach ( $ids as $id ) {
-			$d = WBWPM_Data::get( $id );
+			$d = class_exists( 'WBWPM_Data' ) ? WBWPM_Data::get( $id ) : null;
 			if ( ! $d ) {
 				continue;
 			}

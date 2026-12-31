@@ -1,0 +1,7 @@
+{"prefix":"WBWLD","name":"WBW Vehicle Inquiry and Lead Management","title":"WBW Vehicle Inquiry and Lead Management – Car Dealer Leads",
+"desc":"Visitors ask about price, availability, financing, details or a callback for a vehicle. Your team works on the leads with status, salesperson, notes and follow-up dates.",
+"short":"Vehicle inquiry forms for car dealers, and a lead list with status, salesperson, notes and follow-up dates.",
+"wptags":"car dealer, lead management, inquiry form, crm, automotive",
+"accent":"#1d4ed8","modules":["records","forms"],"tags":["wbw_vehicle_inquiry"],"types":["wbwld_lead"],"sent":"nothing about your customers or their inquiries",
+"off":"the forms are hidden, and all leads are kept",
+"privacy":"Leads are stored on your own website and only editors and administrators can read them. The plugin sends no marketing: customers get one confirmation, and an answer when you send one. It works with the personal data export and erase tools of WordPress and can delete old leads automatically. If you add a WhatsApp number, customers who click that link go to wa.me (WhatsApp)."}

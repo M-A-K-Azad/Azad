@@ -1,0 +1,24 @@
+{
+ "prefix": "WBWTV",
+ "name": "WBW Trade-In Valuation Estimator",
+ "title": "WBW Trade-In Valuation Estimator – Car Trade-In Form",
+ "desc": "Customers describe the vehicle they want to trade in, see a first estimate from your own rules and ask for your official valuation, with photos.",
+ "short": "A trade-in form with a first estimate from your own rules, photos, and official valuations that you send by e-mail.",
+ "wptags": "trade-in, car valuation, car dealer, estimate, automotive",
+ "accent": "#047857",
+ "modules": [
+  "records",
+  "forms"
+ ],
+ "tags": [
+  "wbw_trade_in_valuation"
+ ],
+ "types": [
+  "wbwtv_request",
+  "wbwtv_category",
+  "wbwtv_model"
+ ],
+ "sent": "nothing about your customers or their vehicles",
+ "off": "the form is hidden, and your rules and requests are kept",
+ "privacy": "Requests and photos are stored on your own website. Only editors and administrators can open them. The estimate is worked out on your own website from your own rules, without any outside service. The plugin works with the personal data export and erase tools of WordPress and can delete old requests automatically. If you add a WhatsApp number, customers who click that link go to wa.me (WhatsApp)."
+}

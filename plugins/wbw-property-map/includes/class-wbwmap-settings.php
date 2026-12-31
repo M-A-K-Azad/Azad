@@ -92,7 +92,7 @@ class WBWMAP_Settings {
 			echo '<h1>' . esc_html__( 'WBW Property Map', 'wbw-property-map' ) . '</h1><div class="notice notice-error inline"><p>' . esc_html__( 'Please install and activate the free WBW Property Manager plugin. The map shows the properties you add there.', 'wbw-property-map' ) . ' <a href="https://webbuilderwordpress.com/wbw-property-manager-plugin/" target="_blank" rel="noopener">' . esc_html__( 'Download it free →', 'wbw-property-map' ) . '</a></p></div>';
 		}
 		global $wpdb;
-		$total   = (int) wp_count_posts( 'wbw_property' )->publish;
+		$total   = (int) ( wp_count_posts( 'wbw_property' )->publish ?? 0 );
 		$located = (int) $wpdb->get_var( $wpdb->prepare( "SELECT COUNT(DISTINCT p.ID) FROM {$wpdb->posts} p INNER JOIN {$wpdb->postmeta} m ON m.post_id = p.ID AND m.meta_key = %s AND m.meta_value <> '' WHERE p.post_type = %s AND p.post_status = 'publish'", '_wbw_lat', 'wbw_property' ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
 		if ( $total && $located < $total ) {
 			echo '<div class="notice notice-info inline"><p>' . esc_html( sprintf( /* translators: 1: located, 2: total */ __( '%1$d of %2$d published properties have a map location. Add latitude and longitude in each property\'s Location tab so it appears on the map.', 'wbw-property-map' ), $located, $total ) ) . '</p></div>';

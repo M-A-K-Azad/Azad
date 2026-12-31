@@ -4,7 +4,7 @@ Tags: car dimensions, converter, wheelbase, automotive, comparison
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 Convert the length, width, height, wheelbase, ground clearance and cargo volume of a vehicle into every common unit, and compare two vehicles.
@@ -67,5 +67,8 @@ Yes. If your popup adds the converter to the page later, run document.dispatchEv
 * Results use a point for decimals and a comma for thousands in every language.
 
 == Changelog ==
+= 1.0.1 =
+* Fixed: words in the head of the result table could break in the middle.
+
 = 1.0.0 =
 * First release.

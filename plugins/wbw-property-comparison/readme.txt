@@ -4,7 +4,7 @@ Tags: real estate, compare, comparison, property, realtor
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 Compare 2 to 4 properties side by side with the best values highlighted.
@@ -34,6 +34,9 @@ Full tutorial: https://webbuilderwordpress.com/wbw-property-comparison-plugin/
 4. Properties → Compare → General: click "Create it for me" to make the compare page.
 
 == Changelog ==
+
+= 1.0.1 =
+* Fixed: pages with the comparison showed an error while WBW Property Manager was not active.
 
 = 1.0.0 =
 * First release.

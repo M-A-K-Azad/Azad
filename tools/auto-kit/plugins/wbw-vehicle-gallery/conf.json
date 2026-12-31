@@ -1,0 +1,6 @@
+{"prefix":"WBWVG","name":"WBW Vehicle Gallery and 360 Viewer","title":"WBW Vehicle Gallery and 360 Viewer – Car Photos and Spin View",
+"desc":"Show vehicles with front, side, rear and interior pictures, a full-screen view with zoom, and a 360° view that visitors turn with the mouse or a finger.",
+"short":"Vehicle picture galleries with full screen, zoom and a 360 degree view that visitors can turn.",
+"wptags":"vehicle gallery, 360 viewer, car photos, lightbox, automotive","accent":"#6d28d9","modules":["records"],"tags":["wbw_vehicle_gallery"],"types":["wbwvg_gallery"],
+"sent":"nothing about your visitors or your pictures","off":"the galleries are hidden on your pages, and all galleries and pictures are kept",
+"privacy":"The plugin stores nothing about your visitors. All pictures come from your own Media Library, and no outside service is used."}

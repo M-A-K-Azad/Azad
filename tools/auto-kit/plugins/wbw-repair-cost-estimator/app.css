@@ -1,0 +1,6 @@
+.wbwqq-service{margin:0 0 10px}
+.wbwqq-service:last-child{margin:0}
+.wbwqq-service small{color:var(--dim);font-size:14px}
+.wbwqq-say.is-warn{border-left-color:#d97706}
+.wbwqq .wbwqq-html{margin:0}
+@media print{.wbwqq-est :is(.wbwqq-choose,.wbwqq-form>.wbwqq-grid,.wbwqq-err){display:none}.wbwqq-est .wbwqq-cols{display:block}}

@@ -1,0 +1,7 @@
+{"prefix":"WBWAP","name":"WBW Auto Parts Finder","title":"WBW Auto Parts Finder – Searchable Parts Catalogue",
+"desc":"A parts catalogue that customers search by name, OEM number or vehicle, with brand and category filters, a page for every part and an inquiry form.",
+"short":"A parts catalogue that customers search by name, OEM number or vehicle, with filters, part pages and inquiries.",
+"wptags":"auto parts, parts catalogue, oem number, woocommerce, automotive",
+"accent":"#4d7c0f","modules":["records","forms","browse","single","fitment"],"tags":["wbw_auto_parts_finder"],"types":["wbwap_part","wbwap_fit","wbwap_vehicle","wbwap_inquiry"],"sent":"nothing about your visitors, parts or inquiries",
+"off":"the catalogue and the part pages are hidden, and all parts, records and inquiries are kept",
+"privacy":"Inquiries are stored on your own website and only editors and administrators can read them. The plugin works with the personal data export and erase tools of WordPress, and can delete old inquiries automatically. The chosen vehicle is remembered only in the browser of the visitor (local storage, key wbw_vehicle). If you add a WhatsApp number, visitors who click that link go to wa.me (WhatsApp)."}

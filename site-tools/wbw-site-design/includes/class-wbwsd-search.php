@@ -12,7 +12,8 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWSD_Search {
 
-	const PRODUCT = 'wbw-orbit-search';
+	/** WBW plugins that this website uses itself. It keeps their keys valid. */
+	const OWN = array( 'wbw-orbit-search', 'wbw-smart-toc' );
 
 	/** Products found for the search results page of this request. */
 	private static $found = null;
@@ -21,6 +22,7 @@ class WBWSD_Search {
 		add_action( 'rest_api_init', array( __CLASS__, 'route' ) );
 		add_filter( 'wbwos_script_data', array( __CLASS__, 'connect' ) );
 		add_action( 'init', array( __CLASS__, 'prepare_bar' ), 5 );
+		add_action( 'init', array( __CLASS__, 'own_keys' ), 5 );
 		add_action( 'pre_get_posts', array( __CLASS__, 'main_query' ) );
 		add_filter( 'render_block_core/query', array( __CLASS__, 'results_page' ), 10, 2 );
 		add_filter( 'render_block_core/query-no-results', array( __CLASS__, 'no_results' ) );
@@ -34,26 +36,38 @@ class WBWSD_Search {
 		return $data;
 	}
 
-	/** First settings, and this website's own key, kept valid by the key manager on the same website. */
+	/** First settings of the bar. */
 	public static function prepare_bar() {
-		if ( ! defined( 'WBWOS_OPT' ) || ! class_exists( 'WBWLM_Store' ) ) {
-			return;
-		}
-		if ( false === get_option( WBWOS_OPT ) ) {
+		if ( defined( 'WBWOS_OPT' ) && false === get_option( WBWOS_OPT ) ) {
 			add_option( WBWOS_OPT, self::bar_settings() );
 		}
-		$d    = get_option( 'wbw_license_' . self::PRODUCT, array() );
-		$left = ! empty( $d['key'] ) && ! empty( $d['expires_at'] ) ? strtotime( $d['expires_at'] ) - time() : 0;
-		if ( $left > 6 * DAY_IN_SECONDS || get_transient( 'wbwsd_own_key' ) ) {
+	}
+
+	/** This website's own keys, kept valid by the key manager on the same website. */
+	public static function own_keys() {
+		if ( ! class_exists( 'WBWLM_Store' ) ) {
 			return;
 		}
-		set_transient( 'wbwsd_own_key', 1, HOUR_IN_SECONDS ); // At most one try an hour.
-		$row = WBWLM_Store::get_by_site( self::PRODUCT, WBWLM_Store::normalize_site( home_url() ) );
+		foreach ( self::OWN as $product ) {
+			if ( in_array( $product . '/' . $product . '.php', (array) get_option( 'active_plugins', array() ), true ) ) {
+				self::own_key( $product );
+			}
+		}
+	}
+
+	private static function own_key( $product ) {
+		$d    = get_option( 'wbw_license_' . $product, array() );
+		$left = ! empty( $d['key'] ) && ! empty( $d['expires_at'] ) ? strtotime( $d['expires_at'] ) - time() : 0;
+		if ( $left > 6 * DAY_IN_SECONDS || get_transient( 'wbwsd_own_key_' . $product ) ) {
+			return;
+		}
+		set_transient( 'wbwsd_own_key_' . $product, 1, HOUR_IN_SECONDS ); // At most one try an hour.
+		$row = WBWLM_Store::get_by_site( $product, WBWLM_Store::normalize_site( home_url() ) );
 		if ( $row && 'revoked' === $row['status'] ) {
 			return; // Revoked in WBW Keys on purpose.
 		}
 		if ( $row ) {
-			$exp = gmdate( 'Y-m-d H:i:s', time() + WBWLM_Store::duration( self::PRODUCT ) * DAY_IN_SECONDS );
+			$exp = gmdate( 'Y-m-d H:i:s', time() + WBWLM_Store::duration( $product ) * DAY_IN_SECONDS );
 			WBWLM_Store::update(
 				$row['id'],
 				array(
@@ -64,20 +78,20 @@ class WBWSD_Search {
 			);
 			$row['expires_at'] = $exp;
 		} else {
-			$row = WBWLM_Store::issue( self::PRODUCT, home_url(), '', 0 );
+			$row = WBWLM_Store::issue( $product, home_url(), '', 0 );
 		}
 		if ( ! is_array( $row ) || empty( $row['license_key'] ) ) {
 			return;
 		}
 		$expires = strtotime( $row['expires_at'] . ' UTC' );
 		update_option(
-			'wbw_license_' . self::PRODUCT,
+			'wbw_license_' . $product,
 			array(
 				'key'        => $row['license_key'],
 				'status'     => 'active',
 				'expires_at' => gmdate( 'c', $expires ),
 				'days_left'  => (int) floor( ( $expires - time() ) / DAY_IN_SECONDS ),
-				'grace_days' => WBWLM_Store::grace( self::PRODUCT ),
+				'grace_days' => WBWLM_Store::grace( $product ),
 				'renew_url'  => '',
 				'tutorial'   => '',
 				'message'    => '',

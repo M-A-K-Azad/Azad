@@ -1,0 +1,30 @@
+/* The private area: vehicles and what belongs to them. */
+.wbwtr .wbwtr-head{display:grid;gap:20px;margin:0 0 24px}
+.wbwtr .wbwtr-head .wbwtr-title{margin:0 0 12px}
+.wbwtr .wbwtr-head .wbwtr-pic{border-radius:12px;align-self:start}
+.wbwtr .wbwtr-back{margin:0 0 14px}
+.wbwtr .wbwtr-inline{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:0}
+.wbwtr .wbwtr-inline .wbwtr-grid:empty{display:none}
+.wbwtr .wbwtr-inline .wbwtr-acts{margin:0}
+.wbwtr .wbwtr-inline .wbwtr-say{flex-basis:100%;margin:0}
+.wbwtr .wbwtr-inline .wbwtr-btn{min-height:38px;padding:5px 14px;font-size:14px}
+.wbwtr .wbwtr-drive{margin:16px 0 0}
+.wbwtr .wbwtr-drive .wbwtr-grid{display:block;width:170px}
+.wbwtr .wbwtr-drive .wbwtr-btn{min-height:46px}
+.wbwtr .wbwtr-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wbwtr .wbwtr-switch{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:22px 0 0;padding:14px 0 0;border-top:1px solid var(--line);font-size:15px}
+.wbwtr .wbwtr-offers{margin:22px 0 0}
+.wbwtr .wbwtr-offers li{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin:0;padding:8px 0}
+.wbwtr .wbwtr-offers small{color:var(--dim)}
+.wbwtr .wbwtr-items{display:grid;gap:12px;margin:0 0 24px}
+.wbwtr .wbwtr-item{display:grid;gap:10px;margin:0;padding:14px 16px;border:1px solid var(--line);border-left:5px solid var(--edge);border-radius:10px}
+.wbwtr .wbwtr-item.is-warn{border-left-color:#d97706}
+.wbwtr .wbwtr-item.is-bad{border-left-color:var(--bad)}
+.wbwtr .wbwtr-item h4{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between}
+.wbwtr .wbwtr-item p{margin:0;overflow-wrap:anywhere}
+.wbwtr .wbwtr-item details[open]>summary{margin:0 0 8px}
+.wbwtr .wbwtr-items+.wbwtr-lines{margin:12px 0 0}
+.wbwtr .wbwtr-acts+.wbwtr-panel{margin-top:22px}
+.wbwtr .wbwtr-head .wbwtr-facts dd{font-size:14.5px}
+@container (min-width:620px){.wbwtr .wbwtr-head{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}}
+@media print{.wbwtr .wbwtr-item{break-inside:avoid}.wbwtr .wbwtr-switch,.wbwtr .wbwtr-tools{display:none}}

@@ -1,0 +1,18 @@
+.wbwia .wbwia-intro{margin:0 0 18px}
+.wbwia .wbwia-mine{margin:18px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
+.wbwia .wbwia-mine[open]>summary{margin:0 0 10px}
+.wbwia .wbwia-new{margin:26px 0 0}
+.wbwia .wbwia-new h3{margin:0 0 12px}
+.wbwia .wbwia-items{display:grid;gap:12px;margin:14px 0}
+.wbwia .wbwia-item{display:grid;gap:10px;margin:0;padding:16px;border:1px solid var(--line);border-left:5px solid var(--wbwia-a);border-radius:10px}
+.wbwia .wbwia-item h3{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;margin:0;font-size:18px;overflow-wrap:anywhere}
+.wbwia .wbwia-item p{margin:0}
+.wbwia .wbwia-tools{display:flex;flex-wrap:wrap;gap:8px}
+.wbwia .wbwia-inline .wbwia-grid:empty{display:none}
+.wbwia .wbwia-inline .wbwia-acts{margin:0}
+.wbwia .wbwia-inline .wbwia-btn{min-height:38px;padding:5px 14px;font-size:14px}
+.wbwia .wbwia-item details[open]>summary{margin:0 0 10px}
+.wbwia .wbwia-new .wbwia-body{padding:12px 14px 16px}
+.wbwia .wbwia-new .wbwia-body p{margin:4px 0 0}
+@container (min-width:480px){.wbwia .wbwia-new .wbwia-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (min-width:800px){.wbwia .wbwia-new .wbwia-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}

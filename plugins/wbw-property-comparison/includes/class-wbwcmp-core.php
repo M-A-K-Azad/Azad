@@ -298,7 +298,7 @@ class WBWCMP_Core {
 		$max  = max( 2, min( 4, (int) $o['max'] ) );
 		$raw  = $a['ids'] ? $a['ids'] : ( isset( $_GET['compare'] ) ? sanitize_text_field( wp_unslash( $_GET['compare'] ) ) : '' ); // phpcs:ignore WordPress.Security.NonceVerification
 		$ids  = array_slice( array_values( array_unique( array_filter( array_map( 'absint', explode( ',', (string) $raw ) ), array( __CLASS__, 'is_property' ) ) ) ), 0, $max );
-		$data = array_values( array_filter( array_map( 'wbw_pm_get_property', $ids ) ) );
+		$data = array_values( array_filter( function_exists( 'wbw_pm_get_property' ) ? array_map( 'wbw_pm_get_property', $ids ) : array() ) );
 
 		$h = '<section class="wbwcmp alignwide" data-wbwcmp-page data-ids="' . esc_attr( implode( ',', $ids ) ) . '">';
 		if ( count( $data ) < 2 ) {

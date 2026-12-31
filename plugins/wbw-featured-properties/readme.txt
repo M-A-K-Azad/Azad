@@ -4,7 +4,7 @@ Tags: featured listings, real estate, promotion, carousel, properties
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 Feature properties for a set number of days, schedule start dates, sell featured days, include them in membership plans, show them first everywhere and see impressions and views.
@@ -34,6 +34,9 @@ Full tutorial: https://webbuilderwordpress.com/wbw-featured-properties-plugin/
 4. Properties → Featured: feature a property, then add [wbw_featured_carousel] to your home page.
 
 == Changelog ==
+
+= 1.0.1 =
+* Fixed: pages with featured properties showed an error while WBW Property Manager was not active.
 
 = 1.0.0 =
 * First release.

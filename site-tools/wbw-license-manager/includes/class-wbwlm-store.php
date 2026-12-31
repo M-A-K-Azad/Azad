@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '25';
+	const DB_VERSION = '45';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -109,6 +109,8 @@ class WBWLM_Store {
 			'real-estate'   => __( 'Real Estate', 'wbw-license-manager' ),
 			'automotive'    => __( 'Automotive', 'wbw-license-manager' ),
 			'woocommerce'   => __( 'WooCommerce', 'wbw-license-manager' ),
+			'elementor'     => __( 'Elementor', 'wbw-license-manager' ),
+			'restaurant'    => __( 'Restaurant', 'wbw-license-manager' ),
 			'website-tools' => __( 'Website Tools', 'wbw-license-manager' ),
 		);
 	}
@@ -120,6 +122,22 @@ class WBWLM_Store {
 			'wbw-starter'           => array( 'WBW Starter Theme', 'theme', '/wbw-starter-theme/' ),
 			'wbw-smart-toc'         => array( 'WBW Smart TOC Plugin', 'plugin', '/wbw-smart-toc-plugin/', 'website-tools' ),
 			'wbw-smart-cart'        => array( 'WBW Smart Cart Plugin', 'plugin', '/wbw-smart-cart-plugin/', 'woocommerce' ),
+			'wbw-variation-swatches' => array( 'WBW Variation Swatches for WooCommerce Plugin', 'plugin', '/wbw-variation-swatches-plugin/', 'woocommerce' ),
+			'wbw-wishlist'           => array( 'WBW Wishlist for WooCommerce Plugin', 'plugin', '/wbw-wishlist-plugin/', 'woocommerce' ),
+			'wbw-quick-view' => array( 'WBW Quick View for WooCommerce Plugin', 'plugin', '/wbw-quick-view-plugin/', 'woocommerce' ),
+			'wbw-product-badges'               => array( 'WBW Product Badges for WooCommerce Plugin', 'plugin', '/wbw-product-badges-plugin/', 'woocommerce' ),
+			'wbw-product-compare'              => array( 'WBW Product Compare for WooCommerce Plugin', 'plugin', '/wbw-product-compare-plugin/', 'woocommerce' ),
+			'wbw-checkout-field-editor' => array( 'WBW Checkout Field Editor for WooCommerce Plugin', 'plugin', '/wbw-checkout-field-editor-plugin/', 'woocommerce' ),
+			'wbw-side-cart' => array( 'WBW Side Cart and Floating Cart for WooCommerce Plugin', 'plugin', '/wbw-side-cart-plugin/', 'woocommerce' ),
+			'wbw-size-chart' => array( 'WBW Product Size Chart for WooCommerce Plugin', 'plugin', '/wbw-size-chart-plugin/', 'woocommerce' ),
+			'wbw-header-footer-builder' => array( 'WBW Header Footer Builder for Elementor Plugin', 'plugin', '/wbw-header-footer-builder-plugin/', 'elementor' ),
+			'wbw-woocommerce-widgets' => array( 'WBW WooCommerce Widgets for Elementor Plugin', 'plugin', '/wbw-woocommerce-widgets-plugin/', 'elementor' ),
+			'wbw-post-grid' => array( 'WBW Post Grid for Elementor Plugin', 'plugin', '/wbw-post-grid-plugin/', 'elementor' ),
+			'wbw-mega-menu' => array( 'WBW Mega Menu for Elementor Plugin', 'plugin', '/wbw-mega-menu-plugin/', 'elementor' ),
+			'wbw-advanced-forms' => array( 'WBW Advanced Forms for Elementor Plugin', 'plugin', '/wbw-advanced-forms-plugin/', 'elementor' ),
+			'wbw-pricing-table' => array( 'WBW Pricing Table for Elementor Plugin', 'plugin', '/wbw-pricing-table-plugin/', 'elementor' ),
+			'wbw-interactive-image' => array( 'WBW Interactive Image for Elementor Plugin', 'plugin', '/wbw-interactive-image-plugin/', 'elementor' ),
+			'wbw-advanced-content' => array( 'WBW Advanced Content for Elementor Plugin', 'plugin', '/wbw-advanced-content-plugin/', 'elementor' ),
 			'wbw-orbit-search'      => array( 'WBW Orbit Search Plugin', 'plugin', '/wbw-orbit-search-plugin/', 'woocommerce' ),
 			'wbw-code-snippet'      => array( 'WBW Code Snippet Plugin', 'plugin', '/wbw-code-snippet-plugin/', 'website-tools' ),
 			'wbw-footer-builder'    => array( 'WBW Footer Builder Plugin', 'plugin', '/wbw-footer-builder-plugin/', 'website-tools' ),
@@ -170,6 +188,32 @@ class WBWLM_Store {
 			'wbw-fuel-economy-converter' => array( 'WBW Fuel Economy Converter Plugin', 'plugin', '/wbw-fuel-economy-converter-plugin/', 'automotive' ),
 			'wbw-vehicle-specification-database' => array( 'WBW Vehicle Specification Database Plugin', 'plugin', '/wbw-vehicle-specification-database-plugin/', 'automotive' ),
 			'wbw-vehicle-comparison-tool' => array( 'WBW Vehicle Comparison Tool Plugin', 'plugin', '/wbw-vehicle-comparison-tool-plugin/', 'automotive' ),
+			'wbw-vehicle-inventory-search' => array( 'WBW Vehicle Inventory Search Plugin', 'plugin', '/wbw-vehicle-inventory-search-plugin/', 'automotive' ),
+			'wbw-car-affordability-calculator' => array( 'WBW Car Affordability Calculator Plugin', 'plugin', '/wbw-car-affordability-calculator-plugin/', 'automotive' ),
+			'wbw-lease-vs-buy-calculator' => array( 'WBW Lease vs Buy Calculator Plugin', 'plugin', '/wbw-lease-vs-buy-calculator-plugin/', 'automotive' ),
+			'wbw-fuel-economy-comparison' => array( 'WBW Vehicle Fuel Economy Comparison Plugin', 'plugin', '/wbw-fuel-economy-comparison-plugin/', 'automotive' ),
+			'wbw-vehicle-maintenance-schedule' => array( 'WBW Vehicle Maintenance Schedule Plugin', 'plugin', '/wbw-vehicle-maintenance-schedule-plugin/', 'automotive' ),
+			'wbw-vehicle-inspection-checklist' => array( 'WBW Vehicle Inspection Checklist Plugin', 'plugin', '/wbw-vehicle-inspection-checklist-plugin/', 'automotive' ),
+			'wbw-repair-cost-estimator' => array( 'WBW Car Repair Cost Estimator Plugin', 'plugin', '/wbw-repair-cost-estimator-plugin/', 'automotive' ),
+			'wbw-auto-parts-inquiry' => array( 'WBW Auto Parts Inquiry and Quotation Form Plugin', 'plugin', '/wbw-auto-parts-inquiry-plugin/', 'automotive' ),
+			'wbw-vehicle-inquiry' => array( 'WBW Vehicle Inquiry and Lead Management Plugin', 'plugin', '/wbw-vehicle-inquiry-plugin/', 'automotive' ),
+			'wbw-year-make-model-selector' => array( 'WBW Year Make Model Selector Plugin', 'plugin', '/wbw-year-make-model-selector-plugin/', 'automotive' ),
+			'wbw-auto-parts-finder' => array( 'WBW Auto Parts Finder Plugin', 'plugin', '/wbw-auto-parts-finder-plugin/', 'automotive' ),
+			'wbw-vehicle-compatibility-checker' => array( 'WBW Vehicle Compatibility Checker Plugin', 'plugin', '/wbw-vehicle-compatibility-checker-plugin/', 'automotive' ),
+			'wbw-vin-decoder' => array( 'WBW VIN Decoder Integration Plugin', 'plugin', '/wbw-vin-decoder-plugin/', 'automotive' ),
+			'wbw-car-service-booking' => array( 'WBW Car Service Booking System Plugin', 'plugin', '/wbw-car-service-booking-plugin/', 'automotive' ),
+			'wbw-test-drive-booking' => array( 'WBW Test Drive Booking System Plugin', 'plugin', '/wbw-test-drive-booking-plugin/', 'automotive' ),
+			'wbw-vehicle-rental-booking' => array( 'WBW Vehicle Rental Booking System Plugin', 'plugin', '/wbw-vehicle-rental-booking-plugin/', 'automotive' ),
+			'wbw-trade-in-valuation-estimator' => array( 'WBW Trade-In Valuation Estimator Plugin', 'plugin', '/wbw-trade-in-valuation-estimator-plugin/', 'automotive' ),
+			'wbw-vehicle-maintenance-reminder' => array( 'WBW Vehicle Maintenance Reminder Plugin', 'plugin', '/wbw-vehicle-maintenance-reminder-plugin/', 'automotive' ),
+			'wbw-vehicle-service-history' => array( 'WBW Vehicle Service History Manager Plugin', 'plugin', '/wbw-vehicle-service-history-plugin/', 'automotive' ),
+			'wbw-tire-replacement-reminder' => array( 'WBW Tire Replacement Reminder Plugin', 'plugin', '/wbw-tire-replacement-reminder-plugin/', 'automotive' ),
+			'wbw-my-garage' => array( 'WBW Garage and My Vehicles Manager Plugin', 'plugin', '/wbw-my-garage-plugin/', 'automotive' ),
+			'wbw-vehicle-inventory-alerts' => array( 'WBW Vehicle Inventory Alerts Plugin', 'plugin', '/wbw-vehicle-inventory-alerts-plugin/', 'automotive' ),
+			'wbw-vehicle-gallery' => array( 'WBW Vehicle Gallery and 360 Viewer Plugin', 'plugin', '/wbw-vehicle-gallery-plugin/', 'automotive' ),
+			'wbw-restaurant-menu' => array( 'WBW Restaurant Menu Plugin', 'plugin', '/wbw-restaurant-menu-plugin/', 'restaurant' ),
+			'wbw-restaurant-opening-hours' => array( 'WBW Restaurant Opening Hours Plugin', 'plugin', '/wbw-restaurant-opening-hours-plugin/', 'restaurant' ),
+			'wbw-restaurant-table-reservation' => array( 'WBW Restaurant Table Reservation Plugin', 'plugin', '/wbw-restaurant-table-reservation-plugin/', 'restaurant' ),
 		);
 		$out  = array();
 		foreach ( $list as $slug => $p ) {

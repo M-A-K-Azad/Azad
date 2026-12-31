@@ -1,0 +1,9 @@
+.wbwck .wbwck-number{margin:0 0 14px}
+.wbwck-found{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--line)}
+.wbwck-found>div{flex:1;min-width:0}
+.wbwck-found img{flex:none;width:84px;height:84px;object-fit:cover;border-radius:8px}
+.wbwck .wbwck-found h4{margin:0 0 4px;font-size:18px}
+.wbwck .wbwck-found p{margin:0 0 6px}
+.wbwck .wbwck-found .wbwck-say{margin:8px 0 0}
+.wbwck .wbwck-legend{margin:14px 0 0}
+.wbwck-legend li{padding:6px 0}

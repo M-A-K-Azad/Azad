@@ -1,0 +1,7 @@
+{"prefix":"WBWRM","category":"restaurant","name":"WBW Restaurant Menu","title":"WBW Restaurant Menu – Food and Drink Menus",
+"desc":"Show your food and drink menus: sections, photos, prices and sizes, allergens, dietary labels, search and filters, and a page for every dish.",
+"short":"Food and drink menus with photos, prices, sizes, allergens, dietary labels, search and filters.",
+"wptags":"restaurant menu, food menu, cafe menu, allergens, restaurant",
+"accent":"#9f1239","modules":["records","single"],"tags":["wbw_restaurant_menu"],"types":["wbwrm_dish","wbwrm_section"],
+"sent":"nothing about your visitors or your menu","off":"the menu and the dish pages are hidden, and everything you saved is kept",
+"privacy":"The plugin stores nothing about your visitors. What they search or tick stays in their browser; without JavaScript it is part of the page address."}

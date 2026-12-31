@@ -1,0 +1,4 @@
+.wbwqq .wbwqq-panel>summary{padding:0}
+.wbwqq .wbwqq-panel[open]>summary{margin:0 0 14px}
+.wbwqq .wbwqq-say.is-warn{border-left-color:#d97706}
+@container (min-width:620px){.wbwqq .wbwqq-wheels{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.wbwqq .wbwqq-wheels>.wbwqq-none{grid-column:1/-1}}

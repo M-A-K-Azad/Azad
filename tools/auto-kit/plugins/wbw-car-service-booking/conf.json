@@ -1,0 +1,7 @@
+{"prefix":"WBWSB","name":"WBW Car Service Booking System","title":"WBW Car Service Booking System – Appointments for Garages",
+"desc":"Customers choose a service and a free time in a calendar. Your garage approves, moves or cancels bookings, with mechanics, service bays, holidays and e-mails.",
+"short":"Online appointments for garages: services, free times, mechanics, service bays, approval, e-mails and a booking calendar.",
+"wptags":"booking, car service, garage, appointment, automotive",
+"accent":"#0f766e","modules":["records","forms","slots"],"tags":["wbw_car_service_booking"],"types":["wbwsb_service","wbwsb_booking","wbwsb_mechanic","wbwsb_bay"],"sent":"nothing about your customers or their bookings",
+"off":"the booking form is hidden, and your services and bookings are kept",
+"privacy":"Bookings are stored on your own website and only editors and administrators can read them. Each customer gets a secret address that shows only their own booking. The plugin works with the personal data export and erase tools of WordPress and can delete old bookings automatically. If you add a WhatsApp number, customers who click that link go to wa.me (WhatsApp)."}

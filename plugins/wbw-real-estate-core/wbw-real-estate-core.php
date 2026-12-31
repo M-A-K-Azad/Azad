@@ -3,7 +3,7 @@
  * Plugin Name:       WBW Real Estate Core and Integrations
  * Plugin URI:        https://webbuilderwordpress.com/wbw-real-estate-core-plugin/
  * Description:       The control centre of the WBW Real Estate suite: one dashboard for all 30 plugins (installed, active, versions, keys, tutorials), shared integrations (maps keys, email and SMTP, SMS, WhatsApp, payments links, Google Analytics and Meta Pixel, AI key), one brand colour for every plugin, notifications with a log, a real estate manager role, system status, duplicate library clean-up and a developer API. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWCORE_VERSION', '1.0.0' );
+define( 'WBWCORE_VERSION', '1.0.1' );
 define( 'WBWCORE_SLUG', 'wbw-real-estate-core' );
 define( 'WBWCORE_FILE', __FILE__ );
 define( 'WBWCORE_DIR', plugin_dir_path( __FILE__ ) );
