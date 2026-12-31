@@ -1,0 +1,7 @@
+{"prefix":"WBWOH","category":"restaurant","name":"WBW Restaurant Opening Hours","title":"WBW Restaurant Opening Hours – Open Now and Holidays",
+"desc":"Show your opening hours with a live “Open now” label, breaks, hours past midnight, last kitchen orders, and holidays with their own hours.",
+"short":"Opening hours with a live “Open now” label, breaks, late nights, last kitchen orders and holidays.",
+"wptags":"opening hours, business hours, open now, restaurant, holidays",
+"accent":"#166534","modules":["records"],"tags":["wbw_opening_hours","wbw_open_now"],"types":["wbwoh_day"],
+"sent":"nothing about your visitors or your opening hours","off":"the opening hours are hidden, and everything you saved is kept",
+"privacy":"The plugin stores nothing about your visitors.\nIf you fill in an address, visitors who click the map link go to Google Maps. Nothing is loaded from there before that click."}

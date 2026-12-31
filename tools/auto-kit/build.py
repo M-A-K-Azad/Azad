@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Makes an automotive plugin from the shared base in src/ and its own files in plugins/<slug>/.
+"""Makes a plugin (automotive, restaurant) from the shared base in src/ and its own files in plugins/<slug>/.
 
     python3 tools/auto-kit/build.py [slug ...]     (no slug: all)
 

@@ -554,7 +554,7 @@ class WBWQQ_Kit {
 				}
 				$atts[] = array( 'key' => $key, 'label' => $a[0], 'help' => $a[1], 'options' => $options );
 			}
-			$out[] = array( 'name' => self::block_name( $tag ), 'title' => $s['title'], 'about' => $s['about'], 'icon' => isset( $s['icon'] ) ? $s['icon'] : 'car', 'atts' => $atts );
+			$out[] = array( 'name' => self::block_name( $tag ), 'title' => $s['title'], 'about' => $s['about'], 'icon' => isset( $s['icon'] ) ? $s['icon'] : 'car', 'words' => isset( $s['words'] ) ? $s['words'] : array( 'car', 'vehicle' ), 'atts' => $atts );
 		}
 		wp_localize_script(
 			'wbwqq-block',
@@ -724,8 +724,11 @@ class WBWQQ_Kit {
 		return '<button type="button" class="wbwqq-btn is-quiet" data-wbwqq-print>' . esc_html( $label ? $label : __( 'Print', 'wbw-qq-slug' ) ) . '</button>';
 	}
 
-	/** A plain drawing for a vehicle without a picture. */
+	/** A plain drawing for an entry without a picture: the plugin's own, or a car. */
 	public static function car() {
+		if ( method_exists( 'WBWQQ_Plugin', 'drawing' ) ) {
+			return WBWQQ_Plugin::drawing();
+		}
 		return '<svg class="wbwqq-car" viewBox="0 0 120 60" aria-hidden="true" focusable="false"><path d="M10 40v-9c0-3 2-5 5-6l15-3 12-10c2-2 4-3 7-3h22c4 0 6 1 9 4l9 9 14 3c5 1 7 4 7 8v7" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M10 40h11m18 0h42m18 0h11M36 22h50M61 10v12" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="30" cy="41" r="8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="90" cy="41" r="8" fill="none" stroke="currentColor" stroke-width="3"/></svg>';
 	}
 

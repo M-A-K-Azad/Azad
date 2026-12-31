@@ -1,0 +1,53 @@
+.wbwrm-find{display:grid;gap:14px;margin:0 0 18px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+.wbwrm .wbwrm-chips{min-width:0;margin:0;padding:0;border:0}
+.wbwrm .wbwrm-chips legend{margin:0 0 6px;padding:0;color:inherit;font-size:14px;font-weight:600}
+.wbwrm-chips>div{display:flex;flex-wrap:wrap;gap:8px}
+.wbwrm .wbwrm-chip{display:inline-flex;gap:8px;align-items:center;min-height:40px;margin:0;padding:4px 14px 4px 10px;border:1px solid var(--edge);border-radius:99px;background:var(--wbwrm-bg);color:inherit;font-size:15px;font-weight:400;cursor:pointer}
+.wbwrm-chip input{flex:none;width:18px;height:18px;margin:0;accent-color:var(--wbwrm-a)}
+.wbwrm .wbwrm-chip:has(:checked){border-color:var(--wbwrm-a);box-shadow:0 0 0 1px var(--wbwrm-a);font-weight:600}
+.wbwrm-find details[open] summary{margin:0 0 8px}
+.wbwrm .wbwrm-found{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:0;font-weight:600}
+.wbwrm .wbwrm-found a{font-weight:400}
+.wbwrm .wbwrm-nav{margin:0 0 20px}
+.wbwrm-nav ul{display:flex;flex-wrap:wrap;gap:8px}
+.wbwrm .wbwrm-nav li{margin:0}
+.wbwrm .wbwrm-nav a{display:block;padding:9px 18px;border:1px solid var(--line);border-radius:99px;text-decoration:none;font-weight:600}
+.wbwrm .wbwrm-nav a:hover{border-color:var(--wbwrm-a)}
+.wbwrm .wbwrm-nav a[aria-current]{border-color:var(--wbwrm-a);background:var(--wbwrm-a);color:var(--wbwrm-ai)}
+.wbwrm .wbwrm-menu-name{margin:0 0 14px;font-size:24px}
+.wbwrm-part-menu,.wbwrm-section{scroll-margin-top:90px}
+.wbwrm-section{margin:0 0 32px}
+.wbwrm .wbwrm-section>:is(h2,h3,h4,h5){margin:0 0 6px;padding:0 0 8px;border-bottom:2px solid var(--wbwrm-a);font-size:22px;font-weight:700}
+.wbwrm .wbwrm-served{margin:0 0 8px;font-size:15px;font-weight:600;color:var(--dim)}
+.wbwrm .wbwrm-dishes{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 36px;margin:0;padding:0}
+.wbwrm .wbwrm-dish{display:flex;gap:16px;margin:0;padding:14px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+.wbwrm-dish .wbwrm-what{flex:1;min-width:0}
+.wbwrm-menu :is(h5,h6){color:inherit;font-family:inherit;letter-spacing:normal;text-transform:none}
+.wbwrm-menu.is-tabs .wbwrm-menu-name{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}
+.wbwrm-line{display:flex;gap:10px;align-items:baseline}
+.wbwrm .wbwrm-line>:is(h3,h4,h5,h6){margin:0;font-size:18px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+.wbwrm .wbwrm-line a{text-decoration:none}
+.wbwrm .wbwrm-line a:hover{text-decoration:underline}
+.wbwrm-line i{flex:1;min-width:14px;border-bottom:2px dotted var(--edge)}
+.wbwrm .wbwrm-cost{flex:none;max-width:60%;margin:0;font-size:17px}
+.wbwrm-cost b{font-weight:800;white-space:nowrap}
+.wbwrm-cost s{color:var(--dim);font-size:.88em}
+.wbwrm-size{display:inline-block;margin-left:12px;white-space:nowrap}
+.wbwrm-line:has(.is-sizes){flex-wrap:wrap}
+.wbwrm-line:has(.is-sizes) i{display:none}
+.wbwrm .wbwrm-line .is-sizes{flex:1 1 100%;max-width:none;font-size:16px}
+.is-sizes .wbwrm-size{margin:0 18px 0 0}
+.wbwrm .wbwrm-badges{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
+.wbwrm .wbwrm-about{margin:6px 0 0;overflow-wrap:anywhere}
+.wbwrm .wbwrm-marks{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.wbwrm .wbwrm-marks li{margin:0;padding:2px 9px;border:1px solid var(--line);border-radius:6px;background:var(--soft);font-size:13px}
+.wbwrm .wbwrm-contains{margin:8px 0 0;font-size:14px;color:var(--dim)}
+.is-sold .wbwrm-line,.is-sold .wbwrm-pic img{opacity:.62}
+.is-photos .wbwrm-pic{flex:none;align-self:flex-start;width:96px;aspect-ratio:1;border-radius:10px}
+.wbwrm .is-cards{gap:18px}
+.wbwrm .is-cards .wbwrm-dish{flex-direction:column;gap:0;padding:0;overflow:hidden;border:1px solid var(--line);border-radius:12px}
+.is-cards .wbwrm-what{padding:16px}
+.wbwrm-one .wbwrm-cost{max-width:none;margin:0 0 10px;font-size:26px}
+.wbwrm .wbwrm-one .wbwrm-cost.is-sizes,.wbwrm-one .wbwrm-cost.is-sizes{font-size:19px}
+.wbwrm-one .wbwrm-specs{margin-top:24px}
+@media print{.wbwrm-menu.is-tabs .wbwrm-menu-name{position:static!important;width:auto!important;height:auto!important;clip-path:none!important}.wbwrm :is(.wbwrm-find,.wbwrm-nav,.wbwrm-btn){display:none!important}.wbwrm-menu [data-menu]{display:block!important}.wbwrm-line a{text-decoration:none}}

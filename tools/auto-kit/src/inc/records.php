@@ -846,9 +846,26 @@ class WBWQQ_Records {
 				if ( 'check' === $f['type'] ) {
 					$raw = in_array( strtolower( $raw ), array( '1', 'yes', 'true', 'x', strtolower( __( 'Yes', 'wbw-qq-slug' ) ) ), true );
 				} elseif ( 'checks' === $f['type'] ) {
-					$raw = array_map( 'trim', explode( '|', $raw ) );
+					// Keys or the words that people see, in any letter case.
+					$list = array();
+					foreach ( array_filter( array_map( 'trim', explode( '|', $raw ) ), 'strlen' ) as $word ) {
+						foreach ( $f['options'] as $option => $text ) {
+							if ( 0 === strcasecmp( (string) $option, $word ) || 0 === strcasecmp( (string) $text, $word ) ) {
+								$list[] = (string) $option;
+								continue 2;
+							}
+						}
+						/* translators: 1: name of the field, 2: word in the file */
+						$wrong[] = sprintf( __( '%1$s: “%2$s” is not known', 'wbw-qq-slug' ), $f['label'], $word );
+					}
+					$raw = $list;
 				} elseif ( 'post' === $f['type'] && ! ctype_digit( $raw ) ) {
-					$raw = (string) array_search( $raw, WBWQQ_Kit::posts( $f['post_type'] ), true );
+					$name = $raw;
+					$raw  = (string) array_search( $raw, WBWQQ_Kit::posts( $f['post_type'] ), true );
+					if ( '' === $raw ) {
+						/* translators: 1: name of the field, 2: word in the file */
+						$wrong[] = sprintf( __( '%1$s: “%2$s” is not known', 'wbw-qq-slug' ), $f['label'], $name );
+					}
 				} elseif ( 'lines' === $f['type'] ) {
 					$raw = str_replace( ' | ', "\n", $raw );
 				}

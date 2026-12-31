@@ -117,6 +117,9 @@ class WBWQQ_Settings {
 	/** Colour presets: main colour, background, text. */
 	private static function presets() {
 		$c = WBWQQ_Plugin::colours();
+		if ( method_exists( 'WBWQQ_Plugin', 'presets' ) ) {
+			return array( $c[1] => array( $c[0], '#ffffff', '#111827' ) ) + WBWQQ_Plugin::presets();
+		}
 		return array(
 			$c[1]                                  => array( $c[0], '#ffffff', '#111827' ),
 			__( 'Showroom Blue', 'wbw-qq-slug' )   => array( '#1d4ed8', '#ffffff', '#111827' ),

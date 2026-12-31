@@ -134,14 +134,14 @@ All products ship the same client, `inc/class-wbw-license-client.php` (v1.1.0). 
 
 ### Plugin categories and site search
 
-- Every plugin has a category in **WBW Keys → Products**: Real Estate, Automotive, WooCommerce, Elementor or Website Tools. The list is
+- Every plugin has a category in **WBW Keys → Products**: Real Estate, Automotive, WooCommerce, Elementor, Restaurant or Website Tools. The list is
   `WBWLM_Store::categories()`. Each category has a page at `/free-plugins/{key}/` with
   `[wbw_product_grid category="{key}"]` and a 1200×630 featured image.
 - Website Tools is the common category. A plugin without a category, or alone in its category, is shown there. Once a second
   plugin joins that category, both move to their own category by themselves.
 - `/free-plugins/` lists all categories (`[wbw_category_grid]`) and every plugin with a search box and category buttons
   (`[wbw_product_finder]`).
-- Elementor has its own category page, `/free-plugins/elementor/`, since 30 Dec 2026.
+- Elementor has its own category page, `/free-plugins/elementor/`, since 30 Dec 2026, and Restaurant, `/free-plugins/restaurant/`, since 31 Dec 2026.
 - WBW Orbit Search is installed on webbuilderwordpress.com and shows below the header on every page. WBW Site Design gives it
   results from `/wp-json/wbwsd/v1/search` (categories, plugins, then tutorials and pages) and renews this website's own
   key when 6 days are left. Revoking that key in WBW Keys turns the bar off. Texts, icons and colours: Settings → WBW Orbit Search.
@@ -162,6 +162,23 @@ Before publishing, check on the live site which versions of the two site tools a
 here, another branch published last: merge that branch first.
 
 Automotive plan: 39 of the 39 plugins are done (Auto Loan and EMI Calculator, Fuel Cost Calculator, EV Charging Cost Calculator, Fuel vs EV Savings Calculator, Car Depreciation Calculator, Total Car Ownership Cost Calculator, Tire Size Calculator, Tire and Wheel Comparison Calculator, Wheel Offset Calculator, Bolt Pattern Finder, Automotive Unit Converter, Vehicle Dimension Converter, Engine Displacement Converter, Fuel Economy Converter, Vehicle Specification Database, Vehicle Comparison Tool, Vehicle Inventory Search, Car Affordability Calculator, Lease vs Buy Calculator, Vehicle Fuel Economy Comparison, Vehicle Maintenance Schedule, Vehicle Inspection Checklist, Car Repair Cost Estimator, Auto Parts Inquiry and Quotation Form, Vehicle Inquiry and Lead Management, Year Make Model Selector, Auto Parts Finder, Vehicle Compatibility Checker, VIN Decoder Integration, Car Service Booking System, Test Drive Booking System, Vehicle Rental Booking System, Trade-In Valuation Estimator, Vehicle Maintenance Reminder, Vehicle Service History Manager, Tire Replacement Reminder, Garage and My Vehicles Manager, Vehicle Inventory Alerts, Vehicle Gallery and 360 Viewer).
+### Restaurant plan
+
+Built from the shared kit in `tools/auto-kit/` (`"category": "restaurant"` in conf.json). Proposed order:
+
+- [ ] Restaurant Menu: menus, sections, dishes, sizes, allergens, filters
+- [ ] Restaurant Opening Hours: week, holidays, live "Open now" label
+- [ ] Restaurant Table Reservation: tables, times, requests, reminders
+- [ ] Restaurant Food Ordering: pickup and delivery orders, paid on the spot
+- [ ] Restaurant QR Code Menu: printed codes for each table
+- [ ] Restaurant Daily Specials: dish of the day and weekly lunch plan
+- [ ] Restaurant Allergen Table: all dishes against all allergens, for printing
+- [ ] Restaurant Catering Inquiry: event, guests, budget, menu wishes
+- [ ] Restaurant Private Events: rooms, packages, requests
+- [ ] Restaurant Delivery Area Checker: postcode, fee, minimum order
+- [ ] Restaurant Tip and Bill Split Calculator
+- [ ] Restaurant Guest Reviews: reviews by dish and visit, with approval
+
 Featured images are 1200 × 630 (the shape of the product cards), so nothing is cropped.
 
 ## Videos and social

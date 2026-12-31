@@ -110,6 +110,7 @@ class WBWLM_Store {
 			'automotive'    => __( 'Automotive', 'wbw-license-manager' ),
 			'woocommerce'   => __( 'WooCommerce', 'wbw-license-manager' ),
 			'elementor'     => __( 'Elementor', 'wbw-license-manager' ),
+			'restaurant'    => __( 'Restaurant', 'wbw-license-manager' ),
 			'website-tools' => __( 'Website Tools', 'wbw-license-manager' ),
 		);
 	}

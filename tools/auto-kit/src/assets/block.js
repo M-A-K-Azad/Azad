@@ -4,7 +4,7 @@
 	var B = window.WBWQQ_BLOCK, h = el.createElement;
 	(B ? B.blocks : []).forEach(function (b) {
 		blocks.registerBlockType(b.name, {
-			title: b.title, description: b.about, icon: b.icon, category: 'widgets', keywords: ['wbw', 'car', 'vehicle'],
+			title: b.title, description: b.about, icon: b.icon, category: 'widgets', keywords: ['wbw'].concat(b.words),
 			edit: function (p) {
 				var fields = b.atts.map(function (a) {
 					var set = function (v) { var x = {}; x[a.key] = v || ''; p.setAttributes(x); };

@@ -41,8 +41,11 @@ s = store.read_text(); d = doc.read_text()
 for slug in NEW:
     c = json.loads((R / 'tools/auto-kit/plugins' / slug / 'conf.json').read_text())
     if "'%s'" % slug not in s:
-        last = list(re.finditer(r"\t\t\t'[a-z0-9-]+' => array\( '[^\n]+'automotive' \),\n", s))[-1]
-        s = s[:last.end()] + "\t\t\t'%s' => array( '%s Plugin', 'plugin', '/%s-plugin/', 'automotive' ),\n" % (slug, c['name'], slug) + s[last.end():]
+        # After the last plugin of its category, or of the car plugins when it is the first one.
+        cat = c.get('category', 'automotive')
+        rows = {k: list(re.finditer(r"\t\t\t'[a-z0-9-]+' => array\( '[^\n]+'%s' \),\n" % k, s)) for k in (cat, 'automotive')}
+        last = (rows[cat] or rows['automotive'])[-1]
+        s = s[:last.end()] + "\t\t\t'%s' => array( '%s Plugin', 'plugin', '/%s-plugin/', '%s' ),\n" % (slug, c['name'], slug, cat) + s[last.end():]
     row = '| %s | %s | `plugins/%s/` | `dist/%s.zip` | /%s-plugin/ |\n' % (c['name'], c.get('version', '1.0.0'), slug, slug, slug)
     if row not in d:
         rows = list(re.finditer(r"\| WBW [^\n]+-plugin/ \|\n", d))
@@ -58,12 +61,10 @@ def bump(p):
     t = p.read_text(); v = re.search(r'\* Version:\s+([\d.]+)', t)[1]; n = v.rsplit('.', 1); n = n[0] + '.' + str(int(n[1]) + 1)
     p.write_text(t.replace(v, n)); return n
 lv, pv = bump(main), bump(pfm)
-m = re.search(r'Automotive plan: (\d+) of the 39', d)
-names = [json.loads((R / 'tools/auto-kit/plugins' / x / 'conf.json').read_text())['name'].replace('WBW ', '') for x in NEW]
-if m:
-    d = d.replace(m[0], 'Automotive plan: %d of the 39' % (int(m[1]) + len(NEW)))
-    i = d.index('Automotive plan:'); j = d.index(')', i)
-    d = d[:j] + ', ' + ', '.join(names) + d[j:]
+for slug in NEW:
+    # The restaurant plan in docs/README.md is a list with a box for each plugin.
+    name = json.loads((R / 'tools/auto-kit/plugins' / slug / 'conf.json').read_text())['name'].replace('WBW ', '')
+    d = d.replace('- [ ] %s:' % name, '- [x] %s:' % name)
 doc.write_text(d)
 sub('php', '-l', str(store), stdout=subprocess.DEVNULL); sub('php', '-l', str(pfm), stdout=subprocess.DEVNULL)
 shutil.copytree(LM, OUT / 'wbw-license-manager'); shutil.copytree(PF, OUT / 'wbw-product-files')
