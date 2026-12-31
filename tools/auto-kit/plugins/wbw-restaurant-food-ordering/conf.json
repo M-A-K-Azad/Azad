@@ -1,0 +1,7 @@
+{"prefix":"WBWFO","category":"restaurant","name":"WBW Restaurant Food Ordering","title":"WBW Restaurant Food Ordering – Pickup and Delivery Orders",
+"desc":"Guests choose dishes and send an order for pickup or delivery. They pay on the spot. You accept orders on a live board, print kitchen tickets and set delivery areas.",
+"short":"Food orders for pickup and delivery: menu with sizes and extras, delivery areas, order board, kitchen tickets. Paid on the spot, no commission.",
+"wptags":"food ordering, restaurant, delivery, takeaway, online order",
+"accent":"#b91c1c","modules":["records","forms"],"tags":["wbw_food_ordering"],"types":["wbwfo_order","wbwfo_dish","wbwfo_section","wbwfo_area"],
+"sent":"nothing about your guests or their orders","off":"the menu and the order form are hidden, and your dishes and orders are kept",
+"privacy":"Orders are stored on your own website and only editors and administrators can read them. Each guest gets a secret address that shows only their own order. The basket is kept in the browser of the guest until the order is sent. The plugin works with the personal data export and erase tools of WordPress (by e-mail address) and can delete old orders automatically. If you add a WhatsApp number, guests who click that link go to wa.me (WhatsApp)."}
