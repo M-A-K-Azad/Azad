@@ -83,7 +83,7 @@ Leaflet.markercluster 1.5.3 in `vendor/` (BSD-2 / MIT, licence files included) a
 WooCommerce and Elementor plan (one plugin at a time, each free with all free and pro features): 16 of 16 done. The
 WooCommerce part is complete: Variation Swatches, Wishlist, Quick View, Product Badges, Product Compare, Checkout Field Editor,
 Side Cart and Size Chart. The Elementor part so far: Header Footer Builder, WooCommerce Widgets, Post Grid, Mega Menu, Advanced Forms, Pricing Table, Interactive Image and Advanced Content, the last one
-published on 31 Dec 2026 with WBW License Manager 1.0.41 and WBW Product Files 1.0.44 (69 ZIPs). The plan is complete.
+published on 31 Dec 2026 with WBW License Manager 1.0.41 and WBW Product Files 1.0.44 (69 ZIPs). Version 1.0.1 of five Elementor plugins followed the same day with WBW Product Files 1.0.45. The plan is complete.
 
 ## License rules (every product, now and in future)
 
