@@ -1,0 +1,7 @@
+{"prefix":"WBWFO","category":"restaurant","name":"WBW Restaurant Food Ordering","title":"WBW Restaurant Food Ordering – Pickup and Delivery Orders",
+"desc":"Take pickup and delivery orders on your own website: dishes with sizes, a live total, delivery zones and fees, order times with kitchen capacity, payment on the spot and a kitchen view.",
+"short":"Pickup and delivery orders with a live total, delivery zones, order times, payment on the spot and a kitchen view.",
+"wptags":"food ordering, online ordering, takeaway, food delivery, restaurant",
+"accent":"#c2410c","modules":["records","forms","slots"],"tags":["wbw_food_ordering"],"types":["wbwfo_booking","wbwfo_item"],
+"sent":"nothing about your customers or their orders","off":"the order form is hidden, and your dishes and orders are kept",
+"privacy":"Orders are stored on your own website: the name, e-mail, phone number, delivery address and the dishes of each order. Nothing is sent to us or to a payment service; customers pay on the spot. Old orders can be deleted automatically, and the WordPress export and erase tools include them."}

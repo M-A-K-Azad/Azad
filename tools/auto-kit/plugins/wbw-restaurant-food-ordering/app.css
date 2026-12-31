@@ -1,0 +1,65 @@
+/* The order form: dishes with quantities, a summary at the side, and two big buttons for pickup or delivery. */
+.wbwqq .wbwqq-intro{color:var(--dim)}
+.wbwqq .wbwqq-part{display:flex;align-items:center;gap:10px;margin:26px 0 14px;font-size:20px}
+.wbwqq .wbwqq-part:first-of-type{margin-top:6px}
+.wbwqq .wbwqq-num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--wbwqq-a);color:var(--wbwqq-ai);font-size:15px;font-weight:700;flex:none}
+.wbwqq-shop{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start}
+@container (min-width:760px){.wbwqq-shop{grid-template-columns:minmax(0,1fr) 290px}.wbwqq-sum{position:sticky;top:24px}}
+.wbwqq .wbwqq-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.wbwqq .wbwqq-jump a{padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--soft);font-size:14px;font-weight:600;text-decoration:none}
+.wbwqq .wbwqq-jump a:hover{border-color:var(--wbwqq-a)}
+.wbwqq-sec{margin:0 0 18px}
+.wbwqq .wbwqq-sec h4{margin:0 0 8px;padding-bottom:6px;border-bottom:2px solid var(--wbwqq-a);font-size:17px;text-transform:uppercase;letter-spacing:.04em}
+.wbwqq-dish{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.wbwqq-dish:last-child{border-bottom:0}
+.wbwqq .wbwqq-pic{width:76px;height:76px;flex:none;border-radius:12px;object-fit:cover}
+.wbwqq-dish-in{flex:1;min-width:0}
+.wbwqq .wbwqq-dname{margin:0 0 2px;font-weight:700;font-size:16px}
+.wbwqq .wbwqq-dabout{margin:0 0 6px;color:var(--dim);font-size:14px}
+.wbwqq-sold{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--bad);font-size:12px;font-weight:700;vertical-align:middle}
+.wbwqq-dish.is-sold{opacity:.7}
+.wbwqq-opt{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:6px;padding:4px 4px 4px 10px;border-radius:10px}
+.wbwqq-opt.is-on{background:color-mix(in srgb,var(--wbwqq-a) 10%,var(--wbwqq-bg))}
+.wbwqq .wbwqq-opt label{margin:0;font-size:15px;font-weight:400}
+.wbwqq .wbwqq-price{font-weight:700;white-space:nowrap}
+.wbwqq .wbwqq-size{color:var(--dim)}
+.wbwqq-qty{display:inline-flex;align-items:center;gap:4px;flex:none}
+.wbwqq .wbwqq-qty input[type=number]{width:58px;min-height:40px;padding:6px;text-align:center;-moz-appearance:textfield}
+.wbwqq .wbwqq-qty input::-webkit-inner-spin-button{opacity:0}
+.wbwqq .wbwqq-step{display:inline-grid;place-items:center;width:40px;height:40px;margin:0;padding:0;border:1px solid var(--edge);border-radius:50%;background:var(--wbwqq-bg);color:var(--wbwqq-t);font:inherit;font-size:20px;font-weight:700;line-height:1;cursor:pointer}
+.wbwqq .wbwqq-step[data-d="1"]{border-color:var(--wbwqq-a);background:var(--wbwqq-a);color:var(--wbwqq-ai)}
+.wbwqq-sum{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+.wbwqq .wbwqq-sum h4{display:flex;justify-content:space-between;gap:8px;margin:0 0 10px;font-size:18px}
+.wbwqq .wbwqq-sum h4::after{content:attr(data-count);color:var(--dim);font-size:14px;font-weight:400}
+.wbwqq .wbwqq-sum-list{margin:0 0 10px;font-size:14px}
+.wbwqq .wbwqq-sum-list li{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.wbwqq .wbwqq-sum-list li.is-empty{color:var(--dim)}
+.wbwqq .wbwqq-sum dl{margin:0;padding-top:8px;border-top:1px dashed var(--edge)}
+.wbwqq .wbwqq-sum dl>div{display:flex;justify-content:space-between;gap:10px;padding:2px 0}
+.wbwqq .wbwqq-sum :is(dt,dd){margin:0}
+.wbwqq .wbwqq-sum .is-total{margin-top:4px;font-size:20px;font-weight:700}
+.wbwqq .wbwqq-sum-note{margin:8px 0 0;color:var(--bad);font-size:14px;font-weight:600}
+.wbwqq .wbwqq-sum-note:empty{display:none}
+.wbwqq .wbwqq-sum-pay{margin:8px 0 0;color:var(--dim);font-size:13px}
+.wbwqq .wbwqq-ways{margin:0;padding:0;border:0}
+.wbwqq .wbwqq-ways legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.wbwqq-way-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.wbwqq .wbwqq-way{position:relative;display:flex;align-items:center;gap:12px;margin:0;padding:14px 16px;border:2px solid var(--line);border-radius:14px;cursor:pointer}
+.wbwqq .wbwqq-way:has(input:checked){border-color:var(--wbwqq-a);background:color-mix(in srgb,var(--wbwqq-a) 8%,var(--wbwqq-bg))}
+.wbwqq .wbwqq-way input{width:20px;height:20px;margin:0;accent-color:var(--wbwqq-a)}
+.wbwqq .wbwqq-way strong{display:block;font-size:17px}
+.wbwqq .wbwqq-way small{display:block;color:var(--dim);font-size:13px}
+.wbwqq .wbwqq-larger{margin:14px 0 0;color:var(--dim);font-size:15px}
+.wbwqq .wbwqq-larger a{font-weight:700;white-space:nowrap}
+/* The kitchen view in the dashboard. */
+.wbwqq-daybar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}
+.wbwqq-daybar h2{margin:0;min-width:240px;text-align:center}
+.wbwqq-daybar form{margin-left:auto}
+.wbwqq-service td{vertical-align:top}
+.wbwqq-service .wbwqq-cook{font-size:14px;line-height:1.6;min-width:220px}
+.wbwqq-service .wbwqq-item{display:inline-block;margin:0}
+.wbwqq-way-tag{display:inline-block;margin-top:4px;padding:1px 8px;border-radius:999px;background:#f0f6fc;color:#0a4b78;font-size:12px;font-weight:600}
+.wbwqq-way-tag.is-delivery{background:#fcf9e8;color:#614a19}
+.wbwqq-does{display:block;margin-top:5px;font-size:12px}
+@media (max-width:782px){.wbwqq-daybar form{margin:0}.wbwqq-daybar h2{order:-1;flex-basis:100%;text-align:left}.wbwqq-service :is(tbody,tr,td){display:block}.wbwqq-service{display:block}.wbwqq-service thead{display:none}.wbwqq-service td{padding:3px 12px}.wbwqq-service tr{padding:9px 0}}
+@media print{#adminmenumain,#wpadminbar,#wpfooter,.notice,.wbwqq-plan .page-title-action,.wbwqq-daybar :is(.button,form),.wbwqq-does{display:none!important}#wpcontent{margin:0!important;padding:0!important}.wbwqq-plan *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
