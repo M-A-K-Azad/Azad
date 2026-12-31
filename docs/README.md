@@ -69,7 +69,7 @@ All products are free and work with a license key from webbuilderwordpress.com/g
 | WBW Year Make Model Selector | 1.0.0 | `plugins/wbw-year-make-model-selector/` | `dist/wbw-year-make-model-selector.zip` | /wbw-year-make-model-selector-plugin/ |
 | WBW Auto Parts Finder | 1.0.0 | `plugins/wbw-auto-parts-finder/` | `dist/wbw-auto-parts-finder.zip` | /wbw-auto-parts-finder-plugin/ |
 | WBW Vehicle Compatibility Checker | 1.0.0 | `plugins/wbw-vehicle-compatibility-checker/` | `dist/wbw-vehicle-compatibility-checker.zip` | /wbw-vehicle-compatibility-checker-plugin/ |
-| WBW VIN Decoder Integration | 1.0.0 | `plugins/wbw-vin-decoder/` | `dist/wbw-vin-decoder.zip` | /wbw-vin-decoder-plugin/ |
+| WBW VIN Decoder Integration | 1.0.1 | `plugins/wbw-vin-decoder/` | `dist/wbw-vin-decoder.zip` | /wbw-vin-decoder-plugin/ |
 | WBW Car Service Booking System | 1.0.0 | `plugins/wbw-car-service-booking/` | `dist/wbw-car-service-booking.zip` | /wbw-car-service-booking-plugin/ |
 | WBW Test Drive Booking System | 1.0.0 | `plugins/wbw-test-drive-booking/` | `dist/wbw-test-drive-booking.zip` | /wbw-test-drive-booking-plugin/ |
 | WBW Vehicle Rental Booking System | 1.0.0 | `plugins/wbw-vehicle-rental-booking/` | `dist/wbw-vehicle-rental-booking.zip` | /wbw-vehicle-rental-booking-plugin/ |

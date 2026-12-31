@@ -4,7 +4,7 @@ Tags: vin decoder, vin check, vehicle data, car dealer, automotive
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 
 Visitors enter a VIN and see make, model, year and technical details from the decoding service that you choose.
@@ -64,5 +64,10 @@ No. It shows what a VIN says about how the vehicle was made.
 * The quality of the details depends on the service.
 
 == Changelog ==
+= 1.0.1 =
+* Tested with the real NHTSA service.
+* The engine size is rounded to one decimal place.
+* A wrong check digit is explained once, and messages of the service are shown without their code numbers.
+
 = 1.0.0 =
 * First release.

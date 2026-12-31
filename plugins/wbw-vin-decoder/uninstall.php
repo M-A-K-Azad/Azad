@@ -48,8 +48,10 @@ if ( is_string( $wbwvn_folder ) && preg_match( '/^wbwvn-[a-z0-9]{16,}$/iD', $wbw
 		@rmdir( $wbwvn_dir ); // phpcs:ignore
 	}
 }
-foreach ( array( 'wbwvn_options', 'wbwvn_folder', 'wbwvn_db', 'wbwvn_store', 'wbw_license_wbw-vin-decoder' ) as $wbwvn_name ) {
+foreach ( array( 'wbwvn_options', 'wbwvn_folder', 'wbwvn_db', 'wbwvn_store', 'wbwvn_page', 'wbw_license_wbw-vin-decoder' ) as $wbwvn_name ) {
 	delete_option( $wbwvn_name );
 }
 delete_metadata( 'post', 0, '_wbwvn_fit', '', true );
+delete_metadata( 'post', 0, '_wbwvn_told', '', true );
+delete_metadata( 'user', 0, 'wbwvn_no_mail', '', true );
 flush_rewrite_rules();

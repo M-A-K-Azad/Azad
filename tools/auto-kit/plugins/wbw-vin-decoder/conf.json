@@ -1,4 +1,4 @@
-{"prefix":"WBWVN","name":"WBW VIN Decoder Integration","title":"WBW VIN Decoder Integration – Decode a VIN on Your Website",
+{"prefix":"WBWVN","version":"1.0.1","name":"WBW VIN Decoder Integration","title":"WBW VIN Decoder Integration – Decode a VIN on Your Website",
 "desc":"Visitors enter a 17-character VIN and see make, model, model year and technical details from the decoding service that you choose.",
 "short":"Visitors enter a VIN and see make, model, year and technical details from the decoding service that you choose.",
 "wptags":"vin decoder, vin check, vehicle data, car dealer, automotive",

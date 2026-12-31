@@ -40,5 +40,10 @@ No. It shows what a VIN says about how the vehicle was made.
 * The quality of the details depends on the service.
 
 == Changelog ==
+= 1.0.1 =
+* Tested with the real NHTSA service.
+* The engine size is rounded to one decimal place.
+* A wrong check digit is explained once, and messages of the service are shown without their code numbers.
+
 = 1.0.0 =
 * First release.

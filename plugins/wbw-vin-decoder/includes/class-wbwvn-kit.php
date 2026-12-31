@@ -596,6 +596,7 @@ class WBWVN_Kit {
 					'failed'   => __( 'This could not be sent. Check your connection and try again.', 'wbw-vin-decoder' ),
 					'sending'  => __( 'Sending…', 'wbw-vin-decoder' ),
 					'needed'   => __( 'Please fill this in.', 'wbw-vin-decoder' ),
+					'tick'     => __( 'Please tick this.', 'wbw-vin-decoder' ),
 					'delete'   => __( 'Delete this for good?', 'wbw-vin-decoder' ),
 					'currency' => (string) self::opt( 'currency' ),
 					'place'    => (string) self::opt( 'currency_pos' ),

@@ -3,7 +3,7 @@
  * Plugin Name:       WBW VIN Decoder Integration – Decode a VIN on Your Website
  * Plugin URI:        https://webbuilderwordpress.com/wbw-vin-decoder-plugin/
  * Description:       Visitors enter a 17-character VIN and see make, model, model year and technical details from the decoding service that you choose. Free – needs a free monthly key from webbuilderwordpress.com.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WebBuilderWordPress
  * Author URI:        https://webbuilderwordpress.com/
  * License:           GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBWVN_VERSION', '1.0.0' );
+define( 'WBWVN_VERSION', '1.0.1' );
 define( 'WBWVN_SLUG', 'wbw-vin-decoder' );
 define( 'WBWVN_FILE', __FILE__ );
 define( 'WBWVN_DIR', plugin_dir_path( __FILE__ ) );

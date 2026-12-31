@@ -112,6 +112,7 @@ class WBWQQ_Plugin {
 			'headers' => array(),
 			'error'   => 'Results.0.ErrorText',
 			'code'    => 'Results.0.ErrorCode',
+			'round'   => 'Results.0.DisplacementL',
 			'map'     => array(
 				'make'                                    => 'Results.0.Make',
 				'model'                                   => 'Results.0.Model',
@@ -239,7 +240,7 @@ class WBWQQ_Plugin {
 	 */
 	private static function ask( $vin ) {
 		$s    = self::service();
-		$key  = 'wbwqq_vin_' . substr( wp_hash( $vin . '|' . $s['url'] . '|' . wp_json_encode( $s['map'] ) ), 0, 32 );
+		$key  = 'wbwqq_vin_' . substr( wp_hash( WBWQQ_VERSION . '|' . $vin . '|' . $s['url'] . '|' . wp_json_encode( $s['map'] ) ), 0, 32 );
 		$days = (int) WBWQQ_Kit::opt( 'cache' );
 		$old  = $days ? get_transient( $key ) : false;
 		if ( is_array( $old ) ) {
@@ -278,6 +279,10 @@ class WBWQQ_Plugin {
 		$names = self::names();
 		foreach ( $s['map'] as $name => $path ) {
 			$text  = self::value( $data, $path );
+			// The service works out litres from cubic inches, such as 2.998832712.
+			if ( isset( $s['round'] ) && $path === $s['round'] && is_numeric( $text ) ) {
+				$text = number_format_i18n( (float) $text, 1 );
+			}
 			$label = isset( $names[ $name ] ) ? $names[ $name ] : $name;
 			if ( '' === $text ) {
 				$out['none'][] = $label;
@@ -286,7 +291,10 @@ class WBWQQ_Plugin {
 			}
 		}
 		if ( $s['error'] && ! preg_match( '/^0(\D|$)/', self::value( $data, $s['code'] ) ) ) {
-			$out['says'] = self::value( $data, $s['error'], 400 );
+			// Messages look like "1 - Text; 8 - Text". Number 1 is the check digit: decode() already explains that.
+			$says = preg_split( '/;\s*(?=\d+ - )/', self::value( $data, $s['error'], 600 ) );
+			$says = preg_grep( '/^[01] - /', $says, PREG_GREP_INVERT );
+			$out['says'] = implode( ' ', array_map( array( __CLASS__, 'sentence' ), $says ) );
 		}
 		if ( ! $out['have'] ) {
 			return new WP_Error( 'wbwqq', __( 'The decoding service has no information about this VIN.', 'wbw-qq-slug' ) . ( '' !== $out['says'] ? ' ' . $out['says'] : '' ) );
@@ -295,6 +303,11 @@ class WBWQQ_Plugin {
 			set_transient( $key, $out, $days * DAY_IN_SECONDS );
 		}
 		return $out;
+	}
+
+	/** "8 - No data" as "No data." */
+	private static function sentence( $text ) {
+		return rtrim( preg_replace( '/^\d+ - /', '', $text ), ' .;' ) . '.';
 	}
 
 	/** The text at a path such as data.0.make, or '' when the service has nothing there. */

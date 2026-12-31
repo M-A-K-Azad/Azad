@@ -56,7 +56,7 @@
 			var wrong = {}, any = false;
 			each(f.querySelectorAll('[required]'), function (c) {
 				if (c.closest('[hidden]')) { return; }
-				if (c.type === 'checkbox' ? !c.checked : !String(c.value).trim()) { wrong[c.closest('[data-field]').getAttribute('data-field')] = W.needed; any = true; }
+				if (c.type === 'checkbox' ? !c.checked : !String(c.value).trim()) { wrong[c.closest('[data-field]').getAttribute('data-field')] = c.type === 'checkbox' ? W.tick : W.needed; any = true; }
 			});
 			var first = mark(f, wrong);
 			if (any) { say(f, '', 'bad'); if (first) { first.focus(); } return; }

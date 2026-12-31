@@ -2,7 +2,7 @@
 /**
  * Forms on the page: checks, protection against robots, files that customers send, and e-mails.
  *
- * WBWVN_Plugin::forms() lists them: name => array( fields, call, button, login ).
+ * WBWVN_Plugin::forms() lists them: name => array( fields, call, button, login, consent => false for forms without personal details ).
  * "call" gets the clean values and returns array( 'message' => …, 'url' => …, 'html' => … ) or a WP_Error.
  *
  * @package WBWVN
@@ -55,7 +55,7 @@ class WBWVN_Forms {
 	 * @param string $name   From WBWVN_Plugin::forms().
 	 * @param array  $values Values to start with.
 	 * @param array  $hidden Extra hidden values: name => value.
-	 * @param array  $args   button, class, before (HTML inside the form, above the fields), after, skip (field keys).
+	 * @param array  $args   button, class, quiet, sure (a question before sending), before (HTML inside the form, above the fields), after, skip (field keys).
 	 */
 	public static function render( $name, $values = array(), $hidden = array(), $args = array() ) {
 		$form = self::form( $name );
@@ -72,7 +72,7 @@ class WBWVN_Forms {
 		$wrong = $back ? $back['wrong'] : array();
 		$file  = in_array( 'file', wp_list_pluck( $form['fields'], 'type' ), true );
 		$out  .= '<form class="wbwvn-form ' . esc_attr( isset( $args['class'] ) ? $args['class'] : '' ) . '" id="' . esc_attr( $dom ) . '" method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '"' . ( $file ? ' enctype="multipart/form-data"' : '' ) . ' data-wbwvn-form>';
-		$out  .= '<input type="hidden" name="action" value="wbwvn_form"><input type="hidden" name="wbwvn_form" value="' . esc_attr( $name ) . '"><input type="hidden" name="wbwvn_nonce" value="' . esc_attr( wp_create_nonce( 'wbwvn_form' ) ) . '"><input type="hidden" name="wbwvn_time" value="' . esc_attr( self::stamp( time() ) ) . '"><input type="hidden" name="wbwvn_page" value="' . esc_url( WBWVN_Kit::address() ) . '">';
+		$out  .= '<input type="hidden" name="action" value="wbwvn_form"><input type="hidden" name="wbwvn_form" value="' . esc_attr( $name ) . '"><input type="hidden" name="wbwvn_nonce" value="' . esc_attr( wp_create_nonce( 'wbwvn_form' ) ) . '"><input type="hidden" name="wbwvn_time" value="' . esc_attr( self::stamp( time() ) ) . '"><input type="hidden" name="wbwvn_page" value="' . esc_url( self::page() ) . '">';
 		foreach ( $hidden as $key => $v ) {
 			$out .= '<input type="hidden" name="wbwvn[' . esc_attr( $key ) . ']" value="' . esc_attr( $v ) . '">';
 		}
@@ -89,12 +89,18 @@ class WBWVN_Forms {
 			$v    = isset( $values[ $key ] ) ? $values[ $key ] : ( isset( $f['default'] ) ? $f['default'] : '' );
 			$out .= WBWVN_Kit::field( $key, $f, $v, 'wbwvn', isset( $wrong[ $key ] ) ? $wrong[ $key ] : '' );
 		}
-		if ( empty( $form['login'] ) && '' !== (string) WBWVN_Kit::opt( 'consent' ) ) {
+		if ( empty( $form['login'] ) && ! isset( $form['consent'] ) && '' !== (string) WBWVN_Kit::opt( 'consent' ) ) {
 			$out .= WBWVN_Kit::field( 'consent', self::consent_field(), '', 'wbwvn', isset( $wrong['consent'] ) ? $wrong['consent'] : '' );
 		}
 		$out .= '</div>' . ( isset( $args['after'] ) ? $args['after'] : '' );
-		$out .= '<div class="wbwvn-acts"><button type="submit" class="wbwvn-btn">' . esc_html( isset( $args['button'] ) ? $args['button'] : $form['button'] ) . '</button>' . ( isset( $args['more'] ) ? $args['more'] : '' ) . '</div>';
+		$out .= '<div class="wbwvn-acts"><button type="submit" class="wbwvn-btn' . ( empty( $args['quiet'] ) ? '' : ' is-quiet' ) . '"' . ( empty( $args['sure'] ) ? '' : ' data-sure="' . esc_attr( $args['sure'] ) . '"' ) . '>' . esc_html( isset( $args['button'] ) ? $args['button'] : $form['button'] ) . '</button>' . ( isset( $args['more'] ) ? $args['more'] : '' ) . '</div>';
 		return $out . '<div class="wbwvn-say" role="status" tabindex="-1" hidden></div></form>';
+	}
+
+	/** The page of the form. A form that comes with the answer to another form belongs to the same page. */
+	private static function page() {
+		$sent = wp_doing_ajax() || doing_action( 'admin_post_wbwvn_form' ) || doing_action( 'admin_post_nopriv_wbwvn_form' );
+		return $sent && isset( $_POST['wbwvn_page'] ) ? wp_validate_redirect( esc_url_raw( wp_unslash( $_POST['wbwvn_page'] ) ), home_url( '/' ) ) : WBWVN_Kit::address(); // phpcs:ignore WordPress.Security.NonceVerification.Missing
 	}
 
 	private static function consent_field() {
@@ -195,7 +201,7 @@ class WBWVN_Forms {
 			return $fields;
 		}
 		$check = $fields;
-		if ( empty( $form['login'] ) && '' !== (string) WBWVN_Kit::opt( 'consent' ) ) {
+		if ( empty( $form['login'] ) && ! isset( $form['consent'] ) && '' !== (string) WBWVN_Kit::opt( 'consent' ) ) {
 			$check['consent'] = self::consent_field();
 		}
 		$values = array();
@@ -224,7 +230,8 @@ class WBWVN_Forms {
 		if ( $wrong ) {
 			return new WP_Error( 'wbwvn', __( 'Some details need your attention.', 'wbw-vin-decoder' ), array_map( 'strval', $wrong ) );
 		}
-		if ( ! self::allowed( empty( $form['login'] ) ? '' : 'u' . $user ) ) {
+		// Forms behind a secret link (free) have no limit: stopping e-mails must always work.
+		if ( empty( $form['free'] ) && ! self::allowed( empty( $form['login'] ) ? '' : 'u' . $user ) ) {
 			return $fail( __( 'Many messages came from this connection. Please try again in an hour.', 'wbw-vin-decoder' ) );
 		}
 		unset( $values['consent'] );
