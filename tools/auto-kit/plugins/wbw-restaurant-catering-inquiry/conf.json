@@ -1,0 +1,7 @@
+{"prefix":"WBWCI","category":"restaurant","name":"WBW Restaurant Catering Inquiry","title":"WBW Restaurant Catering Inquiry – Catering Requests and Quotes",
+"desc":"Guests ask for catering: event, date, guests, service, budget, dietary needs and menu wishes, with an estimate from your packages. Your team sends quotes and keeps track of every event.",
+"short":"Catering requests for restaurants: event, guests, budget and menu wishes, packages with an estimate, quotes, deposits and an event overview.",
+"wptags":"catering, restaurant, catering form, event catering, quote",
+"accent":"#9d174d","modules":["records","forms"],"tags":["wbw_catering_inquiry","wbw_catering_packages"],"types":["wbwci_inquiry","wbwci_package"],
+"sent":"nothing about your guests or their events","off":"the form and the packages are hidden, and all inquiries and packages are kept",
+"privacy":"Inquiries are stored on your own website and only editors and administrators can read them. The plugin sends no marketing: guests get one confirmation, and an answer when you send one. It works with the personal data export and erase tools of WordPress and can delete old inquiries automatically. If you add a WhatsApp number, guests who click that link go to wa.me (WhatsApp)."}
