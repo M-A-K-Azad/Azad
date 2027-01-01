@@ -1357,8 +1357,9 @@ https://webbuilderwordpress.com/wp-content/uploads/2026/12/wbw-restaurant-daily-
 Narration in `docs/videos/wbw-restaurant-daily-specials-narration.txt`, spoken with the local Kokoro voice af_heart (the
 ElevenLabs credits were used up until about 3 Jan 2027), background music, word-by-word captions, warm saffron colours.
 
-The Short was posted on 31 Dec 2026 to Facebook (Reel), Instagram (Reel), Threads and TikTok. YouTube: not uploaded yet,
-because the Windsor plan allows one YouTube upload a day and QR Code Menu used it; planned for 1 Jan 2027 after 08:00 UTC.
+The Short was posted on 31 Dec 2026 to Facebook (Reel), Instagram (Reel), Threads and TikTok. YouTube:
+https://www.youtube.com/watch?v=ZcSlUsgqwhY (uploaded 1 Jan 2027, public, category Education, in the playlist, custom thumbnail;
+a day later than the Short, because the Windsor plan allows one YouTube upload a day).
 
 **Title:** Free Daily Specials Plugin for WordPress: Dish of the Day and Weekly Lunch Plan
 
