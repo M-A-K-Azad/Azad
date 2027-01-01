@@ -1374,3 +1374,30 @@ Chapters
 0:58 The weekly lunch plan
 1:07 The top bar
 1:14 Settings
+
+## 35. WBW Restaurant Allergen Table: narrated tutorial and Short (1 Jan 2027)
+
+File: `docs/videos/wbw-restaurant-allergen-table-tutorial-narrated.mp4` (1:24, 16:9) · Thumbnail: `docs/videos/wbw-restaurant-allergen-table-tutorial-thumbnail.jpg`
+Short: `docs/videos/wbw-restaurant-allergen-table-short.mp4` (0:23, 9:16) · Cover: `docs/videos/wbw-restaurant-allergen-table-short-cover.jpg`
+Live copies: https://webbuilderwordpress.com/wp-content/uploads/2027/01/wbw-restaurant-allergen-table-tutorial-web.mp4 and
+https://webbuilderwordpress.com/wp-content/uploads/2027/01/wbw-restaurant-allergen-table-short.mp4
+
+Narration in `docs/videos/wbw-restaurant-allergen-table-narration.txt`, spoken with the local Kokoro voice af_heart (the
+ElevenLabs credits were used up until about 3 Jan 2027), background music, word-by-word captions, sage-teal colours.
+
+The Short was posted on 1 Jan 2027 to Facebook (Reel), Instagram (Reel), Threads and TikTok. YouTube: planned for
+2 Jan 2027, because the day's one YouTube upload went to Daily Specials.
+
+**Title:** Free Allergen Chart Plugin for WordPress: Show the 14 Allergens of Every Dish
+
+Chapters
+0:00 What it does
+0:11 Install and free key
+0:20 Tick the allergens
+0:28 The allergen chart
+0:36 Filter by allergy
+0:43 Never a false "free"
+0:49 The overview
+0:56 Print
+1:03 Works with WBW Restaurant Menu
+1:10 Settings
