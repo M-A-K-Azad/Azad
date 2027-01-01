@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 class WBWLM_Store {
 
-	const DB_VERSION = '48';
+	const DB_VERSION = '49';
 	const PRODUCTS   = 'wbwlm_products';
 	const SETTINGS   = 'wbwlm_settings';
 
@@ -217,6 +217,7 @@ class WBWLM_Store {
 			'wbw-restaurant-food-ordering' => array( 'WBW Restaurant Food Ordering Plugin', 'plugin', '/wbw-restaurant-food-ordering-plugin/', 'restaurant' ),
 			'wbw-restaurant-qr-code-menu' => array( 'WBW Restaurant QR Code Menu Plugin', 'plugin', '/wbw-restaurant-qr-code-menu-plugin/', 'restaurant' ),
 			'wbw-restaurant-daily-specials' => array( 'WBW Restaurant Daily Specials Plugin', 'plugin', '/wbw-restaurant-daily-specials-plugin/', 'restaurant' ),
+			'wbw-restaurant-allergen-table' => array( 'WBW Restaurant Allergen Table Plugin', 'plugin', '/wbw-restaurant-allergen-table-plugin/', 'restaurant' ),
 		);
 		$out  = array();
 		foreach ( $list as $slug => $p ) {
