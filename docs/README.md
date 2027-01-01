@@ -179,7 +179,7 @@ Built from the shared kit in `tools/auto-kit/` (`"category": "restaurant"` in co
 - [x] Restaurant Food Ordering: pickup and delivery orders, paid on the spot
 - [x] Restaurant QR Code Menu: printed codes for each table
 - [x] Restaurant Daily Specials: dish of the day and weekly lunch plan
-- [x] Restaurant Allergen Table: all dishes against all allergens, for printing (being built by session sharp-einstein-46wgal since 31 Dec 2026 12:10 UTC)
+- [x] Restaurant Allergen Table: all dishes against all allergens, for printing
 - [ ] Restaurant Catering Inquiry: event, guests, budget, menu wishes
 - [ ] Restaurant Private Events: rooms, packages, requests
 - [ ] Restaurant Delivery Area Checker: postcode, fee, minimum order
