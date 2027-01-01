@@ -1,0 +1,22 @@
+Tutorial
+
+Meet WBW Restaurant Allergen Table, a free WordPress plugin that shows all your dishes against the fourteen main allergens, in one clear chart.
+First, download it from Web Builder WordPress dot com, get your free key, and paste it under Settings, WBW Licenses.
+Add a dish. Tick what it contains, and what it may contain as traces, for example because it is fried in the same oil.
+Guests see every dish in a row and the allergens in columns, grouped by starters, mains and desserts.
+A guest ticks milk and gluten, and every dish with them disappears. They can leave out traces too.
+A dish without allergen information never looks safe. It shows Ask us instead.
+The overview reminds you which dishes guests see as Ask us, and which you have not checked for six months.
+Print the chart in one click, for the counter and the kitchen, with the date of the last change.
+It reads your dishes from WBW Restaurant Menu, so you type the allergens only once.
+Choose the columns, the marks and the order of the parts in the settings.
+Download it free at Web Builder WordPress dot com, and subscribe for more free restaurant plugins.
+
+Short
+
+Show the allergens of every dish, free for WordPress.
+All fourteen allergens, in one clear chart.
+Guests tick their allergies, and unsafe dishes disappear.
+No information? It says Ask us, never safe.
+Print it for the counter and the kitchen.
+Get it free at Web Builder WordPress dot com.
