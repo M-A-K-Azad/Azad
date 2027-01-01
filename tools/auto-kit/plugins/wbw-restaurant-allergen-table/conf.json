@@ -1,0 +1,8 @@
+{"prefix":"WBWAT","category":"restaurant","name":"WBW Restaurant Allergen Table","title":"WBW Restaurant Allergen Table – Allergen Chart for Your Menu",
+"desc":"Show which dishes contain the 14 main allergens and which may contain traces, in one chart guests can filter and you can print. Reads the dishes of WBW Restaurant Menu.",
+"short":"An allergen chart of all your dishes: contains and may contain traces, a filter for guests and a print version.",
+"wptags":"allergens, allergen chart, allergen matrix, restaurant, food allergy",
+"accent":"#0f766e","modules":["records"],"tags":["wbw_allergen_table","wbw_allergen_list"],"types":["wbwat_dish"],
+"sent":"nothing about your visitors or your dishes",
+"off":"the allergen chart and the lists are hidden, and everything you saved is kept",
+"privacy":"The plugin stores nothing about your visitors. The allergens a guest ticks stay in the browser; without JavaScript they are part of the page address."}

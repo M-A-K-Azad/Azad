@@ -1,0 +1,73 @@
+/* Allergen Table: the chart, its filter, the list in words and the overview in the dashboard. */
+.wbwat .wbwat-title{margin:0 0 8px;font-size:26px;font-weight:800;line-height:1.25}
+.wbwat .wbwat-intro{margin:0 0 16px;color:var(--dim)}
+.wbwat .wbwat-filter{margin:0 0 14px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+.wbwat .wbwat-filter fieldset{margin:0;padding:0;border:0;min-width:0}
+.wbwat .wbwat-filter legend{margin:0 0 8px;padding:0;font-weight:700}
+.wbwat .wbwat-ticks{display:flex;flex-wrap:wrap;gap:8px}
+.wbwat .wbwat-ticks label{display:inline-flex;align-items:center;gap:6px;margin:0;padding:6px 12px;border:1px solid var(--line);border-radius:99px;background:var(--wbwat-bg);font-size:14px;cursor:pointer}
+.wbwat .wbwat-ticks label:has(input:checked){border-color:var(--wbwat-a);background:var(--wbwat-a);color:var(--wbwat-ai)}
+.wbwat .wbwat-ticks input{margin:0;accent-color:var(--wbwat-a)}
+.wbwat .wbwat-ticks label:focus-within{outline:2px solid var(--wbwat-a);outline-offset:2px}
+.wbwat .wbwat-tr{display:flex;align-items:center;gap:6px;margin:10px 0 0;font-size:14px}
+.wbwat .wbwat-filter-end{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:10px 0 0}
+.wbwat .wbwat-filter-end:not(:has(.wbwat-btn:not([hidden]))):has(.wbwat-count:empty){display:none}
+.wbwat .wbwat-count{font-weight:600}
+.wbwat .wbwat-legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 10px;padding:0;list-style:none;font-size:14px;color:var(--dim)}
+.wbwat .wbwat-legend li{margin:0}
+.wbwat .wbwat-matrix{font-size:14px}
+.wbwat .wbwat-matrix thead th{vertical-align:bottom;border-bottom:2px solid var(--line)}
+.wbwat .wbwat-matrix .wbwat-a-head{width:2.4em;padding:8px 2px;text-align:center}
+.wbwat .wbwat-a-head span{display:inline-block;writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;font-size:13px;font-weight:700;line-height:1.1}
+.wbwat .wbwat-matrix :is(.wbwat-dish-head,.wbwat-dish){position:sticky;left:0;z-index:1;min-width:150px;max-width:260px;background:var(--wbwat-bg)}
+.wbwat .wbwat-matrix .wbwat-dish{font-weight:600}
+.wbwat .wbwat-matrix td{padding:8px 2px;text-align:center;vertical-align:middle}
+.wbwat .wbwat-matrix tbody tr:nth-child(even of .wbwat-row:not([hidden])) :is(td,.wbwat-dish){background:var(--soft)}
+.wbwat .wbwat-matrix tbody tr:hover :is(td,.wbwat-dish){background:color-mix(in srgb,var(--wbwat-a) 10%,var(--wbwat-bg))}
+.wbwat .wbwat-part th{padding:16px 8px 6px;border-bottom:1px solid var(--wbwat-a);color:var(--wbwat-a);font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;text-align:left;background:var(--wbwat-bg)}
+.wbwat .wbwat-part th{position:sticky;left:0}
+.wbwat .wbwat-mark{display:inline-block;min-width:1.4em;font-size:17px;line-height:1;color:var(--wbwat-a)}
+.wbwat .wbwat-mark.is-trace{color:var(--dim)}
+.wbwat .wbwat-legend .wbwat-mark{min-width:0}
+.wbwat .wbwat-matrix .wbwat-mark:not(:has([aria-hidden])){font-size:12px;font-weight:700}
+.wbwat .wbwat-note{display:block;margin:2px 0 0;color:var(--dim);font-size:12px;font-weight:400}
+.wbwat .wbwat-matrix td.wbwat-ask{color:var(--dim);font-style:italic;text-align:left;padding-left:10px}
+.wbwat .wbwat-matrix td.wbwat-diet{min-width:110px;padding:8px;color:var(--dim);font-size:13px;text-align:left}
+.wbwat .wbwat-diet-head{min-width:110px;text-align:left}
+.wbwat .wbwat-none-left{margin:12px 0;padding:12px 16px;border-left:4px solid var(--wbwat-a);background:var(--soft);font-weight:600}
+.wbwat .wbwat-foot-note{margin:14px 0 4px;color:var(--dim);font-size:14px}
+.wbwat .wbwat-updated{margin:0 0 12px;color:var(--dim);font-size:13px}
+.wbwat .wbwat-print-line{margin:12px 0 0}
+.wbwat .wbwat-empty{padding:16px;border:1px dashed var(--line);border-radius:10px;color:var(--dim)}
+.wbwat .wbwat-part-name{margin:20px 0 6px;color:var(--wbwat-a);font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.wbwat .wbwat-dishes{margin:0;padding:0;list-style:none}
+.wbwat .wbwat-dishes li{margin:0;padding:10px 0;border-bottom:1px solid var(--line)}
+.wbwat .wbwat-dishes strong{display:block;font-size:16px}
+.wbwat .wbwat-dishes span{color:var(--dim)}
+.wbwat .wbwat-dishes .wbwat-tr-text{display:block;font-size:14px}
+.wbwat .wbwat-dishes .wbwat-ask{font-style:italic}
+.wbwat .screen-reader-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media print{
+.wbwat .wbwat-filter,.wbwat .wbwat-print-line{display:none}
+.wbwat .wbwat-scroll{overflow:visible}
+.wbwat .wbwat-matrix{font-size:11px}
+.wbwat .wbwat-matrix :is(th,td){padding:4px 2px;border-bottom:1px solid #999}
+.wbwat .wbwat-matrix :is(.wbwat-dish-head,.wbwat-dish){position:static;min-width:0}
+.wbwat .wbwat-matrix tr{break-inside:avoid}
+.wbwat .wbwat-mark{color:#000}
+.wbwat .wbwat-mark.is-trace{color:#444}
+}
+/* Dashboard overview */
+.wbwat-overview .wbwat-summary{font-size:15px;font-weight:600}
+.wbwat-todo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:16px 0 28px}
+.wbwat-todo section{padding:14px 18px;border:1px solid #dcdcde;border-left-width:4px;border-radius:6px;background:#fff}
+.wbwat-todo section.is-bad{border-left-color:#d63638}
+.wbwat-todo section.is-warn{border-left-color:#dba617}
+.wbwat-todo section.is-good{border-left-color:#00a32a}
+.wbwat-todo h2{display:flex;justify-content:space-between;gap:8px;margin:0 0 8px;font-size:15px}
+.wbwat-todo .count{min-width:24px;padding:0 8px;border-radius:99px;background:#f0f0f1;text-align:center}
+.wbwat-todo ul{margin:0;max-height:260px;overflow:auto}
+.wbwat-todo li{margin:0 0 6px}
+.wbwat-dim{color:#646970}
+.wbwat-overview > .wbwat{max-width:1100px}
+.wbwat .wbwat-matrix thead th.is-avoid,.wbwat .wbwat-matrix thead th.is-avoid span{color:var(--wbwat-bad,#b91c1c)}
