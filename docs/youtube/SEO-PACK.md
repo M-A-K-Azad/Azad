@@ -2,7 +2,7 @@
 
 New titles, descriptions and tags for the 14 tutorials and 4 Shorts on the channel, the Allergen Table tutorial that is still to upload, and captions for the 16 short-video topics.
 
-Nothing here has been changed on YouTube yet. The search phrases are chosen by judgement from what each video shows; they are not backed by search-volume data.
+On YouTube since 2 January 2027: 10 of the 18 videos. Still to do: i58MZKVJHmU, MZdYedb3ZOw, TF5asYkuoV0, UPG1mbcJNjQ, pHHAdLgBwTM, h5N6bbpNVtY, QDHOyD0UHcY, ZcSlUsgqwhY (Windsor's free plan allows 10 YouTube changes a day). The exact text to publish is in `youtube-text-new.json`; the text from before is in `youtube-text-before-2027-01-02.json`. The search phrases are chosen by judgement from what each video shows; they are not backed by search-volume data.
 
 ## All titles at a glance
 
