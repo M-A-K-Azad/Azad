@@ -729,6 +729,89 @@ Free download + tutorial: https://webbuilderwordpress.com/wbw-footer-builder-plu
 change footer wordpress, edit wordpress footer, wordpress footer builder
 ```
 
+## Three more videos, to publish on 4 January 2027
+
+### How to Add a Mega Menu & Sticky Header to WordPress (Free)
+
+Video: 6_y9EgOwfCw
+
+Main search phrase: wordpress mega menu
+
+**Description**
+
+```
+How to add a mega menu, a sticky header, a countdown timer and a login popup to WordPress, free and with any theme. This video shows the 7 new features in WBW Header Builder 1.1.
+
+1. Language switcher (works with Polylang and WPML)
+2. Countdown timer for sales and launches
+3. Login popup
+4. Mega menu
+5. Closable top bar
+6. Smart sticky header (hides on scroll down, shows on scroll up)
+7. See-through header on the home page
+
+⬇ Download free: https://webbuilderwordpress.com/downloads/wbw-header-builder.zip
+📝 What's new in 1.1: https://webbuilderwordpress.com/wbw-header-builder-1-1-new-features/
+📘 Full tutorial: https://webbuilderwordpress.com/wbw-header-builder-plugin/
+▶ Tutorial video: https://www.youtube.com/watch?v=amxwqeYRKG0
+
+Already using it? Update to 1.1.1 from Plugins → Add New → Upload, and your settings stay as they are.
+
+#MegaMenu #WordPress #WordPressTutorial
+```
+
+**Tags**
+
+```
+wordpress mega menu, how to add a mega menu in wordpress, sticky header wordpress, transparent header wordpress, countdown timer wordpress, login popup wordpress, language switcher wordpress, wordpress header builder, wordpress tutorial
+```
+
+### Add a WhatsApp Button to a Real Estate Website, Free #shorts
+
+Video: SYMh1siG__8
+
+Main search phrase: whatsapp button real estate website
+
+**Description**
+
+```
+Add WhatsApp and call-back buttons to a WordPress real estate website, plus visitor accounts, private messages with the agent and email alerts for new homes and price drops. 4 free plugins.
+
+Free download + tutorials: https://webbuilderwordpress.com/free-plugins/
+Full video: https://www.youtube.com/watch?v=MZdYedb3ZOw
+
+#RealEstateWebsite #WordPress #Shorts
+```
+
+**Tags**
+
+```
+whatsapp button wordpress, real estate website wordpress, property alerts, wordpress real estate plugin
+```
+
+### Add a 360° Virtual Tour to Your Property Website, Free #shorts
+
+Video: SRwKIQ2xFC0
+
+Main search phrase: 360 virtual tour website
+
+**Description**
+
+```
+Add 360° virtual tours to a WordPress property website, plus photo galleries with a before/after slider, floor plans with room sizes and client reviews for agents. 4 free plugins.
+
+Free download + tutorials: https://webbuilderwordpress.com/free-plugins/
+Full video: https://www.youtube.com/watch?v=TF5asYkuoV0
+
+#VirtualTour #WordPress #Shorts
+```
+
+**Tags**
+
+```
+360 virtual tour wordpress, virtual tour real estate, floor plan wordpress, wordpress real estate plugin
+```
+
 ## Instagram, TikTok and Facebook captions
 
 Put the search phrase in the first line of the caption and also on screen in the first second. Then use four specific hashtags.
