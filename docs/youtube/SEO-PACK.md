@@ -1,6 +1,6 @@
 # YouTube and social SEO pack (2 January 2027)
 
-New titles, descriptions and tags for the 14 tutorials and 4 Shorts on the channel, the Allergen Table tutorial that is still to upload, and captions for the 16 short-video topics.
+New titles, descriptions and tags for the 14 tutorials and 4 Shorts on the channel, the Allergen Table tutorial, and captions for the 16 short-video topics.
 
 On YouTube since 2 January 2027: 10 of the 18 videos. Still to do: i58MZKVJHmU, MZdYedb3ZOw, TF5asYkuoV0, UPG1mbcJNjQ, pHHAdLgBwTM, h5N6bbpNVtY, QDHOyD0UHcY, ZcSlUsgqwhY (Windsor's free plan allows 10 YouTube changes a day). The exact text to publish is in `youtube-text-new.json`; the text from before is in `youtube-text-before-2027-01-02.json`. The search phrases are chosen by judgement from what each video shows; they are not backed by search-volume data.
 
@@ -22,7 +22,7 @@ On YouTube since 2 January 2027: 10 of the 18 videos. Still to do: i58MZKVJHmU, 
 | [h5N6bbpNVtY](https://www.youtube.com/watch?v=h5N6bbpNVtY) | Property Locations + Real Estate Core – the last 2 FREE Real Estate Plugins for WordPress (Tutorial) | **Create Location Pages for a Real Estate Website in WordPress (Free)** | location pages real estate website |
 | [QDHOyD0UHcY](https://www.youtube.com/watch?v=QDHOyD0UHcY) | Free QR Code Menu Plugin for WordPress: QR Codes for Every Restaurant Table | **How to Make a QR Code Menu for a Restaurant in WordPress (Free)** | how to make a qr code menu for restaurant |
 | [ZcSlUsgqwhY](https://www.youtube.com/watch?v=ZcSlUsgqwhY) | Free Daily Specials Plugin for WordPress: Dish of the Day and Weekly Lunch Plan | **Add Daily Specials & a Lunch Menu to a Restaurant Website (Free)** | restaurant daily specials / lunch menu website |
-| NOT UPLOADED YET | Free Allergen Chart Plugin for WordPress: Show the 14 Allergens of Every Dish | **How to Add an Allergen Chart to a Restaurant Menu (WordPress, Free)** | restaurant allergen chart |
+| [kKvjbRArkKo](https://www.youtube.com/watch?v=kKvjbRArkKo) | Free Allergen Chart Plugin for WordPress: Show the 14 Allergens of Every Dish | **How to Add an Allergen Chart to a Restaurant Menu (WordPress, Free)** | restaurant allergen chart |
 | [6uihzhJ-9nY](https://www.youtube.com/watch?v=6uihzhJ-9nY) | Your WooCommerce buttons are boring 😴 Fix it free #shorts | **Add a Buy Now Button to WooCommerce, Free #shorts** | woocommerce buy now button |
 | [yD0OxnI2ILo](https://www.youtube.com/watch?v=yD0OxnI2ILo) | This search bar has flying icons 🤯 (free WordPress plugin) #shorts | **Animated Search Bar for WordPress, Free 🤯 #shorts** | wordpress search bar |
 | [3_X2JE_ggko](https://www.youtube.com/watch?v=3_X2JE_ggko) | Your WordPress code looks boring 😴 Fix it free #shorts | **Add a Copy Button to Code in WordPress, Free #shorts** | copy code button wordpress |
@@ -613,7 +613,7 @@ restaurant daily specials, dish of the day, weekly lunch menu, lunch menu websit
 
 ### How to Add an Allergen Chart to a Restaurant Menu (WordPress, Free)
 
-Video: NOT UPLOADED YET
+Video: kKvjbRArkKo (uploaded 2 January 2027 with this text)
 
 **Description**
 
